@@ -16,9 +16,27 @@
       "status": "insufficient_forward_sample"
     },
     "1.2.0+ensemble-xg-cal-hl240-k8-elo22": {
-      "minimum_days": 30,
-      "minimum_games": 500,
-      "status": "insufficient_forward_sample"
+      "automatic_live_changes": false,
+      "heldout_test": {
+        "brier_change": -0.0006624884785221274,
+        "daily_95pct_upper": 0.03796310873159174,
+        "days": 6,
+        "log_loss_change": 0.0016740194355000745,
+        "n": 235,
+        "passes": false
+      },
+      "note": "Prospective screening only. Preserve score/probability consistency and validate a new version before promotion.",
+      "status": "retain_current_model",
+      "temperature": 0.75,
+      "train_n": 377,
+      "validation": {
+        "brier_change": 0.001092503121648436,
+        "daily_95pct_upper": 0.019050879257412057,
+        "days": 6,
+        "log_loss_change": 0.0036396668595338084,
+        "n": 262,
+        "passes": false
+      }
     },
     "supplemental-results-v1": {
       "minimum_days": 30,
@@ -37,9 +55,9 @@
     }
   },
   "forecast_policy": "Last pre-game freeze per event per model version. No retrospectively generated forecast is graded.",
-  "forecasts": 78080,
-  "generated_at": "2026-11-28T19:09:15.608843+00:00",
-  "last_successful_refresh": "2026-11-28T17:55:59+00:00",
+  "forecasts": 82312,
+  "generated_at": "2026-11-29T19:34:28.036507+00:00",
+  "last_successful_refresh": "2026-11-29T18:14:54+00:00",
   "project": "oracle-fc",
   "settled_by_version": {
     "1.0.0+ensemble-hl240-k8-elo22": {
@@ -73,14 +91,14 @@
       "winner_accuracy": 0.5860215053763441
     },
     "1.2.0+ensemble-xg-cal-hl240-k8-elo22": {
-      "brier_multiclass_sum": 0.5783481836639146,
-      "log_loss": 0.9741461229120696,
-      "margin_mae": 1.3760013300317697,
-      "n": 744,
-      "score_mae_per_team": 0.9689040113516248,
-      "score_n": 744,
-      "total_mae": 1.395992328024633,
-      "winner_accuracy": 0.5591397849462365
+      "brier_multiclass_sum": 0.5792019548965585,
+      "log_loss": 0.9755565831457007,
+      "margin_mae": 1.3999966719928592,
+      "n": 874,
+      "score_mae_per_team": 0.9767729494211403,
+      "score_n": 874,
+      "total_mae": 1.3933095514016203,
+      "winner_accuracy": 0.5572082379862701
     },
     "supplemental-results-v1": {
       "brier_multiclass_sum": 0.6660478141712501,
@@ -93,20 +111,20 @@
       "winner_accuracy": 0.36363636363636365
     },
     "supplemental-results-v2": {
-      "brier_multiclass_sum": 0.569866181071123,
-      "log_loss": 0.9624745967921062,
-      "margin_mae": 1.538489067430686,
-      "n": 44,
-      "score_mae_per_team": 0.9205218317056906,
-      "score_n": 44,
-      "total_mae": 1.142906547342464,
-      "winner_accuracy": 0.4772727272727273
+      "brier_multiclass_sum": 0.5552766147366739,
+      "log_loss": 0.9430342980557697,
+      "margin_mae": 1.366926521111191,
+      "n": 55,
+      "score_mae_per_team": 0.8778747793238169,
+      "score_n": 55,
+      "total_mae": 1.1807651926770601,
+      "winner_accuracy": 0.5272727272727272
     },
     "supplemental-women-results-v1": {
       "n": 0
     }
   },
   "warnings": [
-    "42 events more than seven days old still lack final results; investigate result-feed coverage."
+    "49 events more than seven days old still lack final results; investigate result-feed coverage."
   ]
 }
