@@ -1,0 +1,779 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-29",
+ "input_fingerprint": "79368da30e20be4b39cb45087142f31f2d13bad7c1f53cec6be11bac62bc01c7",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-11-30T17:41:20+00:00",
+ "fixture": {
+  "event_id": "POLY-1444296",
+  "home_name": "RCD Espanyol de Barcelona",
+  "away_name": "Getafe CF",
+  "competition": "LaLiga",
+  "subcategory": "lal",
+  "kickoff_utc": "2026-11-30T20:00:00+00:00",
+  "kickoff_local": "2026-11-30 15:00 EST",
+  "home_matched": "Espanol",
+  "away_matched": "Getafe",
+  "match_methods": {
+   "home": {
+    "source": "RCD Espanyol de Barcelona",
+    "matched": "Espanol",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "Getafe CF",
+    "matched": "Getafe",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.4547956624246008,
+  "p_draw": 0.29987341483611446,
+  "p_away": 0.24533092273928483,
+  "xg_home": 1.322272815660572,
+  "xg_away": 0.9098123714506668,
+  "xg_total": 2.232085187111239,
+  "median_total": 2,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.13894581965630598
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.13894581965630598
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.13791922405051935
+   },
+   {
+    "home": 0,
+    "away": 0,
+    "p": 0.11356533582357059
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.09261729810799778
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.09046517350094091
+   }
+  ],
+  "btts": 0.4522332720422141,
+  "totals_over": {
+   "over_0.5": 0.8864346641764296,
+   "over_1.5": 0.6580502666249692,
+   "over_2.5": 0.3850399967470776,
+   "over_3.5": 0.18806014567352672,
+   "over_4.5": 0.0763001737002895,
+   "over_5.5": 0.02696933527070655,
+   "over_6.5": 0.008245951801354106
+  },
+  "total_buckets": {
+   "0-1": 0.3419497333750309,
+   "2": 0.2730102698778917,
+   "3": 0.19697985107355093,
+   "4": 0.11175997197323721,
+   "5+": 0.0763001737002895
+  },
+  "clean_sheet_home": 0.4003381136393501,
+  "clean_sheet_away": 0.26099395014200655,
+  "home_goal_dist": [
+   0.26099395014200655,
+   0.35769044085551877,
+   0.2359074520402749,
+   0.10203788164164358,
+   0.032813513997300744,
+   0.008392221335616555,
+   0.0017816419954644305,
+   0.0003828979921745465
+  ],
+  "away_goal_dist": [
+   0.4003381136393501,
+   0.3697577960198426,
+   0.16630310906638784,
+   0.049835187741026125,
+   0.011313357583747205,
+   0.00208068173275108,
+   0.0003226971529330184,
+   4.905706396221726e-05
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    0,
+    4
+   ],
+   "goal_diff_80": [
+    -1,
+    2
+   ]
+  },
+  "score_grid": [
+   [
+    0.113565,
+    0.090465,
+    0.041447,
+    0.012217,
+    0.002722,
+    0.000491,
+    7.5e-05
+   ],
+   [
+    0.137919,
+    0.138946,
+    0.058484,
+    0.01752,
+    0.003966,
+    0.000726,
+    0.000112
+   ],
+   [
+    0.092617,
+    0.086607,
+    0.041252,
+    0.012052,
+    0.002771,
+    0.000515,
+    8.1e-05
+   ],
+   [
+    0.039672,
+    0.037678,
+    0.017501,
+    0.005642,
+    0.001264,
+    0.000238,
+    3.8e-05
+   ],
+   [
+    0.012589,
+    0.012148,
+    0.005734,
+    0.001802,
+    0.000445,
+    8.1e-05,
+    1.3e-05
+   ],
+   [
+    0.003172,
+    0.003111,
+    0.001492,
+    0.000476,
+    0.000114,
+    2.3e-05,
+    4e-06
+   ],
+   [
+    0.000663,
+    0.000661,
+    0.000322,
+    0.000104,
+    2.5e-05,
+    5e-06,
+    1e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.455195,
+  "p_draw": 0.30001,
+  "p_away": 0.24479499999999998,
+  "se": [
+   0.001113536061326709,
+   0.0010247048353062456,
+   0.0009614322856421038
+  ],
+  "max_abs_dev_vs_exact": 0.0005359227392848498,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   0.998859636548991,
+   1.6772561002634516
+  ],
+  "xg_away_80": [
+   0.6603634254046389,
+   1.1807104872748404
+  ],
+  "p_home_80": [
+   0.34949781054115253,
+   0.568971636170966
+  ],
+  "p_draw_80": [
+   0.250344642012814,
+   0.3294824451445708
+  ],
+  "p_away_80": [
+   0.17055020877970775,
+   0.3395804153259299
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.2054891688843661,
+   0.21565040839920363
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.44161856496094265,
+   "p_draw": 0.32735989993180387,
+   "p_away": 0.23102153510725343,
+   "xg_home": 1.1066345768842516,
+   "xg_away": 0.7163552591687787,
+   "weight": 0.0077
+  },
+  "elo": {
+   "p_home": 0.4541917157534561,
+   "p_draw": 0.26059414224798577,
+   "p_away": 0.2852141419985579,
+   "xg_home": 1.4649723997006454,
+   "xg_away": 1.1042138935154096,
+   "weight": 0.3721
+  },
+  "standard_dc": {
+   "p_home": 0.42793400349456534,
+   "p_draw": 0.3595357704622571,
+   "p_away": 0.21253022604317745,
+   "xg_home": 0.9788586898234376,
+   "xg_away": 0.6013572138890895,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4484389384620159,
+   "p_draw": 0.2528426865740567,
+   "p_away": 0.2987183749639276,
+   "xg_home": 1.526309516765387,
+   "xg_away": 1.1986836004169568,
+   "weight": 0.001
+  },
+  "xg_dc": {
+   "p_home": 0.45605803977402604,
+   "p_draw": 0.30690870040030416,
+   "p_away": 0.23703325982566997,
+   "xg_home": 1.2215167236438533,
+   "xg_away": 0.7979886404743374,
+   "weight": 0.6164
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Getafe attack vs Espanol defence: rate multiplier \u00d70.59 for the away side.",
+   "effect": 0.5225
+  },
+  {
+   "text": "Espanol attack vs Getafe defence: time-weighted strength gap multiplies Espanol's scoring rate by \u00d70.71 relative to an average pairing (from 33/33 decay-weighted matches).",
+   "effect": 0.3447
+  },
+  {
+   "text": "Home advantage (Spain, fitted from results): \u00d71.29 on Espanol's scoring rate.",
+   "effect": 0.2571
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.4547956624246007,
+  "p_draw": 0.2998734148361144,
+  "p_away": 0.24533092273928475,
+  "xg_home": 1.3222728156605719,
+  "xg_away": 0.9098123714506665
+ },
+ "context": {
+  "fetched_at": "2026-11-30T17:41:20+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5868145",
+    "fetched_at": "2026-11-30T17:41:20+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "projected",
+    "source": "FotMob projected XI (enetpulse)",
+    "formation": "5-3-2",
+    "starters": [
+     {
+      "name": "\u00c1ngel Fortu\u00f1o",
+      "pos": "G",
+      "shirt": "1"
+     },
+     {
+      "name": "Omar El Hilali",
+      "pos": "D",
+      "shirt": "23"
+     },
+     {
+      "name": "Leandro Cabrera",
+      "pos": "D",
+      "shirt": "6"
+     },
+     {
+      "name": "Quilindschy Hartman",
+      "pos": "D",
+      "shirt": "3"
+     },
+     {
+      "name": "Tyrhys Dolan",
+      "pos": "F",
+      "shirt": "24"
+     },
+     {
+      "name": "Alejandro Santiago",
+      "pos": "D",
+      "shirt": "36"
+     },
+     {
+      "name": "Rafel Bauz\u00e0",
+      "pos": "M",
+      "shirt": "26"
+     },
+     {
+      "name": "Pol Lozano",
+      "pos": "M",
+      "shirt": "10"
+     },
+     {
+      "name": "Edu Exp\u00f3sito",
+      "pos": "M",
+      "shirt": "8"
+     },
+     {
+      "name": "Pere Milla",
+      "pos": "F",
+      "shirt": "11"
+     },
+     {
+      "name": "Roberto Fern\u00e1ndez",
+      "pos": "F",
+      "shirt": "9"
+     }
+    ],
+    "fetched_at": "2026-11-30T17:41:20+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.054,
+    "mean_continuity": 0.177,
+    "p_backup_gk": 0.175
+   },
+   "away": {
+    "status": "projected",
+    "source": "FotMob projected XI (enetpulse)",
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "name": "David Soria",
+      "pos": "G",
+      "shirt": "13"
+     },
+     {
+      "name": "Kiko",
+      "pos": "D",
+      "shirt": "17"
+     },
+     {
+      "name": "Jean Ives Valou",
+      "pos": "D",
+      "shirt": "26"
+     },
+     {
+      "name": "Zaid Abner Romero",
+      "pos": "D",
+      "shirt": "24"
+     },
+     {
+      "name": "Johan Mojica",
+      "pos": "D",
+      "shirt": "22"
+     },
+     {
+      "name": "Andr\u00e9s Garc\u00eda",
+      "pos": "D",
+      "shirt": "21"
+     },
+     {
+      "name": "Nemanja Gudelj",
+      "pos": "D",
+      "shirt": "8"
+     },
+     {
+      "name": "Orel Mangala",
+      "pos": "M",
+      "shirt": "23"
+     },
+     {
+      "name": "Ram\u00f3n Terrats",
+      "pos": "M",
+      "shirt": "11"
+     },
+     {
+      "name": "Enes \u00dcnal",
+      "pos": "F",
+      "shirt": "19"
+     },
+     {
+      "name": "Iv\u00e1n Az\u00f3n",
+      "pos": "F",
+      "shirt": "20"
+     }
+    ],
+    "fetched_at": "2026-11-30T17:41:20+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.058,
+    "mean_continuity": -0.222,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Urko Gonz\u00e1lez",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868145",
+     "fetched_at": "2026-11-30T17:41:20+00:00"
+    },
+    {
+     "player": "Clemens Riedel",
+     "type": "suspension",
+     "expected_return": "Late November 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868145",
+     "fetched_at": "2026-11-30T17:41:20+00:00"
+    },
+    {
+     "player": "\u00c1lex Calatrava",
+     "type": "injury",
+     "expected_return": "Out for season",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868145",
+     "fetched_at": "2026-11-30T17:41:20+00:00"
+    }
+   ],
+   "away": [
+    {
+     "player": "Daniel Carvajal",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868145",
+     "fetched_at": "2026-11-30T17:41:20+00:00"
+    },
+    {
+     "player": "Djen\u00e9",
+     "type": "suspension",
+     "expected_return": "Late November 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868145",
+     "fetched_at": "2026-11-30T17:41:20+00:00"
+    },
+    {
+     "player": "Christantus Uche",
+     "type": "injury",
+     "expected_return": "Out for season",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868145",
+     "fetched_at": "2026-11-30T17:41:20+00:00"
+    },
+    {
+     "player": "Juanmi",
+     "type": "injury",
+     "expected_return": "Unknown",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868145",
+     "fetched_at": "2026-11-30T17:41:20+00:00"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 10,
+    "n21": 1,
+    "last_match": "2026-11-20"
+   },
+   "away": {
+    "rest_days": 8,
+    "n21": 1,
+    "last_match": "2026-11-22"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 500.1
+  },
+  "venue": {
+   "name": "RCDE Stadium",
+   "city": "Cornella de Llobregat",
+   "lat": 41.347859897,
+   "lon": 2.075622082
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.83,
+   "temp_c": 11.9,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=41.348&longitude=2.076",
+   "fetched_at": "2026-11-30T17:41:20+00:00",
+   "lat": 41.347859897,
+   "lon": 2.075622082
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 0.14,
+    "d_p_draw_pp": 2.82,
+    "d_p_away_pp": -2.95,
+    "d_xg_home": -0.153,
+    "d_xg_away": -0.191
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0257,
+    "away_rate_mult": 1.0082,
+    "d_p_home_pp": 0.75,
+    "d_p_draw_pp": -0.42,
+    "d_p_away_pp": -0.33,
+    "d_xg_home": 0.033,
+    "d_xg_away": 0.008,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9932,
+    "away_rate_mult": 0.9822,
+    "d_p_home_pp": 0.14,
+    "d_p_draw_pp": 0.16,
+    "d_p_away_pp": -0.29,
+    "d_xg_home": -0.009,
+    "d_xg_away": -0.016,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 10.0,
+   "rest_a": 8.0,
+   "n21_h": 1.0,
+   "n21_a": 1.0,
+   "travel_km": 500.12260408535724,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.83,
+   "temp_c": 11.9
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "projected",
+   "away": "projected"
+  },
+  "home_rate_mult": 0.9966,
+  "away_rate_mult": 0.9911,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.4554792207967569,
+  "p_draw": 0.3006750768415404,
+  "p_away": 0.24384570236170297,
+  "xg_home": 1.317651688484375,
+  "xg_away": 0.9017109944947607,
+  "xg_total": 2.2193626829791357,
+  "btts": 0.44904575601617563,
+  "totals_over": {
+   "over_0.5": 0.8849962142205112,
+   "over_1.5": 0.6550175906102529,
+   "over_2.5": 0.3816672542928641,
+   "over_3.5": 0.18554679006192437,
+   "over_4.5": 0.07490445638447268,
+   "over_5.5": 0.026339728209832092,
+   "over_6.5": 0.008011102310991971
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 0,
+   "p": 0.13918414153418815
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.13918414153418815
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.13896217697265692
+   },
+   {
+    "home": 0,
+    "away": 0,
+    "p": 0.11500378577948897
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.09315449514339884
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.0907944820760701
+   }
+  ],
+  "score_grid": [
+   [
+    0.115004,
+    0.090794,
+    0.041234,
+    0.01205,
+    0.002662,
+    0.000476,
+    7.2e-05
+   ],
+   [
+    0.139184,
+    0.138962,
+    0.057975,
+    0.017217,
+    0.003865,
+    0.000702,
+    0.000107
+   ],
+   [
+    0.093154,
+    0.086323,
+    0.040752,
+    0.011802,
+    0.002691,
+    0.000496,
+    7.7e-05
+   ],
+   [
+    0.039773,
+    0.03743,
+    0.017231,
+    0.005506,
+    0.001223,
+    0.000228,
+    3.6e-05
+   ],
+   [
+    0.012581,
+    0.01203,
+    0.005628,
+    0.001752,
+    0.000429,
+    7.8e-05,
+    1.2e-05
+   ],
+   [
+    0.003161,
+    0.003071,
+    0.00146,
+    0.000461,
+    0.00011,
+    2.2e-05,
+    3e-06
+   ],
+   [
+    0.000659,
+    0.000651,
+    0.000314,
+    0.000101,
+    2.4e-05,
+    5e-06,
+    1e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.4547956624246008,
+  "entropy_nats": 1.0642287829279558,
+  "text": "Most likely result has P = 45.5%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.5% \u00b1 0.4% (n=17312, mean forecast 44.7%). Backtest RPS for SP1: 0.1930; exact-score top-5 hit rate 55.0% (n=1268). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: LOW (entropy 1.064 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Espanol: lineup is PROJECTED (FotMob projected XI (enetpulse)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).",
+  "Getafe: lineup is PROJECTED (FotMob projected XI (enetpulse)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior)."
+ ],
+ "verdict": "Espanol 1\u20131 Getafe is the single most probable scoreline at 13.9%: expected goals 1.32\u20130.91 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 45.5%/30.0%/24.5%.",
+ "resolved": {
+  "home_key": "Spain:Espanol",
+  "away_key": "Spain:Getafe",
+  "div": "SP1",
+  "home_div": "SP1",
+  "away_div": "SP1",
+  "country": "Spain"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Getafe CF at RCD Espanyol de Barcelona\nCompetition: LaLiga\nDate: 2026-11-30 15:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-29\n\nPRIMARY FINAL SCORE PREDICTION\n\nRCD Espanyol de Barcelona 1 \u2013 1 Getafe CF\n(modal exact score, probability 13.9%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.32\nAway: 0.91\nExpected Total: 2.23\nMedian Total: 2\n\nRESULT PROBABILITIES\n\nHome Win: 45.5%\nDraw: 30.0%\nAway Win: 24.5%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 13.9%\n2. 1\u20130: 13.8%\n3. 0\u20130: 11.4%\n4. 2\u20130: 9.3%\n5. 0\u20131: 9.0%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 34.2%\nTotal 2 goals: 27.3%\nTotal 3 goals: 19.7%\nTotal 4 goals: 11.2%\nTotal 5+ goals: 7.6%\n\nBoth Teams Score: 45.2%\nClean sheet RCD Espanyol de Barcelona: 40.0% \u00b7 Clean sheet Getafe CF: 26.1%\n\nMATCH INTELLIGENCE\n\n1. Getafe attack vs Espanol defence: rate multiplier \u00d70.59 for the away side.\n2. Espanol attack vs Getafe defence: time-weighted strength gap multiplies Espanol's scoring rate by \u00d70.71 relative to an average pairing (from 33/33 decay-weighted matches).\n3. Home advantage (Spain, fitted from results): \u00d71.29 on Espanol's scoring rate.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 45.5%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.5% \u00b1 0.4% (n=17312, mean forecast 44.7%). Backtest RPS for SP1: 0.1930; exact-score top-5 hit rate 55.0% (n=1268). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: LOW (entropy 1.064 nats of max 1.099).\nParameter-uncertainty 80% bands: xG RCD Espanyol de Barcelona 1.00\u20131.68, xG Getafe CF 0.66\u20131.18; P(home win) 34.9%\u201356.9%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0005 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nEspanol: PROJECTED \u2014 FotMob projected XI (enetpulse), fetched 2026-11-30 12:41 EST (5-3-2)\n  \u00c1ngel Fortu\u00f1o (G), Omar El Hilali (D), Leandro Cabrera (D), Quilindschy Hartman (D), Tyrhys Dolan (F), Alejandro Santiago (D), Rafel Bauz\u00e0 (M), Pol Lozano (M), Edu Exp\u00f3sito (M), Pere Milla (F), Roberto Fern\u00e1ndez (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.054 (log) \u00b7 continuity +0.18 \u00b7 P(backup GK) 18%\nGetafe: PROJECTED \u2014 FotMob projected XI (enetpulse), fetched 2026-11-30 12:41 EST (4-4-2)\n  David Soria (G), Kiko (D), Jean Ives Valou (D), Zaid Abner Romero (D), Johan Mojica (D), Andr\u00e9s Garc\u00eda (D), Nemanja Gudelj (D), Orel Mangala (M), Ram\u00f3n Terrats (M), Enes \u00dcnal (F), Iv\u00e1n Az\u00f3n (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.058 (log) \u00b7 continuity -0.22 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- Espanol: Urko Gonz\u00e1lez \u2014 injury, Mid December 2026 [FotMob, 2026-11-30 12:41 EST]\n- Espanol: Clemens Riedel \u2014 suspension, Late November 2026 [FotMob, 2026-11-30 12:41 EST]\n- Espanol: \u00c1lex Calatrava \u2014 injury, Out for season [FotMob, 2026-11-30 12:41 EST]\n- Getafe: Daniel Carvajal \u2014 injury, About 1-2 weeks [FotMob, 2026-11-30 12:41 EST]\n- Getafe: Djen\u00e9 \u2014 suspension, Late November 2026 [FotMob, 2026-11-30 12:41 EST]\n- Getafe: Christantus Uche \u2014 injury, Out for season [FotMob, 2026-11-30 12:41 EST]\n- Getafe: Juanmi \u2014 injury, Unknown [FotMob, 2026-11-30 12:41 EST]\n\nWEATHER AT VENUE\n\nRCDE Stadium, Cornella de Llobregat: 11.9 \u00b0C, wind 1.8 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-11-30 12:41 EST]\n\nREST & TRAVEL\n\nEspanol: 10 days' rest, 1 matches in previous 21 days \u00b7 Getafe: 8 days' rest, 1 in 21 days \u00b7 away travel 500.1 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 45.5% / 30.0% / 24.5%, xG 1.32\u20130.91\n- Understat xG component (validated, in ensemble): home +0.14 pp, draw +2.82 pp, away -2.95 pp; xG -0.153 / -0.191\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.75 pp, draw -0.42 pp, away -0.33 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +0.14 pp, draw +0.16 pp, away -0.29 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Espanol: lineup is PROJECTED (FotMob projected XI (enetpulse)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n- Getafe: lineup is PROJECTED (FotMob projected XI (enetpulse)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n\nFINAL VERDICT\n\nEspanol 1\u20131 Getafe is the single most probable scoreline at 13.9%: expected goals 1.32\u20130.91 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 45.5%/30.0%/24.5%.\n",
+ "refresh_id": "9002bce7c8ea46748bc0205686deb080",
+ "frozen_at": "2026-11-30T17:41:20+00:00",
+ "sha256": "0759e3ab8467b6b1b365b0b88285805c547e9a461dfb9a566794e3affbff6c79"
+}
