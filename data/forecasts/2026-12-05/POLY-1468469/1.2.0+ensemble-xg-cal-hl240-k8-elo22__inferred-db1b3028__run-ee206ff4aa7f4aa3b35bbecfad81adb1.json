@@ -1,0 +1,781 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-29",
+ "input_fingerprint": "2e24bc69914fe4758f651a44fe810980476c58d67b0650e5046c039f2d59a313",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-11-30T23:17:11+00:00",
+ "fixture": {
+  "event_id": "POLY-1468469",
+  "home_name": "Bayer 04 Leverkusen",
+  "away_name": "Borussia M\u00f6nchengladbach",
+  "competition": "Bundesliga",
+  "subcategory": "bun",
+  "kickoff_utc": "2026-12-05T14:30:00+00:00",
+  "kickoff_local": "2026-12-05 09:30 EST",
+  "home_matched": "Leverkusen",
+  "away_matched": "M'gladbach",
+  "match_methods": {
+   "home": {
+    "source": "Bayer 04 Leverkusen",
+    "matched": "Leverkusen",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "Borussia M\u00f6nchengladbach",
+    "matched": "M'gladbach",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.7149373442372371,
+  "p_draw": 0.16906871357038278,
+  "p_away": 0.1159939421923802,
+  "xg_home": 2.5970659664381364,
+  "xg_away": 1.010207161052242,
+  "xg_total": 3.6072731274903784,
+  "median_total": 3,
+  "modal_score": {
+   "home": 2,
+   "away": 1,
+   "p": 0.0955943513839304
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.0955943513839304
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.09126115229113393
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.0835232472902387
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.07974523298887569
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.07561525757547778
+   }
+  ],
+  "btts": 0.6015754688083759,
+  "totals_over": {
+   "over_0.5": 0.9728049656105103,
+   "over_1.5": 0.8834811385129675,
+   "over_2.5": 0.7041100503870886,
+   "over_3.5": 0.48928094949528356,
+   "over_4.5": 0.29232599626246014,
+   "over_5.5": 0.15262341935301177,
+   "over_6.5": 0.06959409576629405
+  },
+  "total_buckets": {
+   "0-1": 0.11651886148703257,
+   "2": 0.1793710881258788,
+   "3": 0.21482910089180507,
+   "4": 0.19695495323282347,
+   "5+": 0.29232599626246014
+  },
+  "clean_sheet_home": 0.3572827648350334,
+  "clean_sheet_away": 0.06833680074608055,
+  "home_goal_dist": [
+   0.06833680074608055,
+   0.19185677255008832,
+   0.2566796452358856,
+   0.22310347849846468,
+   0.14293692083171172,
+   0.07219944980881654,
+   0.030007332998728695,
+   0.014879599330223923
+  ],
+  "away_goal_dist": [
+   0.3572827648350334,
+   0.3756830296593149,
+   0.1881867222152529,
+   0.06104217964962232,
+   0.014566524752646073,
+   0.0027467632509558214,
+   0.00042795563851874546,
+   6.40599986559494e-05
+  ],
+  "intervals": {
+   "home_goals_80": [
+    1,
+    5
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    -1,
+    4
+   ]
+  },
+  "score_grid": [
+   [
+    0.027195,
+    0.023394,
+    0.012495,
+    0.004062,
+    0.000974,
+    0.000184,
+    2.9e-05
+   ],
+   [
+    0.065929,
+    0.075615,
+    0.035428,
+    0.011511,
+    0.002757,
+    0.000522,
+    8.2e-05
+   ],
+   [
+    0.091261,
+    0.095594,
+    0.049755,
+    0.015524,
+    0.003717,
+    0.000703,
+    0.00011
+   ],
+   [
+    0.079745,
+    0.083523,
+    0.041751,
+    0.014115,
+    0.003245,
+    0.000614,
+    9.6e-05
+   ],
+   [
+    0.051192,
+    0.053614,
+    0.026798,
+    0.008701,
+    0.002168,
+    0.000394,
+    6.1e-05
+   ],
+   [
+    0.025872,
+    0.027095,
+    0.013542,
+    0.004396,
+    0.001052,
+    0.000207,
+    3.1e-05
+   ],
+   [
+    0.010754,
+    0.011262,
+    0.005628,
+    0.001827,
+    0.000437,
+    8.3e-05,
+    1.3e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.7156149999999999,
+  "p_draw": 0.16978000000000001,
+  "p_away": 0.11460499999999998,
+  "se": [
+   0.0010087372595849727,
+   0.0008395080452264886,
+   0.0007122874910280258
+  ],
+  "max_abs_dev_vs_exact": 0.001388942192380213,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   2.0642420707980618,
+   3.172693040213151
+  ],
+  "xg_away_80": [
+   0.7587777186560893,
+   1.2798468969904293
+  ],
+  "p_home_80": [
+   0.6021709842821231,
+   0.8037025867533879
+  ],
+  "p_draw_80": [
+   0.1235708887108706,
+   0.2126462835877493
+  ],
+  "p_away_80": [
+   0.07187574676445437,
+   0.18354420052929826
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.17040871193217974,
+   0.194016221392968
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.7100141153343427,
+   "p_draw": 0.1664995194221006,
+   "p_away": 0.12348636524355665,
+   "xg_home": 2.608058603685937,
+   "xg_away": 1.0257710521311894,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.7199899400097544,
+   "p_draw": 0.16242207077831203,
+   "p_away": 0.11758798921193366,
+   "xg_home": 2.5258218946451527,
+   "xg_away": 0.9304132252996774,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.7431304322104586,
+   "p_draw": 0.15967319079371806,
+   "p_away": 0.09719637699582329,
+   "xg_home": 2.6055915270511263,
+   "xg_away": 0.8636232731640262,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4507643609515595,
+   "p_draw": 0.2304016659047738,
+   "p_away": 0.31883397314366657,
+   "xg_home": 1.7675693457903054,
+   "xg_away": 1.456624455663061,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.692806731699102,
+   "p_draw": 0.17374070301533268,
+   "p_away": 0.13345256528556523,
+   "xg_home": 2.527103497484151,
+   "xg_away": 1.0437448252965082,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Leverkusen attack vs M'gladbach defence: time-weighted strength gap multiplies Leverkusen's scoring rate by \u00d71.63 relative to an average pairing (from 35/29 decay-weighted matches).",
+   "effect": 0.4867
+  },
+  {
+   "text": "Independent results-only Elo: Leverkusen 1757 vs M'gladbach 1495 (gap +262 before home advantage).",
+   "effect": 0.3928
+  },
+  {
+   "text": "Home advantage (Germany, fitted from results): \u00d71.33 on Leverkusen's scoring rate.",
+   "effect": 0.2832
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.7149373442372371,
+  "p_draw": 0.16906871357038278,
+  "p_away": 0.1159939421923802,
+  "xg_home": 2.5970659664381364,
+  "xg_away": 1.010207161052242
+ },
+ "context": {
+  "fetched_at": "2026-11-30T23:17:11+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5881243",
+    "fetched_at": "2026-11-30T23:17:12+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Mark Flekken",
+      "pos": "G"
+     },
+     {
+      "name": "Aleix Garc\u00eda",
+      "pos": "M"
+     },
+     {
+      "name": "Edmond Tapsoba",
+      "pos": "D"
+     },
+     {
+      "name": "Miguel Guti\u00e9rrez",
+      "pos": "D"
+     },
+     {
+      "name": "Jarell Quansah",
+      "pos": "D"
+     },
+     {
+      "name": "Patrik Schick",
+      "pos": "F"
+     },
+     {
+      "name": "Ibrahim Maza",
+      "pos": "M"
+     },
+     {
+      "name": "Afonso Moreira",
+      "pos": "F"
+     },
+     {
+      "name": "Equi Fern\u00e1ndez",
+      "pos": "M"
+     },
+     {
+      "name": "Facundo Medina",
+      "pos": "D"
+     },
+     {
+      "name": "Malik Tillman",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": "2026-11-30T23:17:12+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.06,
+    "mean_continuity": -1.221,
+    "p_backup_gk": 0.32
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Daniel Batz",
+      "pos": "G"
+     },
+     {
+      "name": "Philipp Sander",
+      "pos": "D"
+     },
+     {
+      "name": "Joseph Scally",
+      "pos": "M"
+     },
+     {
+      "name": "Wael Mohya",
+      "pos": "M"
+     },
+     {
+      "name": "Florian Neuhaus",
+      "pos": "M"
+     },
+     {
+      "name": "Kevin Diks",
+      "pos": "D"
+     },
+     {
+      "name": "Fabio Chiarodia",
+      "pos": "D"
+     },
+     {
+      "name": "Shuto Machino",
+      "pos": "F"
+     },
+     {
+      "name": "Zento Uno",
+      "pos": "M"
+     },
+     {
+      "name": "Robin Hack",
+      "pos": "M"
+     },
+     {
+      "name": "Franck Honorat",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": "2026-11-30T23:17:12+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.059,
+    "mean_continuity": -0.607,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Robert Andrich",
+     "type": "injury",
+     "expected_return": "Early January 2027",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881243",
+     "fetched_at": "2026-11-30T23:17:12+00:00"
+    },
+    {
+     "player": "Lucas V\u00e1zquez",
+     "type": "injury",
+     "expected_return": "About a week",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881243",
+     "fetched_at": "2026-11-30T23:17:12+00:00"
+    },
+    {
+     "player": "Martin Terrier",
+     "type": "injury",
+     "expected_return": "Early December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881243",
+     "fetched_at": "2026-11-30T23:17:12+00:00"
+    },
+    {
+     "player": "Kennet Eichhorn",
+     "type": "injury",
+     "expected_return": "Late November 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881243",
+     "fetched_at": "2026-11-30T23:17:12+00:00"
+    }
+   ],
+   "away": [
+    {
+     "player": "Robin Hack",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881243",
+     "fetched_at": "2026-11-30T23:17:12+00:00"
+    },
+    {
+     "player": "Lukas Ullrich",
+     "type": "injury",
+     "expected_return": "Early December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881243",
+     "fetched_at": "2026-11-30T23:17:12+00:00"
+    },
+    {
+     "player": "Daiki Hashioka",
+     "type": "injury",
+     "expected_return": "A few weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881243",
+     "fetched_at": "2026-11-30T23:17:12+00:00"
+    },
+    {
+     "player": "Hugo Bolin",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881243",
+     "fetched_at": "2026-11-30T23:17:12+00:00"
+    },
+    {
+     "player": "Jan Leszczy\u0144ski",
+     "type": "injury",
+     "expected_return": "Early December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881243",
+     "fetched_at": "2026-11-30T23:17:12+00:00"
+    },
+    {
+     "player": "Enzo Leopold",
+     "type": "injury",
+     "expected_return": "Late May 2027",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881243",
+     "fetched_at": "2026-11-30T23:17:12+00:00"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 6,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "away": {
+    "rest_days": 8,
+    "n21": 2,
+    "last_match": "2026-11-27"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 45.7
+  },
+  "venue": {
+   "name": "BayArena",
+   "city": "Leverkusen",
+   "lat": 51.038213121,
+   "lon": 7.002249956
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.605,
+   "temp_c": 3.4,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=51.038&longitude=7.002",
+   "fetched_at": "2026-11-30T23:17:12+00:00",
+   "lat": 51.038213121,
+   "lon": 7.002249956
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -1.69,
+    "d_p_draw_pp": 0.76,
+    "d_p_away_pp": 0.94,
+    "d_xg_home": 0.001,
+    "d_xg_away": 0.071
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0054,
+    "away_rate_mult": 1.0018,
+    "d_p_home_pp": 0.18,
+    "d_p_draw_pp": -0.1,
+    "d_p_away_pp": -0.08,
+    "d_xg_home": 0.013,
+    "d_xg_away": 0.002,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9632,
+    "away_rate_mult": 1.0348,
+    "d_p_home_pp": -2.31,
+    "d_p_draw_pp": 0.96,
+    "d_p_away_pp": 1.35,
+    "d_xg_home": -0.089,
+    "d_xg_away": 0.034,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 6.0,
+   "rest_a": 8.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 45.665414860437515,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.605,
+   "temp_c": 3.4
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9814,
+  "away_rate_mult": 1.0172,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.7035255233814105,
+  "p_draw": 0.17395472891405958,
+  "p_away": 0.12251974770452995,
+  "xg_home": 2.5516192994020845,
+  "xg_away": 1.0271296476732625,
+  "xg_total": 3.578748947075347,
+  "btts": 0.6051815962696832,
+  "totals_over": {
+   "over_0.5": 0.9719498190575258,
+   "over_1.5": 0.880685395457158,
+   "over_2.5": 0.6988801184449892,
+   "over_3.5": 0.48306991036806596,
+   "over_4.5": 0.28679666493972916,
+   "over_5.5": 0.14875909196603496,
+   "over_6.5": 0.067354572185627
+  },
+  "modal_score": {
+   "home": 2,
+   "away": 1,
+   "p": 0.09654538925774109
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09654538925774109
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.09061628997217432
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.0827866147882243
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.07783876997162319
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.07772723748781388
+   }
+  ],
+  "score_grid": [
+   [
+    0.02805,
+    0.024554,
+    0.01335,
+    0.00442,
+    0.001079,
+    0.000208,
+    3.3e-05
+   ],
+   [
+    0.06671,
+    0.077839,
+    0.037118,
+    0.01228,
+    0.002996,
+    0.000578,
+    9.2e-05
+   ],
+   [
+    0.090616,
+    0.096545,
+    0.051132,
+    0.01624,
+    0.00396,
+    0.000763,
+    0.000121
+   ],
+   [
+    0.077727,
+    0.082787,
+    0.0421,
+    0.014486,
+    0.003391,
+    0.000653,
+    0.000104
+   ],
+   [
+    0.048996,
+    0.05217,
+    0.026522,
+    0.008763,
+    0.002222,
+    0.000411,
+    6.5e-05
+   ],
+   [
+    0.024323,
+    0.025892,
+    0.013159,
+    0.004346,
+    0.001058,
+    0.000212,
+    3.2e-05
+   ],
+   [
+    0.009934,
+    0.010572,
+    0.005372,
+    0.001774,
+    0.000432,
+    8.3e-05,
+    1.4e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "HIGH",
+  "p_max": 0.7149373442372371,
+  "entropy_nats": 0.790291993149127,
+  "text": "Most likely result has P = 71.5%. In the out-of-sample backtest, favourites priced 0.70\u20130.80 won 76.3% \u00b1 1.1% (n=1427, mean forecast 74.2%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.4% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: HIGH (entropy 0.790 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Leverkusen: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "M'gladbach: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior)."
+ ],
+ "verdict": "Leverkusen 2\u20131 M'gladbach is the single most probable scoreline at 9.6%: expected goals 2.60\u20131.01 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 71.5%/16.9%/11.6%.",
+ "resolved": {
+  "home_key": "Germany:Leverkusen",
+  "away_key": "Germany:M'gladbach",
+  "div": "D1",
+  "home_div": "D1",
+  "away_div": "D1",
+  "country": "Germany"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Borussia M\u00f6nchengladbach at Bayer 04 Leverkusen\nCompetition: Bundesliga\nDate: 2026-12-05 09:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-29\n\nPRIMARY FINAL SCORE PREDICTION\n\nBayer 04 Leverkusen 2 \u2013 1 Borussia M\u00f6nchengladbach\n(modal exact score, probability 9.6%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 2.60\nAway: 1.01\nExpected Total: 3.61\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 71.5%\nDraw: 16.9%\nAway Win: 11.6%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 2\u20131: 9.6%\n2. 2\u20130: 9.1%\n3. 3\u20131: 8.4%\n4. 3\u20130: 8.0%\n5. 1\u20131: 7.6%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 11.7%\nTotal 2 goals: 17.9%\nTotal 3 goals: 21.5%\nTotal 4 goals: 19.7%\nTotal 5+ goals: 29.2%\n\nBoth Teams Score: 60.2%\nClean sheet Bayer 04 Leverkusen: 35.7% \u00b7 Clean sheet Borussia M\u00f6nchengladbach: 6.8%\n\nMATCH INTELLIGENCE\n\n1. Leverkusen attack vs M'gladbach defence: time-weighted strength gap multiplies Leverkusen's scoring rate by \u00d71.63 relative to an average pairing (from 35/29 decay-weighted matches).\n2. Independent results-only Elo: Leverkusen 1757 vs M'gladbach 1495 (gap +262 before home advantage).\n3. Home advantage (Germany, fitted from results): \u00d71.33 on Leverkusen's scoring rate.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 71.5%. In the out-of-sample backtest, favourites priced 0.70\u20130.80 won 76.3% \u00b1 1.1% (n=1427, mean forecast 74.2%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.4% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: HIGH (entropy 0.790 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Bayer 04 Leverkusen 2.06\u20133.17, xG Borussia M\u00f6nchengladbach 0.76\u20131.28; P(home win) 60.2%\u201380.4%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0014 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nLeverkusen: INFERRED, fetched 2026-11-30 18:17 EST\n  Mark Flekken (G), Aleix Garc\u00eda (M), Edmond Tapsoba (D), Miguel Guti\u00e9rrez (D), Jarell Quansah (D), Patrik Schick (F), Ibrahim Maza (M), Afonso Moreira (F), Equi Fern\u00e1ndez (M), Facundo Medina (D), Malik Tillman (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.060 (log) \u00b7 continuity -1.22 \u00b7 P(backup GK) 32%\nM'gladbach: INFERRED, fetched 2026-11-30 18:17 EST\n  Daniel Batz (G), Philipp Sander (D), Joseph Scally (M), Wael Mohya (M), Florian Neuhaus (M), Kevin Diks (D), Fabio Chiarodia (D), Shuto Machino (F), Zento Uno (M), Robin Hack (M), Franck Honorat (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.059 (log) \u00b7 continuity -0.61 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- Leverkusen: Robert Andrich \u2014 injury, Early January 2027 [FotMob, 2026-11-30 18:17 EST]\n- Leverkusen: Lucas V\u00e1zquez \u2014 injury, About a week [FotMob, 2026-11-30 18:17 EST]\n- Leverkusen: Martin Terrier \u2014 injury, Early December 2026 [FotMob, 2026-11-30 18:17 EST]\n- Leverkusen: Kennet Eichhorn \u2014 injury, Late November 2026 [FotMob, 2026-11-30 18:17 EST]\n- M'gladbach: Robin Hack \u2014 injury, Doubtful [FotMob, 2026-11-30 18:17 EST]\n- M'gladbach: Lukas Ullrich \u2014 injury, Early December 2026 [FotMob, 2026-11-30 18:17 EST]\n- M'gladbach: Daiki Hashioka \u2014 injury, A few weeks [FotMob, 2026-11-30 18:17 EST]\n- M'gladbach: Hugo Bolin \u2014 injury, About 1-2 weeks [FotMob, 2026-11-30 18:17 EST]\n- M'gladbach: Jan Leszczy\u0144ski \u2014 injury, Early December 2026 [FotMob, 2026-11-30 18:17 EST]\n- M'gladbach: Enzo Leopold \u2014 injury, Late May 2027 [FotMob, 2026-11-30 18:17 EST]\n\nWEATHER AT VENUE\n\nBayArena, Leverkusen: 3.4 \u00b0C, wind 0.6 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-11-30 18:17 EST]\n\nREST & TRAVEL\n\nLeverkusen: 6 days' rest, 2 matches in previous 21 days \u00b7 M'gladbach: 8 days' rest, 2 in 21 days \u00b7 away travel 45.7 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 71.5% / 16.9% / 11.6%, xG 2.60\u20131.01\n- Understat xG component (validated, in ensemble): home -1.69 pp, draw +0.76 pp, away +0.94 pp; xG +0.001 / +0.071\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.18 pp, draw -0.10 pp, away -0.08 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -2.31 pp, draw +0.96 pp, away +1.35 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Leverkusen: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- M'gladbach: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n\nFINAL VERDICT\n\nLeverkusen 2\u20131 M'gladbach is the single most probable scoreline at 9.6%: expected goals 2.60\u20131.01 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 71.5%/16.9%/11.6%.\n",
+ "refresh_id": "ee206ff4aa7f4aa3b35bbecfad81adb1",
+ "frozen_at": "2026-11-30T23:17:12+00:00",
+ "sha256": "0e30007026fb0ad148195c7662ce9a4da0a779aad05a3994c9474fe3c0c4120a"
+}
