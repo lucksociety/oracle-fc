@@ -1,0 +1,835 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-29",
+ "input_fingerprint": "79368da30e20be4b39cb45087142f31f2d13bad7c1f53cec6be11bac62bc01c7",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-11-30T17:26:15+00:00",
+ "fixture": {
+  "event_id": "POLY-1473373",
+  "home_name": "Newcastle United FC",
+  "away_name": "Sunderland AFC",
+  "competition": "Premier League",
+  "subcategory": "epl",
+  "kickoff_utc": "2026-12-06T14:00:00+00:00",
+  "kickoff_local": "2026-12-06 09:00 EST",
+  "home_matched": "Newcastle",
+  "away_matched": "Sunderland",
+  "match_methods": {
+   "home": {
+    "source": "Newcastle United FC",
+    "matched": "Newcastle",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "Sunderland AFC",
+    "matched": "Sunderland",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.5529652709423867,
+  "p_draw": 0.2428353504777021,
+  "p_away": 0.20419937857991124,
+  "xg_home": 1.833221037632813,
+  "xg_away": 1.0485339598396732,
+  "xg_total": 2.8817549974724863,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11713046458763528
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11713046458763528
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10246380371904688
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.09745343680970857
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.09357086466023169
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.06215104559103654
+   }
+  ],
+  "btts": 0.5623964351891573,
+  "totals_over": {
+   "over_0.5": 0.9426669938856516,
+   "over_1.5": 0.7919940141992465,
+   "over_2.5": 0.5522803964606291,
+   "over_3.5": 0.326330300940665,
+   "over_4.5": 0.16164346836368806,
+   "over_5.5": 0.0693701189457038,
+   "over_6.5": 0.025678919736522556
+  },
+  "total_buckets": {
+   "0-1": 0.20800598580075352,
+   "2": 0.23971361773861743,
+   "3": 0.22595009551996403,
+   "4": 0.16468683257697697,
+   "5+": 0.16164346836368806
+  },
+  "clean_sheet_home": 0.34262698426753685,
+  "clean_sheet_away": 0.15230958665765454,
+  "home_goal_dist": [
+   0.15230958665765454,
+   0.29666988703887304,
+   0.2751455599445726,
+   0.16599800082217714,
+   0.07395224967189327,
+   0.0260259101728819,
+   0.007551300777001157,
+   0.002347504914946226
+  ],
+  "away_goal_dist": [
+   0.34262698426753685,
+   0.37619512549512785,
+   0.1955639161896709,
+   0.0656605589284502,
+   0.016210778561958454,
+   0.003157781266329784,
+   0.0005067672213827541,
+   7.808806954322745e-05
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -1,
+    3
+   ]
+  },
+  "score_grid": [
+   [
+    0.057333,
+    0.05322,
+    0.029012,
+    0.009769,
+    0.002417,
+    0.000471,
+    7.6e-05
+   ],
+   [
+    0.097453,
+    0.11713,
+    0.057013,
+    0.019214,
+    0.004759,
+    0.000928,
+    0.000149
+   ],
+   [
+    0.093571,
+    0.102464,
+    0.055615,
+    0.018002,
+    0.004462,
+    0.000871,
+    0.00014
+   ],
+   [
+    0.056704,
+    0.062151,
+    0.032401,
+    0.0114,
+    0.002714,
+    0.00053,
+    8.5e-05
+   ],
+   [
+    0.02529,
+    0.027745,
+    0.014478,
+    0.004892,
+    0.001266,
+    0.000238,
+    3.8e-05
+   ],
+   [
+    0.008896,
+    0.009769,
+    0.005102,
+    0.001726,
+    0.000429,
+    8.7e-05,
+    1.4e-05
+   ],
+   [
+    0.002579,
+    0.002835,
+    0.001482,
+    0.000502,
+    0.000125,
+    2.4e-05,
+    4e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.553755,
+  "p_draw": 0.24315499999999998,
+  "p_away": 0.20309000000000002,
+  "se": [
+   0.0011115538672844425,
+   0.0009592461779308792,
+   0.0008995678181771512
+  ],
+  "max_abs_dev_vs_exact": 0.0011093785799112243,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.425787278804019,
+   2.276411176371392
+  ],
+  "xg_away_80": [
+   0.7816758939554445,
+   1.335515568776166
+  ],
+  "p_home_80": [
+   0.44043388916572707,
+   0.665153732057282
+  ],
+  "p_draw_80": [
+   0.19495594573289005,
+   0.2752883009586552
+  ],
+  "p_away_80": [
+   0.1359109067044408,
+   0.2933648195137817
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.1854976209241591,
+   0.19878348024604345
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.5473220314357596,
+   "p_draw": 0.25321514593577304,
+   "p_away": 0.19946282262846723,
+   "xg_home": 1.656793525021826,
+   "xg_away": 0.9014054709158985,
+   "weight": 0.0077
+  },
+  "elo": {
+   "p_home": 0.5680544790015938,
+   "p_draw": 0.22225094255985461,
+   "p_away": 0.20969457843855144,
+   "xg_home": 1.8992710472615986,
+   "xg_away": 1.0664257772912442,
+   "weight": 0.3721
+  },
+  "standard_dc": {
+   "p_home": 0.5054820542118008,
+   "p_draw": 0.2681168927517443,
+   "p_away": 0.22640105303645486,
+   "xg_home": 1.555075995927816,
+   "xg_away": 0.9590203477048259,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4266471693725743,
+   "p_draw": 0.24935740675379128,
+   "p_away": 0.32399542387363434,
+   "xg_home": 1.5296378652944664,
+   "xg_away": 1.3017114167183153,
+   "weight": 0.001
+  },
+  "xg_dc": {
+   "p_home": 0.5366964400042236,
+   "p_draw": 0.2448946005369156,
+   "p_away": 0.2184089594588608,
+   "xg_home": 1.739862368155473,
+   "xg_away": 1.0271208854782317,
+   "weight": 0.6164
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Sunderland attack vs Newcastle defence: rate multiplier \u00d70.75 for the away side.",
+   "effect": 0.2928
+  },
+  {
+   "text": "Home advantage (England, fitted from results): \u00d71.23 on Newcastle's scoring rate.",
+   "effect": 0.2056
+  },
+  {
+   "text": "Independent results-only Elo: Newcastle 1714 vs Sunderland 1578 (gap +136 before home advantage).",
+   "effect": 0.2037
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.5529652709423867,
+  "p_draw": 0.2428353504777021,
+  "p_away": 0.20419937857991124,
+  "xg_home": 1.833221037632813,
+  "xg_away": 1.0485339598396732
+ },
+ "context": {
+  "fetched_at": "2026-11-30T17:26:15+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5795552",
+    "fetched_at": "2026-11-30T17:26:15+00:00"
+   },
+   {
+    "name": "Fantasy Premier League availability",
+    "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+    "fetched_at": "2026-11-30T17:26:15+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": "",
+    "starters": [
+     {
+      "name": "Luk\u00e1s Horn\u00edcek",
+      "pos": "G"
+     },
+     {
+      "name": "Lewis Hall",
+      "pos": "D"
+     },
+     {
+      "name": "Harvey Barnes",
+      "pos": "F"
+     },
+     {
+      "name": "Malick Thiaw",
+      "pos": "D"
+     },
+     {
+      "name": "Joseph Willock",
+      "pos": "M"
+     },
+     {
+      "name": "Lewis Miley",
+      "pos": "M"
+     },
+     {
+      "name": "Daniel Burn",
+      "pos": "D"
+     },
+     {
+      "name": "William Osula",
+      "pos": "F"
+     },
+     {
+      "name": "Amar Dedi\u0107",
+      "pos": "D"
+     },
+     {
+      "name": "Yoane Wissa",
+      "pos": "F"
+     },
+     {
+      "name": "Jacob Murphy",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": "2026-11-30T17:26:15+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.059,
+    "mean_continuity": -0.217,
+    "p_backup_gk": 0.3
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": "",
+    "starters": [
+     {
+      "name": "Robin Roefs",
+      "pos": "G"
+     },
+     {
+      "name": "Noah Sadiki",
+      "pos": "M"
+     },
+     {
+      "name": "Reinildo",
+      "pos": "D"
+     },
+     {
+      "name": "Trai Hume",
+      "pos": "D"
+     },
+     {
+      "name": "Nordi Mukiele",
+      "pos": "D"
+     },
+     {
+      "name": "Luke O'Nien",
+      "pos": "D"
+     },
+     {
+      "name": "Chemsdine Talbi",
+      "pos": "F"
+     },
+     {
+      "name": "Wilson Isidor",
+      "pos": "F"
+     },
+     {
+      "name": "Nilson Angulo",
+      "pos": "F"
+     },
+     {
+      "name": "Jules Ahoka",
+      "pos": "M"
+     },
+     {
+      "name": "Chris Rigg",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": "2026-11-30T17:26:15+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.004,
+    "mean_continuity": -1.766,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Sean Steur",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795552",
+     "fetched_at": "2026-11-30T17:26:15+00:00",
+     "chance_of_playing": 75,
+     "fpl_status": "doubtful",
+     "fpl_news": "Illness - 75% chance of playing",
+     "fpl_news_added": "2026-11-29T14:30:05.969253Z"
+    },
+    {
+     "player": "Joelinton",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795552",
+     "fetched_at": "2026-11-30T17:26:15+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Unspecified injury - Unknown return date",
+     "fpl_news_added": "2026-11-05T16:57:40.468946Z"
+    },
+    {
+     "player": "Ewen Jaouen",
+     "type": "injury",
+     "expected_return": "Early December 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795552",
+     "fetched_at": "2026-11-30T17:26:15+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Hamstring injury - Unknown return date",
+     "fpl_news_added": "2026-09-10T16:00:09.127466Z"
+    },
+    {
+     "player": "Matias Fernandez-Pardo",
+     "type": "doubtful",
+     "expected_return": "Unspecified injury - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-29T14:30:06.094566Z"
+    }
+   ],
+   "away": [
+    {
+     "player": "Thomas Meunier",
+     "type": "suspension",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795552",
+     "fetched_at": "2026-11-30T17:26:15+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "suspended",
+     "fpl_news": "Suspended until 20 Dec",
+     "fpl_news_added": "2026-11-29T15:30:06.231871Z"
+    },
+    {
+     "player": "Enzo Le F\u00e9e",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795552",
+     "fetched_at": "2026-11-30T17:26:15+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Knee injury - Expected back 13 Dec",
+     "fpl_news_added": "2026-11-29T17:00:06.022267Z"
+    },
+    {
+     "player": "Brian Brobbey",
+     "type": "injury",
+     "expected_return": "Late November 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795552",
+     "fetched_at": "2026-11-30T17:26:15+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Muscular injury - Unknown return date",
+     "fpl_news_added": "2026-11-10T11:30:10.818854Z"
+    },
+    {
+     "player": "Granit Xhaka",
+     "type": "injury",
+     "expected_return": "Late November 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795552",
+     "fetched_at": "2026-11-30T17:26:15+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Calf injury - Unknown return date",
+     "fpl_news_added": "2026-11-08T14:30:09.504002Z"
+    },
+    {
+     "player": "Habib Diarra",
+     "type": "injury",
+     "expected_return": "Early December 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795552",
+     "fetched_at": "2026-11-30T17:26:15+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Muscular injury - Unknown return date",
+     "fpl_news_added": "2026-11-01T08:30:09.264068Z"
+    },
+    {
+     "player": "Daniel Ballard",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795552",
+     "fetched_at": "2026-11-30T17:26:15+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Hamstring injury - Unknown return date",
+     "fpl_news_added": "2026-09-25T21:30:10.370384Z"
+    },
+    {
+     "player": "Romaine Mundle",
+     "type": "injury",
+     "expected_return": "Early January 2027",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795552",
+     "fetched_at": "2026-11-30T17:26:15+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Knee injury - Unknown return date",
+     "fpl_news_added": "2026-09-09T14:00:08.462705Z"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "away": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 16.4
+  },
+  "venue": {
+   "name": "St. James' Park",
+   "city": "Newcastle upon Tyne",
+   "lat": 54.975540166,
+   "lon": -1.621620655
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 2.4,
+   "temp_c": 8.3,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=54.976&longitude=-1.622",
+   "fetched_at": "2026-11-30T17:26:15+00:00",
+   "lat": 54.975540166,
+   "lon": -1.621620655
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -1.96,
+    "d_p_draw_pp": 1.42,
+    "d_p_away_pp": 0.55,
+    "d_xg_home": -0.098,
+    "d_xg_away": -0.023
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0021,
+    "away_rate_mult": 1.0007,
+    "d_p_home_pp": 0.07,
+    "d_p_draw_pp": -0.04,
+    "d_p_away_pp": -0.03,
+    "d_xg_home": 0.004,
+    "d_xg_away": 0.001,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0404,
+    "away_rate_mult": 0.9704,
+    "d_p_home_pp": 2.35,
+    "d_p_draw_pp": -0.79,
+    "d_p_away_pp": -1.55,
+    "d_xg_home": 0.071,
+    "d_xg_away": -0.029,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 7.0,
+   "rest_a": 7.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 16.38502683721817,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 2.4,
+   "temp_c": 8.3
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.02,
+  "away_rate_mult": 0.9851,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.5647237614943916,
+  "p_draw": 0.23899143419573085,
+  "p_away": 0.19628480430987763,
+  "xg_home": 1.8684167605572581,
+  "xg_away": 1.0338570914562413,
+  "xg_total": 2.9022738520134994,
+  "btts": 0.5612772280258915,
+  "totals_over": {
+   "over_0.5": 0.9438708932528522,
+   "over_1.5": 0.7952264466220639,
+   "over_2.5": 0.5571169586146468,
+   "over_3.5": 0.3309665190589498,
+   "over_4.5": 0.16496967455270015,
+   "over_5.5": 0.07125137039449826,
+   "over_6.5": 0.02656035506255767
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11521258269289382
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11521258269289382
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10279714013187073
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.097310416108028
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.09531603653386603
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.06360975507782347
+   }
+  ],
+  "score_grid": [
+   [
+    0.056129,
+    0.051334,
+    0.027581,
+    0.009156,
+    0.002234,
+    0.00043,
+    6.8e-05
+   ],
+   [
+    0.09731,
+    0.115213,
+    0.05526,
+    0.018357,
+    0.004483,
+    0.000862,
+    0.000137
+   ],
+   [
+    0.095316,
+    0.102797,
+    0.05497,
+    0.017535,
+    0.004285,
+    0.000825,
+    0.000131
+   ],
+   [
+    0.058937,
+    0.06361,
+    0.032664,
+    0.011324,
+    0.002657,
+    0.000512,
+    8.1e-05
+   ],
+   [
+    0.026825,
+    0.028974,
+    0.014889,
+    0.004957,
+    0.001264,
+    0.000234,
+    3.7e-05
+   ],
+   [
+    0.009632,
+    0.010412,
+    0.005354,
+    0.001784,
+    0.000437,
+    8.8e-05,
+    1.3e-05
+   ],
+   [
+    0.002851,
+    0.003084,
+    0.001587,
+    0.000529,
+    0.00013,
+    2.5e-05,
+    4e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "MODERATE",
+  "p_max": 0.5529652709423867,
+  "entropy_nats": 0.9957151775434927,
+  "text": "Most likely result has P = 55.3%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9745, mean forecast 54.4%). Backtest RPS for E0: 0.2018; exact-score top-5 hit rate 46.3% (n=1249). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: MODERATE (entropy 0.996 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Newcastle: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Sunderland: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior)."
+ ],
+ "verdict": "Newcastle 1\u20131 Sunderland is the single most probable scoreline at 11.7%: expected goals 1.83\u20131.05 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 55.3%/24.3%/20.4%.",
+ "resolved": {
+  "home_key": "England:Newcastle",
+  "away_key": "England:Sunderland",
+  "div": "E0",
+  "home_div": "E0",
+  "away_div": "E0",
+  "country": "England"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Sunderland AFC at Newcastle United FC\nCompetition: Premier League\nDate: 2026-12-06 09:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-29\n\nPRIMARY FINAL SCORE PREDICTION\n\nNewcastle United FC 1 \u2013 1 Sunderland AFC\n(modal exact score, probability 11.7%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.83\nAway: 1.05\nExpected Total: 2.88\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 55.3%\nDraw: 24.3%\nAway Win: 20.4%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 11.7%\n2. 2\u20131: 10.2%\n3. 1\u20130: 9.7%\n4. 2\u20130: 9.4%\n5. 3\u20131: 6.2%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 20.8%\nTotal 2 goals: 24.0%\nTotal 3 goals: 22.6%\nTotal 4 goals: 16.5%\nTotal 5+ goals: 16.2%\n\nBoth Teams Score: 56.2%\nClean sheet Newcastle United FC: 34.3% \u00b7 Clean sheet Sunderland AFC: 15.2%\n\nMATCH INTELLIGENCE\n\n1. Sunderland attack vs Newcastle defence: rate multiplier \u00d70.75 for the away side.\n2. Home advantage (England, fitted from results): \u00d71.23 on Newcastle's scoring rate.\n3. Independent results-only Elo: Newcastle 1714 vs Sunderland 1578 (gap +136 before home advantage).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 55.3%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9745, mean forecast 54.4%). Backtest RPS for E0: 0.2018; exact-score top-5 hit rate 46.3% (n=1249). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: MODERATE (entropy 0.996 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Newcastle United FC 1.43\u20132.28, xG Sunderland AFC 0.78\u20131.34; P(home win) 44.0%\u201366.5%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0011 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nNewcastle: INFERRED, fetched 2026-11-30 12:26 EST\n  Luk\u00e1s Horn\u00edcek (G), Lewis Hall (D), Harvey Barnes (F), Malick Thiaw (D), Joseph Willock (M), Lewis Miley (M), Daniel Burn (D), William Osula (F), Amar Dedi\u0107 (D), Yoane Wissa (F), Jacob Murphy (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.059 (log) \u00b7 continuity -0.22 \u00b7 P(backup GK) 30%\nSunderland: INFERRED, fetched 2026-11-30 12:26 EST\n  Robin Roefs (G), Noah Sadiki (M), Reinildo (D), Trai Hume (D), Nordi Mukiele (D), Luke O'Nien (D), Chemsdine Talbi (F), Wilson Isidor (F), Nilson Angulo (F), Jules Ahoka (M), Chris Rigg (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.004 (log) \u00b7 continuity -1.77 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- Newcastle: Sean Steur \u2014 injury, Doubtful, 75% chance of playing [FotMob + FPL, 2026-11-30 12:26 EST] \u2014 FPL: Illness - 75% chance of playing (updated 2026-11-29 09:30 EST)\n- Newcastle: Joelinton \u2014 injury, Mid December 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 12:26 EST] \u2014 FPL: Unspecified injury - Unknown return date (updated 2026-11-05 11:57 EST)\n- Newcastle: Ewen Jaouen \u2014 injury, Early December 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 12:26 EST] \u2014 FPL: Hamstring injury - Unknown return date (updated 2026-09-10 12:00 EDT)\n- Newcastle: Matias Fernandez-Pardo \u2014 doubtful, Unspecified injury - 75% chance of playing, 75% chance of playing [FPL, 2026-11-29 09:30 EST]\n- Sunderland: Thomas Meunier \u2014 suspension, Mid December 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 12:26 EST] \u2014 FPL: Suspended until 20 Dec (updated 2026-11-29 10:30 EST)\n- Sunderland: Enzo Le F\u00e9e \u2014 injury, Mid December 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 12:26 EST] \u2014 FPL: Knee injury - Expected back 13 Dec (updated 2026-11-29 12:00 EST)\n- Sunderland: Brian Brobbey \u2014 injury, Late November 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 12:26 EST] \u2014 FPL: Muscular injury - Unknown return date (updated 2026-11-10 06:30 EST)\n- Sunderland: Granit Xhaka \u2014 injury, Late November 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 12:26 EST] \u2014 FPL: Calf injury - Unknown return date (updated 2026-11-08 09:30 EST)\n- Sunderland: Habib Diarra \u2014 injury, Early December 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 12:26 EST] \u2014 FPL: Muscular injury - Unknown return date (updated 2026-11-01 03:30 EST)\n- Sunderland: Daniel Ballard \u2014 injury, Mid December 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 12:26 EST] \u2014 FPL: Hamstring injury - Unknown return date (updated 2026-09-25 17:30 EDT)\n- Sunderland: Romaine Mundle \u2014 injury, Early January 2027, 0% chance of playing [FotMob + FPL, 2026-11-30 12:26 EST] \u2014 FPL: Knee injury - Unknown return date (updated 2026-09-09 10:00 EDT)\n\nWEATHER AT VENUE\n\nSt. James' Park, Newcastle upon Tyne: 8.3 \u00b0C, wind 2.4 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-11-30 12:26 EST]\n\nREST & TRAVEL\n\nNewcastle: 7 days' rest, 2 matches in previous 21 days \u00b7 Sunderland: 7 days' rest, 2 in 21 days \u00b7 away travel 16.4 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 55.3% / 24.3% / 20.4%, xG 1.83\u20131.05\n- Understat xG component (validated, in ensemble): home -1.96 pp, draw +1.42 pp, away +0.55 pp; xG -0.098 / -0.023\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.07 pp, draw -0.04 pp, away -0.03 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +2.35 pp, draw -0.79 pp, away -1.55 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Newcastle: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Sunderland: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n\nFINAL VERDICT\n\nNewcastle 1\u20131 Sunderland is the single most probable scoreline at 11.7%: expected goals 1.83\u20131.05 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 55.3%/24.3%/20.4%.\n",
+ "refresh_id": "7fe4ead478294a95baae702f0f4665c6",
+ "frozen_at": "2026-11-30T17:26:15+00:00",
+ "sha256": "994b8824d15b506981058fff33fc2d90977dcee16fdf760d66d16646f9cb416f"
+}

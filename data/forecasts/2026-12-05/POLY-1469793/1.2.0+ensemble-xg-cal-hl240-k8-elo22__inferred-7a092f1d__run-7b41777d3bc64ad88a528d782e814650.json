@@ -1,0 +1,789 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-29",
+ "input_fingerprint": "79368da30e20be4b39cb45087142f31f2d13bad7c1f53cec6be11bac62bc01c7",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-11-30T17:26:10+00:00",
+ "fixture": {
+  "event_id": "POLY-1469793",
+  "home_name": "SSC Napoli",
+  "away_name": "US Lecce",
+  "competition": "Serie A",
+  "subcategory": "sea",
+  "kickoff_utc": "2026-12-05T19:45:00+00:00",
+  "kickoff_local": "2026-12-05 14:45 EST",
+  "home_matched": "Napoli",
+  "away_matched": "Lecce",
+  "match_methods": {
+   "home": {
+    "source": "SSC Napoli",
+    "matched": "Napoli",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "US Lecce",
+    "matched": "Lecce",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.6624927274395974,
+  "p_draw": 0.21290016447111051,
+  "p_away": 0.12460710808929212,
+  "xg_home": 2.007050380339966,
+  "xg_away": 0.7677191874423426,
+  "xg_total": 2.7747695677823088,
+  "median_total": 3,
+  "modal_score": {
+   "home": 2,
+   "away": 0,
+   "p": 0.12648015312846086
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.12648015312846086
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.12031506106649267
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.10368743163009686
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10007685095097807
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.08445232932302256
+   }
+  ],
+  "btts": 0.47704670038447533,
+  "totals_over": {
+   "over_0.5": 0.9371331299902999,
+   "over_1.5": 0.7741947405360525,
+   "over_2.5": 0.5271090339796771,
+   "over_3.5": 0.3017912105299393,
+   "over_4.5": 0.14451468783045446,
+   "over_5.5": 0.05962416086137499,
+   "over_6.5": 0.02123439580421695
+  },
+  "total_buckets": {
+   "0-1": 0.22580525946394767,
+   "2": 0.24708570655637535,
+   "3": 0.22531782344973778,
+   "4": 0.1572765226994849,
+   "5+": 0.14451468783045446
+  },
+  "clean_sheet_home": 0.45839270427850726,
+  "clean_sheet_away": 0.12742746534671784,
+  "home_goal_dist": [
+   0.12742746534671784,
+   0.2714992336825784,
+   0.2770597533214961,
+   0.18412309059171264,
+   0.09018418204769482,
+   0.034811207760091924,
+   0.01105495562083198,
+   0.0038401116288764125
+  ],
+  "away_goal_dist": [
+   0.45839270427850726,
+   0.3639823968843669,
+   0.13719794361746446,
+   0.033454445024785624,
+   0.006008068712696713,
+   0.0008533313197303067,
+   0.0001001548934506637,
+   1.0955268998270576e-05
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -1,
+    3
+   ]
+  },
+  "score_grid": [
+   [
+    0.062867,
+    0.042623,
+    0.016918,
+    0.004148,
+    0.00075,
+    0.000107,
+    1.3e-05
+   ],
+   [
+    0.120315,
+    0.103687,
+    0.03664,
+    0.008976,
+    0.00162,
+    0.000231,
+    2.7e-05
+   ],
+   [
+    0.12648,
+    0.100077,
+    0.039331,
+    0.009238,
+    0.001665,
+    0.000237,
+    2.8e-05
+   ],
+   [
+    0.084452,
+    0.066792,
+    0.025175,
+    0.006417,
+    0.001109,
+    0.000158,
+    1.8e-05
+   ],
+   [
+    0.041428,
+    0.03275,
+    0.012337,
+    0.003016,
+    0.000566,
+    7.7e-05,
+    9e-06
+   ],
+   [
+    0.016,
+    0.012643,
+    0.00476,
+    0.001163,
+    0.000209,
+    3.1e-05,
+    3e-06
+   ],
+   [
+    0.005083,
+    0.004015,
+    0.001511,
+    0.000369,
+    6.6e-05,
+    9e-06,
+    1e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.66402,
+  "p_draw": 0.21231,
+  "p_away": 0.12367000000000002,
+  "se": [
+   0.0010561662738413872,
+   0.0009144245838230728,
+   0.0007361240761583608
+  ],
+  "max_abs_dev_vs_exact": 0.0015272725604026371,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.564761590834025,
+   2.4877903965531494
+  ],
+  "xg_away_80": [
+   0.5548366952623388,
+   0.999267434562977
+  ],
+  "p_home_80": [
+   0.5504307937331681,
+   0.7583804317960304
+  ],
+  "p_draw_80": [
+   0.1606310478558946,
+   0.2595215675529388
+  ],
+  "p_away_80": [
+   0.07775100347865949,
+   0.19140454830005346
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.1838266814801144,
+   0.21834744302253073
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.647097816281995,
+   "p_draw": 0.22906065278306606,
+   "p_away": 0.12384153093493891,
+   "xg_home": 1.796128033262574,
+   "xg_away": 0.6446744054524692,
+   "weight": 0.0077
+  },
+  "elo": {
+   "p_home": 0.63760529693433,
+   "p_draw": 0.2119789296309991,
+   "p_away": 0.15041577343467108,
+   "xg_home": 1.9368016747046013,
+   "xg_away": 0.8146989987273351,
+   "weight": 0.3721
+  },
+  "standard_dc": {
+   "p_home": 0.6599007413337652,
+   "p_draw": 0.23105896529896072,
+   "p_away": 0.10904029336727387,
+   "xg_home": 1.7768119685938661,
+   "xg_away": 0.5759669226575296,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.40173255033716876,
+   "p_draw": 0.2655755198062457,
+   "p_away": 0.33269192985658563,
+   "xg_home": 1.352240773607286,
+   "xg_away": 1.2058041027793207,
+   "weight": 0.001
+  },
+  "xg_dc": {
+   "p_home": 0.6620798235491854,
+   "p_draw": 0.21066266647831036,
+   "p_away": 0.12725750997250432,
+   "xg_home": 1.9875602786696573,
+   "xg_away": 0.7449543669213546,
+   "weight": 0.6164
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Lecce attack vs Napoli defence: rate multiplier \u00d70.53 for the away side.",
+   "effect": 0.628
+  },
+  {
+   "text": "Independent results-only Elo: Napoli 1722 vs Lecce 1482 (gap +240 before home advantage).",
+   "effect": 0.3596
+  },
+  {
+   "text": "Home advantage (Italy, fitted from results): \u00d71.22 on Napoli's scoring rate.",
+   "effect": 0.2001
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.6624927274395973,
+  "p_draw": 0.2129001644711105,
+  "p_away": 0.1246071080892921,
+  "xg_home": 2.007050380339966,
+  "xg_away": 0.7677191874423425
+ },
+ "context": {
+  "fetched_at": "2026-11-30T17:26:10+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5749778",
+    "fetched_at": "2026-11-30T17:26:10+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": "",
+    "starters": [
+     {
+      "name": "Vanja Milinkovi\u0107-Savi\u0107",
+      "pos": "G"
+     },
+     {
+      "name": "Amir Rrahmani",
+      "pos": "D"
+     },
+     {
+      "name": "Rasmus H\u00f8jlund",
+      "pos": "F"
+     },
+     {
+      "name": "Scott McTominay",
+      "pos": "M"
+     },
+     {
+      "name": "Rafa Mar\u00edn",
+      "pos": "D"
+     },
+     {
+      "name": "Noa Lang",
+      "pos": "F"
+     },
+     {
+      "name": "Billy Gilmour",
+      "pos": "M"
+     },
+     {
+      "name": "Matteo Politano",
+      "pos": "M"
+     },
+     {
+      "name": "Math\u00edas Olivera",
+      "pos": "D"
+     },
+     {
+      "name": "Leonardo Spinazzola",
+      "pos": "M"
+     },
+     {
+      "name": "Sam Beukema",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": "2026-11-30T17:26:10+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.043,
+    "mean_continuity": -0.174,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": "",
+    "starters": [
+     {
+      "name": "Wladimiro Falcone",
+      "pos": "G"
+     },
+     {
+      "name": "Danilo Veiga",
+      "pos": "D"
+     },
+     {
+      "name": "Antonino Gallo",
+      "pos": "D"
+     },
+     {
+      "name": "Tiago Gabriel",
+      "pos": "D"
+     },
+     {
+      "name": "Oumar Ngom",
+      "pos": "M"
+     },
+     {
+      "name": "Youssef Maleh",
+      "pos": "M"
+     },
+     {
+      "name": "Jamil Siebert",
+      "pos": "D"
+     },
+     {
+      "name": "Konan N\u2019Dri",
+      "pos": "F"
+     },
+     {
+      "name": "Lassana Coulibaly",
+      "pos": "M"
+     },
+     {
+      "name": "Amar Fatah",
+      "pos": "F"
+     },
+     {
+      "name": "Kialonda Gaspar",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": "2026-11-30T17:26:10+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.164,
+    "mean_continuity": -0.286,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Kevin De Bruyne",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749778",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    },
+    {
+     "player": "Antonio Vergara",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749778",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    },
+    {
+     "player": "Alex Meret",
+     "type": "injury",
+     "expected_return": "Early January 2027",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749778",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    },
+    {
+     "player": "Giovanni Di Lorenzo",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749778",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    },
+    {
+     "player": "Stanislav Lobotka",
+     "type": "injury",
+     "expected_return": "Late December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749778",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    },
+    {
+     "player": "Beno\u00eet Badiashile",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749778",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    },
+    {
+     "player": "Alisson Santos",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749778",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    },
+    {
+     "player": "Alessandro Buongiorno",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749778",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    }
+   ],
+   "away": [
+    {
+     "player": "Mohamed Kaba",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749778",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    },
+    {
+     "player": "Santiago Pierotti",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749778",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    },
+    {
+     "player": "Ivan Ili\u0107",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749778",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 6,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "away": {
+    "rest_days": 14,
+    "n21": 1,
+    "last_match": "2026-11-21"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 342.9
+  },
+  "venue": {
+   "name": "Stadio Diego Armando Maradona",
+   "city": "Napoli",
+   "lat": 40.827974049,
+   "lon": 14.19293046
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 2.62,
+   "temp_c": 11.2,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=40.828&longitude=14.193",
+   "fetched_at": "2026-11-30T17:26:10+00:00",
+   "lat": 40.827974049,
+   "lon": 14.19293046
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 1.58,
+    "d_p_draw_pp": -0.19,
+    "d_p_away_pp": -1.39,
+    "d_xg_home": 0.036,
+    "d_xg_away": -0.042
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0213,
+    "away_rate_mult": 1.0068,
+    "d_p_home_pp": 0.71,
+    "d_p_draw_pp": -0.44,
+    "d_p_away_pp": -0.27,
+    "d_xg_home": 0.041,
+    "d_xg_away": 0.005,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9888,
+    "away_rate_mult": 0.952,
+    "d_p_home_pp": 0.44,
+    "d_p_draw_pp": 0.05,
+    "d_p_away_pp": -0.49,
+    "d_xg_home": -0.021,
+    "d_xg_away": -0.036,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 6.0,
+   "rest_a": 14.0,
+   "n21_h": 2.0,
+   "n21_a": 1.0,
+   "travel_km": 342.9223275584376,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 2.62,
+   "temp_c": 11.2
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9944,
+  "away_rate_mult": 0.9757,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.6647700935208966,
+  "p_draw": 0.21315318581016335,
+  "p_away": 0.12207672066894029,
+  "xg_home": 1.99622177386014,
+  "xg_away": 0.7496362793107073,
+  "xg_total": 2.7458580531708474,
+  "btts": 0.46871241936934144,
+  "totals_over": {
+   "over_0.5": 0.9352225501601512,
+   "over_1.5": 0.7691132206324696,
+   "over_2.5": 0.520028576601111,
+   "over_3.5": 0.2952904698543191,
+   "over_4.5": 0.14013300947677576,
+   "over_5.5": 0.05726777074000542,
+   "over_6.5": 0.020198559941699758
+  },
+  "modal_score": {
+   "home": 2,
+   "away": 0,
+   "p": 0.12883457162227527
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.12883457162227527
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.12324908509893132
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.10364416356191022
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09946004663778096
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.0855563531401677
+   }
+  ],
+  "score_grid": [
+   [
+    0.064777,
+    0.04286,
+    0.016606,
+    0.003976,
+    0.000702,
+    9.8e-05,
+    1.1e-05
+   ],
+   [
+    0.123249,
+    0.103644,
+    0.035746,
+    0.008548,
+    0.001506,
+    0.00021,
+    2.4e-05
+   ],
+   [
+    0.128835,
+    0.09946,
+    0.038147,
+    0.008746,
+    0.001539,
+    0.000214,
+    2.5e-05
+   ],
+   [
+    0.085556,
+    0.066011,
+    0.024278,
+    0.00604,
+    0.001019,
+    0.000141,
+    1.6e-05
+   ],
+   [
+    0.041749,
+    0.032194,
+    0.011833,
+    0.002823,
+    0.000517,
+    6.9e-05,
+    8e-06
+   ],
+   [
+    0.016043,
+    0.012364,
+    0.004542,
+    0.001083,
+    0.00019,
+    2.7e-05,
+    3e-06
+   ],
+   [
+    0.005072,
+    0.003907,
+    0.001434,
+    0.000342,
+    6e-05,
+    8e-06,
+    1e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "HIGH",
+  "p_max": 0.6624927274395974,
+  "entropy_nats": 0.8616260649465184,
+  "text": "Most likely result has P = 66.2%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.2% \u00b1 0.7% (n=4035, mean forecast 64.2%). Backtest RPS for I1: 0.1934; exact-score top-5 hit rate 54.0% (n=1259). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: HIGH (entropy 0.862 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Napoli: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Lecce: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior)."
+ ],
+ "verdict": "Napoli 2\u20130 Lecce is the single most probable scoreline at 12.6%: expected goals 2.01\u20130.77 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 66.2%/21.3%/12.5%.",
+ "resolved": {
+  "home_key": "Italy:Napoli",
+  "away_key": "Italy:Lecce",
+  "div": "I1",
+  "home_div": "I1",
+  "away_div": "I1",
+  "country": "Italy"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: US Lecce at SSC Napoli\nCompetition: Serie A\nDate: 2026-12-05 14:45 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-29\n\nPRIMARY FINAL SCORE PREDICTION\n\nSSC Napoli 2 \u2013 0 US Lecce\n(modal exact score, probability 12.6%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 2.01\nAway: 0.77\nExpected Total: 2.77\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 66.2%\nDraw: 21.3%\nAway Win: 12.5%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 2\u20130: 12.6%\n2. 1\u20130: 12.0%\n3. 1\u20131: 10.4%\n4. 2\u20131: 10.0%\n5. 3\u20130: 8.4%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 22.6%\nTotal 2 goals: 24.7%\nTotal 3 goals: 22.5%\nTotal 4 goals: 15.7%\nTotal 5+ goals: 14.5%\n\nBoth Teams Score: 47.7%\nClean sheet SSC Napoli: 45.8% \u00b7 Clean sheet US Lecce: 12.7%\n\nMATCH INTELLIGENCE\n\n1. Lecce attack vs Napoli defence: rate multiplier \u00d70.53 for the away side.\n2. Independent results-only Elo: Napoli 1722 vs Lecce 1482 (gap +240 before home advantage).\n3. Home advantage (Italy, fitted from results): \u00d71.22 on Napoli's scoring rate.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 66.2%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.2% \u00b1 0.7% (n=4035, mean forecast 64.2%). Backtest RPS for I1: 0.1934; exact-score top-5 hit rate 54.0% (n=1259). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: HIGH (entropy 0.862 nats of max 1.099).\nParameter-uncertainty 80% bands: xG SSC Napoli 1.56\u20132.49, xG US Lecce 0.55\u20131.00; P(home win) 55.0%\u201375.8%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0015 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nNapoli: INFERRED, fetched 2026-11-30 12:26 EST\n  Vanja Milinkovi\u0107-Savi\u0107 (G), Amir Rrahmani (D), Rasmus H\u00f8jlund (F), Scott McTominay (M), Rafa Mar\u00edn (D), Noa Lang (F), Billy Gilmour (M), Matteo Politano (M), Math\u00edas Olivera (D), Leonardo Spinazzola (M), Sam Beukema (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.043 (log) \u00b7 continuity -0.17 \u00b7 P(backup GK) 0%\nLecce: INFERRED, fetched 2026-11-30 12:26 EST\n  Wladimiro Falcone (G), Danilo Veiga (D), Antonino Gallo (D), Tiago Gabriel (D), Oumar Ngom (M), Youssef Maleh (M), Jamil Siebert (D), Konan N\u2019Dri (F), Lassana Coulibaly (M), Amar Fatah (F), Kialonda Gaspar (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.164 (log) \u00b7 continuity -0.29 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- Napoli: Kevin De Bruyne \u2014 injury, About 1-2 weeks [FotMob, 2026-11-30 12:26 EST]\n- Napoli: Antonio Vergara \u2014 injury, Mid December 2026 [FotMob, 2026-11-30 12:26 EST]\n- Napoli: Alex Meret \u2014 injury, Early January 2027 [FotMob, 2026-11-30 12:26 EST]\n- Napoli: Giovanni Di Lorenzo \u2014 injury, About 1-2 weeks [FotMob, 2026-11-30 12:26 EST]\n- Napoli: Stanislav Lobotka \u2014 injury, Late December 2026 [FotMob, 2026-11-30 12:26 EST]\n- Napoli: Beno\u00eet Badiashile \u2014 injury, Mid December 2026 [FotMob, 2026-11-30 12:26 EST]\n- Napoli: Alisson Santos \u2014 injury, Mid December 2026 [FotMob, 2026-11-30 12:26 EST]\n- Napoli: Alessandro Buongiorno \u2014 injury, Doubtful [FotMob, 2026-11-30 12:26 EST]\n- Lecce: Mohamed Kaba \u2014 injury, Mid December 2026 [FotMob, 2026-11-30 12:26 EST]\n- Lecce: Santiago Pierotti \u2014 injury, Mid December 2026 [FotMob, 2026-11-30 12:26 EST]\n- Lecce: Ivan Ili\u0107 \u2014 injury, Mid December 2026 [FotMob, 2026-11-30 12:26 EST]\n\nWEATHER AT VENUE\n\nStadio Diego Armando Maradona, Napoli: 11.2 \u00b0C, wind 2.6 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-11-30 12:26 EST]\n\nREST & TRAVEL\n\nNapoli: 6 days' rest, 2 matches in previous 21 days \u00b7 Lecce: 14 days' rest, 1 in 21 days \u00b7 away travel 342.9 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 66.2% / 21.3% / 12.5%, xG 2.01\u20130.77\n- Understat xG component (validated, in ensemble): home +1.58 pp, draw -0.19 pp, away -1.39 pp; xG +0.036 / -0.042\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.71 pp, draw -0.44 pp, away -0.27 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +0.44 pp, draw +0.05 pp, away -0.49 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Napoli: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Lecce: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n\nFINAL VERDICT\n\nNapoli 2\u20130 Lecce is the single most probable scoreline at 12.6%: expected goals 2.01\u20130.77 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 66.2%/21.3%/12.5%.\n",
+ "refresh_id": "7b41777d3bc64ad88a528d782e814650",
+ "frozen_at": "2026-11-30T17:26:10+00:00",
+ "sha256": "f50fa496142b0176dbc89f4f70a24bae122e00827a78f764b92e7c8c695304eb"
+}

@@ -1,0 +1,608 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-29",
+ "input_fingerprint": "79368da30e20be4b39cb45087142f31f2d13bad7c1f53cec6be11bac62bc01c7",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-11-30T17:26:10+00:00",
+ "fixture": {
+  "event_id": "POLY-1475017",
+  "home_name": "Hannover 96",
+  "away_name": "Hertha BSC",
+  "competition": "2. Bundesliga",
+  "subcategory": "bl2",
+  "kickoff_utc": "2026-12-05T19:30:00+00:00",
+  "kickoff_local": "2026-12-05 14:30 EST",
+  "home_matched": "Hannover",
+  "away_matched": "Hertha",
+  "match_methods": {
+   "home": {
+    "source": "Hannover 96",
+    "matched": "Hannover",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "Hertha BSC",
+    "matched": "Hertha",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.38444280313662793,
+  "p_draw": 0.2566980629737953,
+  "p_away": 0.35885913388957663,
+  "xg_home": 1.5580269613321958,
+  "xg_away": 1.4990229770822776,
+  "xg_total": 3.0570499384144734,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11936844835536217
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11936844835536217
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.08795974139347193
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.08465899772717637
+   },
+   {
+    "home": 2,
+    "away": 2,
+    "p": 0.06931229355253629
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.06764316381527939
+   }
+  ],
+  "btts": 0.6309367436139162,
+  "totals_over": {
+   "over_0.5": 0.9518565592486314,
+   "over_1.5": 0.8188700766815596,
+   "over_2.5": 0.5926720396577224,
+   "over_3.5": 0.36638105401700405,
+   "over_4.5": 0.19063941982870147,
+   "over_5.5": 0.08627262695997465,
+   "over_6.5": 0.03366200682375779
+  },
+  "total_buckets": {
+   "0-1": 0.18112992331844052,
+   "2": 0.22619803702383717,
+   "3": 0.22629098564071823,
+   "4": 0.17574163418830263,
+   "5+": 0.19063941982870147
+  },
+  "clean_sheet_home": 0.21442724055637616,
+  "clean_sheet_away": 0.20277945658107652,
+  "home_goal_dist": [
+   0.20277945658107652,
+   0.33363935088860075,
+   0.26117038953191707,
+   0.13287639098311868,
+   0.05000564211755773,
+   0.014912814297252911,
+   0.0036770472802900465,
+   0.0009389083201862275
+  ],
+  "away_goal_dist": [
+   0.21442724055637616,
+   0.3413845357817082,
+   0.257318174686882,
+   0.12542974837910814,
+   0.04501294026758682,
+   0.012747406810667366,
+   0.002973315406187153,
+   0.0007066381114841596
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -2,
+    2
+   ]
+  },
+  "score_grid": [
+   [
+    0.048143,
+    0.065343,
+    0.051503,
+    0.025304,
+    0.009136,
+    0.002598,
+    0.000608
+   ],
+   [
+    0.067643,
+    0.119368,
+    0.084659,
+    0.041524,
+    0.014967,
+    0.004249,
+    0.000992
+   ],
+   [
+    0.055326,
+    0.08796,
+    0.069312,
+    0.032571,
+    0.011721,
+    0.003322,
+    0.000775
+   ],
+   [
+    0.028369,
+    0.045034,
+    0.034001,
+    0.017324,
+    0.005973,
+    0.00169,
+    0.000393
+   ],
+   [
+    0.010736,
+    0.017018,
+    0.01283,
+    0.006264,
+    0.002342,
+    0.000635,
+    0.000148
+   ],
+   [
+    0.003213,
+    0.005086,
+    0.003829,
+    0.001867,
+    0.000669,
+    0.000197,
+    4.4e-05
+   ],
+   [
+    0.000794,
+    0.001255,
+    0.000944,
+    0.00046,
+    0.000164,
+    4.6e-05,
+    1.1e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.38167,
+  "p_draw": 0.2586,
+  "p_away": 0.35973,
+  "se": [
+   0.0010862734717832338,
+   0.0009790966244452076,
+   0.0010731363545700985
+  ],
+  "max_abs_dev_vs_exact": 0.0027728031366279215,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.1780791366773873,
+   1.9749411759378979
+  ],
+  "xg_away_80": [
+   1.1304986596154292,
+   1.8936450366902957
+  ],
+  "p_home_80": [
+   0.28199281722193115,
+   0.5076202568526226
+  ],
+  "p_draw_80": [
+   0.21660150128324823,
+   0.27570364971866884
+  ],
+  "p_away_80": [
+   0.25523746545217946,
+   0.4739644430457719
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.2048362476036263,
+   0.19143986447442074
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.3585627430730861,
+   "p_draw": 0.2655539704278466,
+   "p_away": 0.37588328649906744,
+   "xg_home": 1.3499406532923237,
+   "xg_away": 1.3877541101015116,
+   "weight": 0.0077
+  },
+  "elo": {
+   "p_home": 0.349728907104751,
+   "p_draw": 0.2465285622480622,
+   "p_away": 0.403742530647187,
+   "xg_home": 1.3967940315618999,
+   "xg_away": 1.5181009363478493,
+   "weight": 0.3721
+  },
+  "standard_dc": {
+   "p_home": 0.37269657263002315,
+   "p_draw": 0.25878574028778567,
+   "p_away": 0.36851768708219124,
+   "xg_home": 1.470837394327224,
+   "xg_away": 1.4614327869458215,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4625770175701742,
+   "p_draw": 0.24147143685180614,
+   "p_away": 0.2959515455780195,
+   "xg_home": 1.6540849932715225,
+   "xg_away": 1.2770480481740016,
+   "weight": 0.001
+  },
+  "xg_dc": {
+   "p_home": 0.4119238490035002,
+   "p_draw": 0.24738229866127648,
+   "p_away": 0.34069385233522337,
+   "xg_home": 1.6140792306945602,
+   "xg_away": 1.450414404523693,
+   "weight": 0.6164
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Home advantage (Germany, fitted from results): \u00d71.33 on Hannover's scoring rate.",
+   "effect": 0.2832
+  },
+  {
+   "text": "Hannover attack vs Hertha defence: time-weighted strength gap multiplies Hannover's scoring rate by \u00d70.84 relative to an average pairing (from 30/30 decay-weighted matches).",
+   "effect": 0.1721
+  },
+  {
+   "text": "Independent results-only Elo: Hannover 1420 vs Hertha 1518 (gap -97 before home advantage).",
+   "effect": 0.1459
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.38444280313662793,
+  "p_draw": 0.2566980629737953,
+  "p_away": 0.35885913388957663,
+  "xg_home": 1.5580269613321958,
+  "xg_away": 1.4990229770822776
+ },
+ "context": {
+  "fetched_at": "2026-11-30T17:26:10+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5881747",
+    "fetched_at": "2026-11-30T17:26:10+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "projected",
+    "source": "FotMob \u2014 XI from the side's last match on 2026-11-28 (none published for this match yet)",
+    "formation": "3-4-1-2",
+    "starters": [
+     {
+      "name": "Leo Weinkauf",
+      "pos": "G",
+      "shirt": "30"
+     },
+     {
+      "name": "Jean Hugonet",
+      "pos": "D",
+      "shirt": "4"
+     },
+     {
+      "name": "Bastian Allgeier",
+      "pos": "D",
+      "shirt": "17"
+     },
+     {
+      "name": "Boris Tomiak",
+      "pos": "D",
+      "shirt": "3"
+     },
+     {
+      "name": "Waniss Ta\u00efbi",
+      "pos": "F",
+      "shirt": "8"
+     },
+     {
+      "name": "Marcel Hartel",
+      "pos": "M",
+      "shirt": "10"
+     },
+     {
+      "name": "Franz Roggow",
+      "pos": "M",
+      "shirt": "13"
+     },
+     {
+      "name": "Maurice Neubauer",
+      "pos": "M",
+      "shirt": "33"
+     },
+     {
+      "name": "Stef\u00e1n Th\u00f3rdarson",
+      "pos": "M",
+      "shirt": "23"
+     },
+     {
+      "name": "Lars Gindorf",
+      "pos": "F",
+      "shirt": "25"
+     },
+     {
+      "name": "Husseyn Chakroun",
+      "pos": "M",
+      "shirt": "14"
+     }
+    ],
+    "fetched_at": "2026-11-30T17:26:10+00:00",
+    "note": "No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied."
+   },
+   "away": {
+    "status": "projected",
+    "source": "FotMob \u2014 XI from the side's last match on 2026-11-28 (none published for this match yet)",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "name": "Marius Gersbeck",
+      "pos": "G",
+      "shirt": "35"
+     },
+     {
+      "name": "Julian Eitschberger",
+      "pos": "D",
+      "shirt": "2"
+     },
+     {
+      "name": "Linus Gechter",
+      "pos": "D",
+      "shirt": "44"
+     },
+     {
+      "name": "Niklas Kolbe",
+      "pos": "D",
+      "shirt": "27"
+     },
+     {
+      "name": "Mads Valentin Pedersen",
+      "pos": "D",
+      "shirt": "22"
+     },
+     {
+      "name": "Paul Seguin",
+      "pos": "M",
+      "shirt": "30"
+     },
+     {
+      "name": "Kevin Sessa",
+      "pos": "M",
+      "shirt": "8"
+     },
+     {
+      "name": "Oluwaseun Adewumi",
+      "pos": "F",
+      "shirt": "19"
+     },
+     {
+      "name": "J\u00f3n Thorsteinsson",
+      "pos": "F",
+      "shirt": "23"
+     },
+     {
+      "name": "Josip Brekalo",
+      "pos": "F",
+      "shirt": "7"
+     },
+     {
+      "name": "Sebastian Gr\u00f8nning",
+      "pos": "F",
+      "shirt": "17"
+     }
+    ],
+    "fetched_at": "2026-11-30T17:26:10+00:00",
+    "note": "No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied."
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Karl Steinmann",
+     "type": "injury",
+     "expected_return": "Late November 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881747",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    },
+    {
+     "player": "Benedikt Pichler",
+     "type": "injury",
+     "expected_return": "Late November 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5881747",
+     "fetched_at": "2026-11-30T17:26:10+00:00"
+    }
+   ],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-11-28"
+   },
+   "away": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-11-28"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 238.4
+  },
+  "venue": {
+   "name": "Heinz von Heiden-Arena",
+   "city": "Hannover",
+   "lat": 52.359990781,
+   "lon": 9.731213897
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.84,
+   "temp_c": 0.4,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=52.36&longitude=9.731",
+   "fetched_at": "2026-11-30T17:26:10+00:00",
+   "lat": 52.359990781,
+   "lon": 9.731213897
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 3.98,
+    "d_p_draw_pp": 0.03,
+    "d_p_away_pp": -4.01,
+    "d_xg_home": 0.139,
+    "d_xg_away": -0.04
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0174,
+    "away_rate_mult": 1.0056,
+    "d_p_home_pp": 0.48,
+    "d_p_draw_pp": -0.17,
+    "d_p_away_pp": -0.3,
+    "d_xg_home": 0.026,
+    "d_xg_away": 0.008,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 0.9903,
+    "away_rate_mult": 0.9903,
+    "d_p_home_pp": -0.08,
+    "d_p_draw_pp": 0.14,
+    "d_p_away_pp": -0.06,
+    "d_xg_home": -0.015,
+    "d_xg_away": -0.014,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "reason": "failed validation; no live features"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 7.0,
+   "rest_a": 7.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 238.4186213417087,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.84,
+   "temp_c": 0.4
+  }
+ },
+ "lineup_simulation": {
+  "applied": false,
+  "basis": {
+   "home": "projected",
+   "away": "projected"
+  },
+  "reason": "No player ratings exist for this league, so the lineup and formation are shown but cannot change the probabilities."
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.38444280313662793,
+  "entropy_nats": 1.0843520563052576,
+  "text": "Most likely result has P = 38.4%. In the out-of-sample backtest, favourites priced 0.33\u20130.40 won 38.2% \u00b1 0.5% (n=8558, mean forecast 37.8%). Backtest RPS for D2: 0.2203; exact-score top-5 hit rate 44.6% (n=1026). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: LOW (entropy 1.084 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Hannover: lineup is PROJECTED (FotMob \u2014 XI from the side's last match on 2026-11-28 (none published for this match yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).",
+  "Hannover: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.",
+  "Hertha: lineup is PROJECTED (FotMob \u2014 XI from the side's last match on 2026-11-28 (none published for this match yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).",
+  "Hertha: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied."
+ ],
+ "verdict": "Hannover 1\u20131 Hertha is the single most probable scoreline at 11.9%: expected goals 1.56\u20131.50 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 38.4%/25.7%/35.9%.",
+ "resolved": {
+  "home_key": "Germany:Hannover",
+  "away_key": "Germany:Hertha",
+  "div": "D2",
+  "home_div": "D2",
+  "away_div": "D2",
+  "country": "Germany"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Hertha BSC at Hannover 96\nCompetition: 2. Bundesliga\nDate: 2026-12-05 14:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-29\n\nPRIMARY FINAL SCORE PREDICTION\n\nHannover 96 1 \u2013 1 Hertha BSC\n(modal exact score, probability 11.9%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.56\nAway: 1.50\nExpected Total: 3.06\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 38.4%\nDraw: 25.7%\nAway Win: 35.9%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 11.9%\n2. 2\u20131: 8.8%\n3. 1\u20132: 8.5%\n4. 2\u20132: 6.9%\n5. 1\u20130: 6.8%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 18.1%\nTotal 2 goals: 22.6%\nTotal 3 goals: 22.6%\nTotal 4 goals: 17.6%\nTotal 5+ goals: 19.1%\n\nBoth Teams Score: 63.1%\nClean sheet Hannover 96: 21.4% \u00b7 Clean sheet Hertha BSC: 20.3%\n\nMATCH INTELLIGENCE\n\n1. Home advantage (Germany, fitted from results): \u00d71.33 on Hannover's scoring rate.\n2. Hannover attack vs Hertha defence: time-weighted strength gap multiplies Hannover's scoring rate by \u00d70.84 relative to an average pairing (from 30/30 decay-weighted matches).\n3. Independent results-only Elo: Hannover 1420 vs Hertha 1518 (gap -97 before home advantage).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 38.4%. In the out-of-sample backtest, favourites priced 0.33\u20130.40 won 38.2% \u00b1 0.5% (n=8558, mean forecast 37.8%). Backtest RPS for D2: 0.2203; exact-score top-5 hit rate 44.6% (n=1026). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: LOW (entropy 1.084 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Hannover 96 1.18\u20131.97, xG Hertha BSC 1.13\u20131.89; P(home win) 28.2%\u201350.8%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0028 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nHannover: PROJECTED \u2014 FotMob \u2014 XI from the side's last match on 2026-11-28 (none published for this match yet), fetched 2026-11-30 12:26 EST (3-4-1-2)\n  Leo Weinkauf (G), Jean Hugonet (D), Bastian Allgeier (D), Boris Tomiak (D), Waniss Ta\u00efbi (F), Marcel Hartel (M), Franz Roggow (M), Maurice Neubauer (M), Stef\u00e1n Th\u00f3rdarson (M), Lars Gindorf (F), Husseyn Chakroun (M)\n  No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\nHertha: PROJECTED \u2014 FotMob \u2014 XI from the side's last match on 2026-11-28 (none published for this match yet), fetched 2026-11-30 12:26 EST (4-2-3-1)\n  Marius Gersbeck (G), Julian Eitschberger (D), Linus Gechter (D), Niklas Kolbe (D), Mads Valentin Pedersen (D), Paul Seguin (M), Kevin Sessa (M), Oluwaseun Adewumi (F), J\u00f3n Thorsteinsson (F), Josip Brekalo (F), Sebastian Gr\u00f8nning (F)\n  No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\n\nKEY ABSENCES\n\n- Hannover: Karl Steinmann \u2014 injury, Late November 2026 [FotMob, 2026-11-30 12:26 EST]\n- Hannover: Benedikt Pichler \u2014 injury, Late November 2026 [FotMob, 2026-11-30 12:26 EST]\n\nWEATHER AT VENUE\n\nHeinz von Heiden-Arena, Hannover: 0.4 \u00b0C, wind 0.8 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-11-30 12:26 EST]\n\nREST & TRAVEL\n\nHannover: 7 days' rest, 2 matches in previous 21 days \u00b7 Hertha: 7 days' rest, 2 in 21 days \u00b7 away travel 238.4 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 38.4% / 25.7% / 35.9%, xG 1.56\u20131.50\n- Understat xG component (validated, in ensemble): home +3.98 pp, draw +0.03 pp, away -4.01 pp; xG +0.139 / -0.040\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.48 pp, draw -0.17 pp, away -0.30 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home -0.08 pp, draw +0.14 pp, away -0.06 pp\n- lineup: not applied (failed validation; no live features)\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Hannover: lineup is PROJECTED (FotMob \u2014 XI from the side's last match on 2026-11-28 (none published for this match yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n- Hannover: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\n- Hertha: lineup is PROJECTED (FotMob \u2014 XI from the side's last match on 2026-11-28 (none published for this match yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n- Hertha: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\n\nFINAL VERDICT\n\nHannover 1\u20131 Hertha is the single most probable scoreline at 11.9%: expected goals 1.56\u20131.50 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 38.4%/25.7%/35.9%.\n",
+ "refresh_id": "7b41777d3bc64ad88a528d782e814650",
+ "frozen_at": "2026-11-30T17:26:10+00:00",
+ "sha256": "39f875d3acda790986bdb8fd678c8f24b64b0e90d59f2641454cc05c14e557ca"
+}

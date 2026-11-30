@@ -1,0 +1,765 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-29",
+ "input_fingerprint": "79368da30e20be4b39cb45087142f31f2d13bad7c1f53cec6be11bac62bc01c7",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-11-30T17:26:14+00:00",
+ "fixture": {
+  "event_id": "POLY-1472957",
+  "home_name": "CA Osasuna",
+  "away_name": "Elche CF",
+  "competition": "LaLiga",
+  "subcategory": "lal",
+  "kickoff_utc": "2026-12-06T13:00:00+00:00",
+  "kickoff_local": "2026-12-06 08:00 EST",
+  "home_matched": "Osasuna",
+  "away_matched": "Elche",
+  "match_methods": {
+   "home": {
+    "source": "CA Osasuna",
+    "matched": "Osasuna",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "Elche CF",
+    "matched": "Elche",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.4513484964129185,
+  "p_draw": 0.2725386164537172,
+  "p_away": 0.27611288713336424,
+  "xg_home": 1.5134769056961987,
+  "xg_away": 1.1404401767190266,
+  "xg_total": 2.6539170824152256,
+  "median_total": 2,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.13270048129123357
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.13270048129123357
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.10082287709678892
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09517750251864383
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.07947082015938854
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.07434967524549725
+   }
+  ],
+  "btts": 0.5485044496079766,
+  "totals_over": {
+   "over_0.5": 0.9280489644668576,
+   "over_1.5": 0.7528764121245715,
+   "over_2.5": 0.49674457230407587,
+   "over_3.5": 0.2751646167750035,
+   "over_4.5": 0.12657858342236242,
+   "over_5.5": 0.05031964444683421,
+   "over_6.5": 0.0171502473643534
+  },
+  "total_buckets": {
+   "0-1": 0.24712358787542874,
+   "2": 0.2561318398204954,
+   "3": 0.22157995552907234,
+   "4": 0.1485860333526411,
+   "5+": 0.12657858342236242
+  },
+  "clean_sheet_home": 0.3114700115456909,
+  "clean_sheet_away": 0.21197657437947504,
+  "home_goal_dist": [
+   0.21197657437947504,
+   0.3392102342936364,
+   0.25788280169645517,
+   0.1273110816452954,
+   0.04636688095562875,
+   0.013330611155869266,
+   0.003157198708828373,
+   0.0007646171648115798
+  ],
+  "away_goal_dist": [
+   0.3114700115456909,
+   0.3731526864387681,
+   0.21155269989219463,
+   0.07754300199667341,
+   0.020918457924097196,
+   0.004450959882377859,
+   0.0007796240517081701,
+   0.000132558268489777
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -2,
+    2
+   ]
+  },
+  "score_grid": [
+   [
+    0.071951,
+    0.07435,
+    0.043961,
+    0.016203,
+    0.004386,
+    0.000935,
+    0.000164
+   ],
+   [
+    0.100823,
+    0.1327,
+    0.070744,
+    0.026073,
+    0.007058,
+    0.001504,
+    0.000264
+   ],
+   [
+    0.079471,
+    0.095178,
+    0.05647,
+    0.01997,
+    0.005406,
+    0.001152,
+    0.000202
+   ],
+   [
+    0.039456,
+    0.047251,
+    0.026901,
+    0.010331,
+    0.002683,
+    0.000572,
+    0.0001
+   ],
+   [
+    0.014405,
+    0.01725,
+    0.00982,
+    0.003619,
+    0.001021,
+    0.000209,
+    3.7e-05
+   ],
+   [
+    0.004145,
+    0.004963,
+    0.002825,
+    0.001041,
+    0.000282,
+    6.3e-05,
+    1.1e-05
+   ],
+   [
+    0.000982,
+    0.001176,
+    0.000669,
+    0.000247,
+    6.7e-05,
+    1.4e-05,
+    3e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.45359499999999997,
+  "p_draw": 0.272545,
+  "p_away": 0.27386,
+  "se": [
+   0.0011132083721725238,
+   0.0009956511009761402,
+   0.0009971476831442774
+  ],
+  "max_abs_dev_vs_exact": 0.0022528871333642453,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.159540097862394,
+   1.9002802705533806
+  ],
+  "xg_away_80": [
+   0.8613918867875275,
+   1.439079294555267
+  ],
+  "p_home_80": [
+   0.34680433149244017,
+   0.5678180986817738
+  ],
+  "p_draw_80": [
+   0.23012560241098842,
+   0.2960387236232627
+  ],
+  "p_away_80": [
+   0.19498601563439238,
+   0.3751648018688982
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.19584617865864926,
+   0.19046178734029962
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.41773370678384647,
+   "p_draw": 0.2729700812196247,
+   "p_away": 0.3092962119965288,
+   "xg_home": 1.4040149547451701,
+   "xg_away": 1.1729621621915285,
+   "weight": 0.0077
+  },
+  "elo": {
+   "p_home": 0.43737966508177206,
+   "p_draw": 0.2629572957924992,
+   "p_away": 0.29966303912572867,
+   "xg_home": 1.4258902967009952,
+   "xg_away": 1.1329427145114692,
+   "weight": 0.3721
+  },
+  "standard_dc": {
+   "p_home": 0.44266712416614284,
+   "p_draw": 0.2580862918501859,
+   "p_away": 0.29924658398367127,
+   "xg_home": 1.5982207208770465,
+   "xg_away": 1.2769424329317436,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4484389384620159,
+   "p_draw": 0.2528426865740567,
+   "p_away": 0.2987183749639276,
+   "xg_home": 1.526309516765387,
+   "xg_away": 1.1986836004169568,
+   "weight": 0.001
+  },
+  "xg_dc": {
+   "p_home": 0.4610583840126141,
+   "p_draw": 0.2633161437560795,
+   "p_away": 0.2756254722313063,
+   "xg_home": 1.5311661238307477,
+   "xg_away": 1.128735132310971,
+   "weight": 0.6164
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Home advantage (Spain, fitted from results): \u00d71.29 on Osasuna's scoring rate.",
+   "effect": 0.2571
+  },
+  {
+   "text": "Osasuna attack vs Elche defence: time-weighted strength gap multiplies Osasuna's scoring rate by \u00d70.90 relative to an average pairing (from 34/35 decay-weighted matches).",
+   "effect": 0.1067
+  },
+  {
+   "text": "Context \u2014 Understat xG component (validated, in ensemble): home win +1.6 pp, draw +0.0 pp, away win -1.6 pp (xG +0.07 / -0.00).",
+   "effect": 0.0465
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.4513484964129185,
+  "p_draw": 0.2725386164537172,
+  "p_away": 0.27611288713336424,
+  "xg_home": 1.5134769056961987,
+  "xg_away": 1.1404401767190266
+ },
+ "context": {
+  "fetched_at": "2026-11-30T17:26:14+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5868156",
+    "fetched_at": "2026-11-30T17:26:14+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": "",
+    "starters": [
+     {
+      "name": "Sergio Herrera",
+      "pos": "G"
+     },
+     {
+      "name": "Ante Budimir",
+      "pos": "F"
+     },
+     {
+      "name": "Jon Moncayola",
+      "pos": "M"
+     },
+     {
+      "name": "Alejandro Catena",
+      "pos": "D"
+     },
+     {
+      "name": "Moi G\u00f3mez",
+      "pos": "M"
+     },
+     {
+      "name": "Rub\u00e9n Garc\u00eda",
+      "pos": "F"
+     },
+     {
+      "name": "Valentin Rosier",
+      "pos": "D"
+     },
+     {
+      "name": "Lucas Torr\u00f3",
+      "pos": "M"
+     },
+     {
+      "name": "Ra\u00fal Moro",
+      "pos": "F"
+     },
+     {
+      "name": "Flavien Boyomo",
+      "pos": "D"
+     },
+     {
+      "name": "Iker Mu\u00f1oz",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": "2026-11-30T17:26:14+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.033,
+    "mean_continuity": -0.096,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": "",
+    "starters": [
+     {
+      "name": "Mat\u00edas Dituro",
+      "pos": "G"
+     },
+     {
+      "name": "V\u00edctor Chust",
+      "pos": "D"
+     },
+     {
+      "name": "Germ\u00e1n Valera",
+      "pos": "M"
+     },
+     {
+      "name": "Javi Morcillo",
+      "pos": "M"
+     },
+     {
+      "name": "Roy Revivo",
+      "pos": "D"
+     },
+     {
+      "name": "Gonzalo Villar",
+      "pos": "M"
+     },
+     {
+      "name": "Fer Ni\u00f1o",
+      "pos": "F"
+     },
+     {
+      "name": "Buba Sangar\u00e9",
+      "pos": "D"
+     },
+     {
+      "name": "Federico Redondo",
+      "pos": "D"
+     },
+     {
+      "name": "Lucas Cepeda",
+      "pos": "M"
+     },
+     {
+      "name": "Martim Neto",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": "2026-11-30T17:26:14+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.129,
+    "mean_continuity": -0.672,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Rockson Yeboah",
+     "type": "injury",
+     "expected_return": "Early January 2027",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868156",
+     "fetched_at": "2026-11-30T17:26:14+00:00"
+    },
+    {
+     "player": "Abel Bretones",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868156",
+     "fetched_at": "2026-11-30T17:26:14+00:00"
+    },
+    {
+     "player": "Aitor Fern\u00e1ndez",
+     "type": "injury",
+     "expected_return": "Late December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868156",
+     "fetched_at": "2026-11-30T17:26:14+00:00"
+    },
+    {
+     "player": "Asier Bonel",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868156",
+     "fetched_at": "2026-11-30T17:26:14+00:00"
+    }
+   ],
+   "away": [
+    {
+     "player": "Adam Boayar",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868156",
+     "fetched_at": "2026-11-30T17:26:14+00:00"
+    },
+    {
+     "player": "Rub\u00e9n S\u00e1nchez",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868156",
+     "fetched_at": "2026-11-30T17:26:14+00:00"
+    },
+    {
+     "player": "Thomas Lemar",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868156",
+     "fetched_at": "2026-11-30T17:26:14+00:00"
+    },
+    {
+     "player": "Yago Santiago",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868156",
+     "fetched_at": "2026-11-30T17:26:14+00:00"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "away": {
+    "rest_days": 8,
+    "n21": 2,
+    "last_match": "2026-11-28"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 510.3
+  },
+  "venue": {
+   "name": "Estadio El Sadar",
+   "city": "Pamplona (Iru\u00f1ea)",
+   "lat": 42.796676994,
+   "lon": -1.637141258
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.565,
+   "temp_c": 9.8,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=42.797&longitude=-1.637",
+   "fetched_at": "2026-11-30T17:26:14+00:00",
+   "lat": 42.796676994,
+   "lon": -1.637141258
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 1.55,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": -1.55,
+    "d_xg_home": 0.067,
+    "d_xg_away": -0.004
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0259,
+    "away_rate_mult": 1.0083,
+    "d_p_home_pp": 0.77,
+    "d_p_draw_pp": -0.36,
+    "d_p_away_pp": -0.4,
+    "d_xg_home": 0.038,
+    "d_xg_away": 0.009,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0178,
+    "away_rate_mult": 0.951,
+    "d_p_home_pp": 1.92,
+    "d_p_draw_pp": -0.13,
+    "d_p_away_pp": -1.79,
+    "d_xg_home": 0.026,
+    "d_xg_away": -0.053,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 7.0,
+   "rest_a": 8.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 510.33174193694407,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.565,
+   "temp_c": 9.8
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.0089,
+  "away_rate_mult": 0.9752,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.46098861314674755,
+  "p_draw": 0.27199448085224887,
+  "p_away": 0.26701690600100364,
+  "xg_home": 1.5261368076884392,
+  "xg_away": 1.1134317359483128,
+  "xg_total": 2.639568543636752,
+  "btts": 0.5433054581156488,
+  "totals_over": {
+   "over_0.5": 0.9269727687221953,
+   "over_1.5": 0.7501539360560443,
+   "over_2.5": 0.49313181974859616,
+   "over_3.5": 0.2719874991988687,
+   "over_4.5": 0.12453898868874198,
+   "over_5.5": 0.04926655476939794,
+   "over_6.5": 0.0167097616126984
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.13248141416209952
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.13248141416209952
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.10323027075693104
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09586229612902455
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08209855202969224
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.07358856190921995
+   }
+  ],
+  "score_grid": [
+   [
+    0.073027,
+    0.073589,
+    0.042442,
+    0.015263,
+    0.004033,
+    0.000839,
+    0.000144
+   ],
+   [
+    0.10323,
+    0.132481,
+    0.068885,
+    0.024768,
+    0.006543,
+    0.001361,
+    0.000233
+   ],
+   [
+    0.082099,
+    0.095862,
+    0.055468,
+    0.019135,
+    0.005054,
+    0.001051,
+    0.00018
+   ],
+   [
+    0.041134,
+    0.048022,
+    0.026659,
+    0.009986,
+    0.002531,
+    0.000526,
+    9e-05
+   ],
+   [
+    0.015158,
+    0.017693,
+    0.009821,
+    0.00353,
+    0.000971,
+    0.000194,
+    3.3e-05
+   ],
+   [
+    0.004403,
+    0.005138,
+    0.002852,
+    0.001025,
+    0.000271,
+    5.9e-05,
+    1e-05
+   ],
+   [
+    0.001053,
+    0.001229,
+    0.000682,
+    0.000245,
+    6.5e-05,
+    1.3e-05,
+    2e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.4513484964129185,
+  "entropy_nats": 1.068690344651494,
+  "text": "Most likely result has P = 45.1%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.5% \u00b1 0.4% (n=17312, mean forecast 44.7%). Backtest RPS for SP1: 0.1930; exact-score top-5 hit rate 55.0% (n=1268). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: LOW (entropy 1.069 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Osasuna: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Elche: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior)."
+ ],
+ "verdict": "Osasuna 1\u20131 Elche is the single most probable scoreline at 13.3%: expected goals 1.51\u20131.14 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 45.1%/27.3%/27.6%.",
+ "resolved": {
+  "home_key": "Spain:Osasuna",
+  "away_key": "Spain:Elche",
+  "div": "SP1",
+  "home_div": "SP1",
+  "away_div": "SP1",
+  "country": "Spain"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Elche CF at CA Osasuna\nCompetition: LaLiga\nDate: 2026-12-06 08:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-29\n\nPRIMARY FINAL SCORE PREDICTION\n\nCA Osasuna 1 \u2013 1 Elche CF\n(modal exact score, probability 13.3%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.51\nAway: 1.14\nExpected Total: 2.65\nMedian Total: 2\n\nRESULT PROBABILITIES\n\nHome Win: 45.1%\nDraw: 27.3%\nAway Win: 27.6%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 13.3%\n2. 1\u20130: 10.1%\n3. 2\u20131: 9.5%\n4. 2\u20130: 7.9%\n5. 0\u20131: 7.4%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 24.7%\nTotal 2 goals: 25.6%\nTotal 3 goals: 22.2%\nTotal 4 goals: 14.9%\nTotal 5+ goals: 12.7%\n\nBoth Teams Score: 54.9%\nClean sheet CA Osasuna: 31.1% \u00b7 Clean sheet Elche CF: 21.2%\n\nMATCH INTELLIGENCE\n\n1. Home advantage (Spain, fitted from results): \u00d71.29 on Osasuna's scoring rate.\n2. Osasuna attack vs Elche defence: time-weighted strength gap multiplies Osasuna's scoring rate by \u00d70.90 relative to an average pairing (from 34/35 decay-weighted matches).\n3. Context \u2014 Understat xG component (validated, in ensemble): home win +1.6 pp, draw +0.0 pp, away win -1.6 pp (xG +0.07 / -0.00).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 45.1%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.5% \u00b1 0.4% (n=17312, mean forecast 44.7%). Backtest RPS for SP1: 0.1930; exact-score top-5 hit rate 55.0% (n=1268). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: LOW (entropy 1.069 nats of max 1.099).\nParameter-uncertainty 80% bands: xG CA Osasuna 1.16\u20131.90, xG Elche CF 0.86\u20131.44; P(home win) 34.7%\u201356.8%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0023 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nOsasuna: INFERRED, fetched 2026-11-30 12:26 EST\n  Sergio Herrera (G), Ante Budimir (F), Jon Moncayola (M), Alejandro Catena (D), Moi G\u00f3mez (M), Rub\u00e9n Garc\u00eda (F), Valentin Rosier (D), Lucas Torr\u00f3 (M), Ra\u00fal Moro (F), Flavien Boyomo (D), Iker Mu\u00f1oz (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.033 (log) \u00b7 continuity -0.10 \u00b7 P(backup GK) 0%\nElche: INFERRED, fetched 2026-11-30 12:26 EST\n  Mat\u00edas Dituro (G), V\u00edctor Chust (D), Germ\u00e1n Valera (M), Javi Morcillo (M), Roy Revivo (D), Gonzalo Villar (M), Fer Ni\u00f1o (F), Buba Sangar\u00e9 (D), Federico Redondo (D), Lucas Cepeda (M), Martim Neto (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.129 (log) \u00b7 continuity -0.67 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- Osasuna: Rockson Yeboah \u2014 injury, Early January 2027 [FotMob, 2026-11-30 12:26 EST]\n- Osasuna: Abel Bretones \u2014 injury, About 1-2 weeks [FotMob, 2026-11-30 12:26 EST]\n- Osasuna: Aitor Fern\u00e1ndez \u2014 injury, Late December 2026 [FotMob, 2026-11-30 12:26 EST]\n- Osasuna: Asier Bonel \u2014 injury, Doubtful [FotMob, 2026-11-30 12:26 EST]\n- Elche: Adam Boayar \u2014 injury, Doubtful [FotMob, 2026-11-30 12:26 EST]\n- Elche: Rub\u00e9n S\u00e1nchez \u2014 injury, Mid December 2026 [FotMob, 2026-11-30 12:26 EST]\n- Elche: Thomas Lemar \u2014 injury, Mid December 2026 [FotMob, 2026-11-30 12:26 EST]\n- Elche: Yago Santiago \u2014 injury, Doubtful [FotMob, 2026-11-30 12:26 EST]\n\nWEATHER AT VENUE\n\nEstadio El Sadar, Pamplona (Iru\u00f1ea): 9.8 \u00b0C, wind 0.6 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-11-30 12:26 EST]\n\nREST & TRAVEL\n\nOsasuna: 7 days' rest, 2 matches in previous 21 days \u00b7 Elche: 8 days' rest, 2 in 21 days \u00b7 away travel 510.3 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 45.1% / 27.3% / 27.6%, xG 1.51\u20131.14\n- Understat xG component (validated, in ensemble): home +1.55 pp, draw +0.00 pp, away -1.55 pp; xG +0.067 / -0.004\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.77 pp, draw -0.36 pp, away -0.40 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +1.92 pp, draw -0.13 pp, away -1.79 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Osasuna: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Elche: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n\nFINAL VERDICT\n\nOsasuna 1\u20131 Elche is the single most probable scoreline at 13.3%: expected goals 1.51\u20131.14 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 45.1%/27.3%/27.6%.\n",
+ "refresh_id": "7fe4ead478294a95baae702f0f4665c6",
+ "frozen_at": "2026-11-30T17:26:14+00:00",
+ "sha256": "55eb413903229759e12582090f4dd882c73fcfd6406304067ee3e3fd420c5cf5"
+}
