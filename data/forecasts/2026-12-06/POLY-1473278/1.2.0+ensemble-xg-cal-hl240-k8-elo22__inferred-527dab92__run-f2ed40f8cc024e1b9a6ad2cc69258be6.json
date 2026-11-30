@@ -1,0 +1,757 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-27",
+ "input_fingerprint": "1b07be5dbe1a0f66acfcf8ff798b9c20a5a5853fa2defe66e39642713d7cce81",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-11-30T09:50:37+00:00",
+ "fixture": {
+  "event_id": "POLY-1473278",
+  "home_name": "ES Troyes AC",
+  "away_name": "Olympique Lyonnais",
+  "competition": "Ligue 1",
+  "subcategory": "fl1",
+  "kickoff_utc": "2026-12-06T14:00:00+00:00",
+  "kickoff_local": "2026-12-06 09:00 EST",
+  "home_matched": "Troyes",
+  "away_matched": "Lyon",
+  "match_methods": {
+   "home": {
+    "source": "ES Troyes AC",
+    "matched": "Troyes",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "Olympique Lyonnais",
+    "matched": "Lyon",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.2539015821949454,
+  "p_draw": 0.2623799032104431,
+  "p_away": 0.48371851459461146,
+  "xg_home": 1.113461740724442,
+  "xg_away": 1.618907162132888,
+  "xg_total": 2.7323689028573304,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.12742150215201126
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.12742150215201126
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.09904238080191384
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.09721389286199845
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.08371808302961964
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.06749661750250541
+   }
+  ],
+  "btts": 0.5530681573442404,
+  "totals_over": {
+   "over_0.5": 0.9329683735993731,
+   "over_1.5": 0.7664293752949538,
+   "over_2.5": 0.5158646016745132,
+   "over_3.5": 0.29279649241444017,
+   "over_4.5": 0.13866835796548838,
+   "over_5.5": 0.056885773700181774,
+   "over_6.5": 0.02008795675044853
+  },
+  "total_buckets": {
+   "0-1": 0.2335706247050462,
+   "2": 0.25056477362044055,
+   "3": 0.22306810926007303,
+   "4": 0.15412813444895182,
+   "5+": 0.13866835796548838
+  },
+  "clean_sheet_home": 0.19310946177902405,
+  "clean_sheet_away": 0.3208540072773624,
+  "home_goal_dist": [
+   0.3208540072773624,
+   0.37383530209930665,
+   0.2067106720175827,
+   0.07408321890034436,
+   0.01959129576504542,
+   0.004098508002396427,
+   0.0007080116974478059,
+   0.00011898424051421613
+  ],
+  "away_goal_dist": [
+   0.19310946177902405,
+   0.32488417028924094,
+   0.26279259255862136,
+   0.13983994868123847,
+   0.05563178629861605,
+   0.0177054313533018,
+   0.004703189996035289,
+   0.0013334190439221036
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    2
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -3,
+    1
+   ]
+  },
+  "score_grid": [
+   [
+    0.067032,
+    0.099042,
+    0.083718,
+    0.045123,
+    0.018125,
+    0.005814,
+    0.001555
+   ],
+   [
+    0.067497,
+    0.127422,
+    0.097214,
+    0.052055,
+    0.02077,
+    0.006619,
+    0.00176
+   ],
+   [
+    0.039425,
+    0.066392,
+    0.056095,
+    0.028637,
+    0.011351,
+    0.003593,
+    0.000949
+   ],
+   [
+    0.014338,
+    0.024013,
+    0.019352,
+    0.01066,
+    0.004028,
+    0.001267,
+    0.000332
+   ],
+   [
+    0.00384,
+    0.006397,
+    0.005125,
+    0.002692,
+    0.001097,
+    0.000329,
+    8.6e-05
+   ],
+   [
+    0.000812,
+    0.001345,
+    0.001072,
+    0.00056,
+    0.000217,
+    7e-05,
+    1.7e-05
+   ],
+   [
+    0.000142,
+    0.000233,
+    0.000185,
+    9.6e-05,
+    3.7e-05,
+    1.1e-05,
+    3e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.254585,
+  "p_draw": 0.26274000000000003,
+  "p_away": 0.482675,
+  "se": [
+   0.0009740931109883695,
+   0.0009841435169730074,
+   0.0011173626187925745
+  ],
+  "max_abs_dev_vs_exact": 0.0010435145946114388,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   0.8354355827338866,
+   1.4192603641029478
+  ],
+  "xg_away_80": [
+   1.1909747946136187,
+   2.081359865341512
+  ],
+  "p_home_80": [
+   0.17712015474824716,
+   0.3632094421716052
+  ],
+  "p_draw_80": [
+   0.2139680745784517,
+   0.29122086655500873
+  ],
+  "p_away_80": [
+   0.35516621319392044,
+   0.6006388377744182
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.21010313913834658,
+   0.20717702299316543
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.25182895420319795,
+   "p_draw": 0.2691085849902502,
+   "p_away": 0.4790624608065517,
+   "xg_home": 1.0164291453053829,
+   "xg_away": 1.4993308959619709,
+   "weight": 0.0077
+  },
+  "elo": {
+   "p_home": 0.2107528203042045,
+   "p_draw": 0.22779671680408758,
+   "p_away": 0.5614504628917079,
+   "xg_home": 1.0318954895568637,
+   "xg_away": 1.8333679069256863,
+   "weight": 0.3721
+  },
+  "standard_dc": {
+   "p_home": 0.21890680849810612,
+   "p_draw": 0.25872624658084886,
+   "p_away": 0.5223669449210449,
+   "xg_home": 0.9772586705996743,
+   "xg_away": 1.6387573974632503,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4458870067103181,
+   "p_draw": 0.24483702415909522,
+   "p_away": 0.3092759691305866,
+   "xg_home": 1.6003218680480662,
+   "xg_away": 1.2935310559387128,
+   "weight": 0.001
+  },
+  "xg_dc": {
+   "p_home": 0.2947347620910534,
+   "p_draw": 0.2695180963166238,
+   "p_away": 0.4357471415923228,
+   "xg_home": 1.148414338221159,
+   "xg_away": 1.4504701940612725,
+   "weight": 0.6164
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Independent results-only Elo: Troyes 1473 vs Lyon 1714 (gap -241 before home advantage).",
+   "effect": 0.3614
+  },
+  {
+   "text": "Troyes attack vs Lyon defence: time-weighted strength gap multiplies Troyes's scoring rate by \u00d70.71 relative to an average pairing (from 28/29 decay-weighted matches).",
+   "effect": 0.3364
+  },
+  {
+   "text": "Context \u2014 Understat xG component (validated, in ensemble): home win +5.2 pp, draw +2.8 pp, away win -8.0 pp (xG +0.07 / -0.24).",
+   "effect": 0.24
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.2539015821949454,
+  "p_draw": 0.2623799032104431,
+  "p_away": 0.48371851459461146,
+  "xg_home": 1.113461740724442,
+  "xg_away": 1.618907162132888
+ },
+ "context": {
+  "fetched_at": "2026-11-30T09:50:37+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5803017",
+    "fetched_at": "2026-11-30T09:50:37+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Hillel Konat\u00e9",
+      "pos": "G"
+     },
+     {
+      "name": "Adrien Monfray",
+      "pos": "D"
+     },
+     {
+      "name": "Antoine Mille",
+      "pos": "M"
+     },
+     {
+      "name": "Mouhamed Diop",
+      "pos": "M"
+     },
+     {
+      "name": "Dermane Karim",
+      "pos": "M"
+     },
+     {
+      "name": "Michel Diaz",
+      "pos": "D"
+     },
+     {
+      "name": "Lucas Maronnier",
+      "pos": "D"
+     },
+     {
+      "name": "Merwan Ifnaou",
+      "pos": "F"
+     },
+     {
+      "name": "Renaud Ripart",
+      "pos": "F"
+     },
+     {
+      "name": "Kandet Diawara",
+      "pos": "F"
+     },
+     {
+      "name": "J\u00e9r\u00e9my Le Douaron",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": "2026-11-30T09:50:37+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.169,
+    "mean_continuity": -0.661,
+    "p_backup_gk": 0.285
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Dominik Greif",
+      "pos": "G"
+     },
+     {
+      "name": "Zachary Athekame",
+      "pos": "D"
+     },
+     {
+      "name": "Moussa Niakhat\u00e9",
+      "pos": "D"
+     },
+     {
+      "name": "Corentin Tolisso",
+      "pos": "M"
+     },
+     {
+      "name": "Abner",
+      "pos": "D"
+     },
+     {
+      "name": "Felix Bacher",
+      "pos": "D"
+     },
+     {
+      "name": "Tanner Tessmann",
+      "pos": "M"
+     },
+     {
+      "name": "Ernest Nuamah",
+      "pos": "F"
+     },
+     {
+      "name": "Khalis Merah",
+      "pos": "F"
+     },
+     {
+      "name": "Keito Nakamura",
+      "pos": "F"
+     },
+     {
+      "name": "Ka\u00efl Boudache",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": "2026-11-30T09:50:37+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.159,
+    "mean_continuity": -0.443,
+    "p_backup_gk": 0.315
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Paolo Gozzi",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5803017",
+     "fetched_at": "2026-11-30T09:50:37+00:00"
+    }
+   ],
+   "away": [
+    {
+     "player": "Julien Duranville",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5803017",
+     "fetched_at": "2026-11-30T09:50:37+00:00"
+    },
+    {
+     "player": "Mads Bidstrup",
+     "type": "injury",
+     "expected_return": "About a week",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5803017",
+     "fetched_at": "2026-11-30T09:50:37+00:00"
+    },
+    {
+     "player": "Clinton Mata",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5803017",
+     "fetched_at": "2026-11-30T09:50:37+00:00"
+    },
+    {
+     "player": "Tyler Morton",
+     "type": "injury",
+     "expected_return": "Early February 2027",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5803017",
+     "fetched_at": "2026-11-30T09:50:37+00:00"
+    },
+    {
+     "player": "Pavel \u0160ulc",
+     "type": "injury",
+     "expected_return": "Early January 2027",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5803017",
+     "fetched_at": "2026-11-30T09:50:37+00:00"
+    },
+    {
+     "player": "Mohamed Ou\u00e9draogo",
+     "type": "injury",
+     "expected_return": "Late June 2027",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5803017",
+     "fetched_at": "2026-11-30T09:50:37+00:00"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 16,
+    "n21": 1,
+    "last_match": "2026-11-20"
+   },
+   "away": {
+    "rest_days": 15,
+    "n21": 1,
+    "last_match": "2026-11-21"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 290.5
+  },
+  "venue": {
+   "name": "Stade de l'Aube",
+   "city": "Troyes",
+   "lat": 48.307532778,
+   "lon": 4.098485112
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.855,
+   "temp_c": 5.9,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=48.308&longitude=4.098",
+   "fetched_at": "2026-11-30T09:50:37+00:00",
+   "lat": 48.307532778,
+   "lon": 4.098485112
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 5.24,
+    "d_p_draw_pp": 2.76,
+    "d_p_away_pp": -8.0,
+    "d_xg_home": 0.073,
+    "d_xg_away": -0.24
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0195,
+    "away_rate_mult": 1.0063,
+    "d_p_home_pp": 0.36,
+    "d_p_draw_pp": -0.12,
+    "d_p_away_pp": -0.24,
+    "d_xg_home": 0.021,
+    "d_xg_away": 0.01,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0496,
+    "away_rate_mult": 1.0551,
+    "d_p_home_pp": -0.03,
+    "d_p_draw_pp": -0.89,
+    "d_p_away_pp": 0.92,
+    "d_xg_home": 0.054,
+    "d_xg_away": 0.088,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 16.0,
+   "rest_a": 15.0,
+   "n21_h": 1.0,
+   "n21_a": 1.0,
+   "travel_km": 290.49887999194243,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.855,
+   "temp_c": 5.9
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.0245,
+  "away_rate_mult": 1.0272,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.25370443629871353,
+  "p_draw": 0.257970270666502,
+  "p_away": 0.48832529303478445,
+  "xg_home": 1.1400327395571002,
+  "xg_away": 1.6622951125679764,
+  "xg_total": 2.8023278521250763,
+  "btts": 0.5655437388170549,
+  "totals_over": {
+   "over_0.5": 0.9375863786465195,
+   "over_1.5": 0.7784855575429644,
+   "over_2.5": 0.5328728323824609,
+   "over_3.5": 0.3084825392838103,
+   "over_4.5": 0.14936956353552705,
+   "over_5.5": 0.06271289401832286,
+   "over_6.5": 0.022690552209734142
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.12481874140440395
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.12481874140440395
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.09781158223314458
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.0947066599441504
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.08224135329061123
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.0666473484879158
+   }
+  ],
+  "score_grid": [
+   [
+    0.062414,
+    0.094707,
+    0.082241,
+    0.045555,
+    0.018811,
+    0.006206,
+    0.001708
+   ],
+   [
+    0.064394,
+    0.124819,
+    0.097812,
+    0.053815,
+    0.02207,
+    0.007232,
+    0.001977
+   ],
+   [
+    0.038553,
+    0.066647,
+    0.057827,
+    0.030327,
+    0.012353,
+    0.00402,
+    0.001092
+   ],
+   [
+    0.014376,
+    0.024711,
+    0.020447,
+    0.011568,
+    0.004491,
+    0.001451,
+    0.000392
+   ],
+   [
+    0.003949,
+    0.006751,
+    0.005552,
+    0.002995,
+    0.001254,
+    0.000386,
+    0.000103
+   ],
+   [
+    0.000857,
+    0.001456,
+    0.001191,
+    0.000638,
+    0.000255,
+    8.5e-05,
+    2.2e-05
+   ],
+   [
+    0.000153,
+    0.000259,
+    0.000211,
+    0.000112,
+    4.5e-05,
+    1.4e-05,
+    4e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.48371851459461146,
+  "entropy_nats": 1.0504063510920094,
+  "text": "Most likely result has P = 48.4%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.5% \u00b1 0.4% (n=17312, mean forecast 44.7%). Backtest RPS for F1: 0.2074; exact-score top-5 hit rate 45.4% (n=1017). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: LOW (entropy 1.050 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Troyes: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Lyon: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior)."
+ ],
+ "verdict": "Troyes 1\u20131 Lyon is the single most probable scoreline at 12.7%: expected goals 1.11\u20131.62 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 25.4%/26.2%/48.4%.",
+ "resolved": {
+  "home_key": "France:Troyes",
+  "away_key": "France:Lyon",
+  "div": "F1",
+  "home_div": "F1",
+  "away_div": "F1",
+  "country": "France"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Olympique Lyonnais at ES Troyes AC\nCompetition: Ligue 1\nDate: 2026-12-06 09:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-27\n\nPRIMARY FINAL SCORE PREDICTION\n\nES Troyes AC 1 \u2013 1 Olympique Lyonnais\n(modal exact score, probability 12.7%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.11\nAway: 1.62\nExpected Total: 2.73\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 25.4%\nDraw: 26.2%\nAway Win: 48.4%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 12.7%\n2. 0\u20131: 9.9%\n3. 1\u20132: 9.7%\n4. 0\u20132: 8.4%\n5. 1\u20130: 6.7%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 23.4%\nTotal 2 goals: 25.1%\nTotal 3 goals: 22.3%\nTotal 4 goals: 15.4%\nTotal 5+ goals: 13.9%\n\nBoth Teams Score: 55.3%\nClean sheet ES Troyes AC: 19.3% \u00b7 Clean sheet Olympique Lyonnais: 32.1%\n\nMATCH INTELLIGENCE\n\n1. Independent results-only Elo: Troyes 1473 vs Lyon 1714 (gap -241 before home advantage).\n2. Troyes attack vs Lyon defence: time-weighted strength gap multiplies Troyes's scoring rate by \u00d70.71 relative to an average pairing (from 28/29 decay-weighted matches).\n3. Context \u2014 Understat xG component (validated, in ensemble): home win +5.2 pp, draw +2.8 pp, away win -8.0 pp (xG +0.07 / -0.24).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 48.4%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.5% \u00b1 0.4% (n=17312, mean forecast 44.7%). Backtest RPS for F1: 0.2074; exact-score top-5 hit rate 45.4% (n=1017). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: LOW (entropy 1.050 nats of max 1.099).\nParameter-uncertainty 80% bands: xG ES Troyes AC 0.84\u20131.42, xG Olympique Lyonnais 1.19\u20132.08; P(home win) 17.7%\u201336.3%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0010 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nTroyes: INFERRED, fetched 2026-11-30 04:50 EST\n  Hillel Konat\u00e9 (G), Adrien Monfray (D), Antoine Mille (M), Mouhamed Diop (M), Dermane Karim (M), Michel Diaz (D), Lucas Maronnier (D), Merwan Ifnaou (F), Renaud Ripart (F), Kandet Diawara (F), J\u00e9r\u00e9my Le Douaron (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.169 (log) \u00b7 continuity -0.66 \u00b7 P(backup GK) 28%\nLyon: INFERRED, fetched 2026-11-30 04:50 EST\n  Dominik Greif (G), Zachary Athekame (D), Moussa Niakhat\u00e9 (D), Corentin Tolisso (M), Abner (D), Felix Bacher (D), Tanner Tessmann (M), Ernest Nuamah (F), Khalis Merah (F), Keito Nakamura (F), Ka\u00efl Boudache (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.159 (log) \u00b7 continuity -0.44 \u00b7 P(backup GK) 32%\n\nKEY ABSENCES\n\n- Troyes: Paolo Gozzi \u2014 injury, Mid December 2026 [FotMob, 2026-11-30 04:50 EST]\n- Lyon: Julien Duranville \u2014 injury, About 1-2 weeks [FotMob, 2026-11-30 04:50 EST]\n- Lyon: Mads Bidstrup \u2014 injury, About a week [FotMob, 2026-11-30 04:50 EST]\n- Lyon: Clinton Mata \u2014 injury, About 1-2 weeks [FotMob, 2026-11-30 04:50 EST]\n- Lyon: Tyler Morton \u2014 injury, Early February 2027 [FotMob, 2026-11-30 04:50 EST]\n- Lyon: Pavel \u0160ulc \u2014 injury, Early January 2027 [FotMob, 2026-11-30 04:50 EST]\n- Lyon: Mohamed Ou\u00e9draogo \u2014 injury, Late June 2027 [FotMob, 2026-11-30 04:50 EST]\n\nWEATHER AT VENUE\n\nStade de l'Aube, Troyes: 5.9 \u00b0C, wind 0.9 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-11-30 04:50 EST]\n\nREST & TRAVEL\n\nTroyes: 16 days' rest, 1 matches in previous 21 days \u00b7 Lyon: 15 days' rest, 1 in 21 days \u00b7 away travel 290.5 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 25.4% / 26.2% / 48.4%, xG 1.11\u20131.62\n- Understat xG component (validated, in ensemble): home +5.24 pp, draw +2.76 pp, away -8.00 pp; xG +0.073 / -0.240\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.36 pp, draw -0.12 pp, away -0.24 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -0.03 pp, draw -0.89 pp, away +0.92 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Troyes: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Lyon: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n\nFINAL VERDICT\n\nTroyes 1\u20131 Lyon is the single most probable scoreline at 12.7%: expected goals 1.11\u20131.62 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 25.4%/26.2%/48.4%.\n",
+ "refresh_id": "f2ed40f8cc024e1b9a6ad2cc69258be6",
+ "frozen_at": "2026-11-30T09:50:37+00:00",
+ "sha256": "3104d20568b51e1d90ac065818810ea999cf43608d461ce2f493ab99f2337390"
+}
