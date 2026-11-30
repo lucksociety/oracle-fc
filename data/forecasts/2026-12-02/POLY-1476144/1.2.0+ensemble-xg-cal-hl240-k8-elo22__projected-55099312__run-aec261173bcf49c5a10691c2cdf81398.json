@@ -1,0 +1,681 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-27",
+ "input_fingerprint": "1b07be5dbe1a0f66acfcf8ff798b9c20a5a5853fa2defe66e39642713d7cce81",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-11-30T06:42:41+00:00",
+ "fixture": {
+  "event_id": "POLY-1476144",
+  "home_name": "CR Vasco da Gama",
+  "away_name": "EC Vit\u00f3ria",
+  "competition": "Brasileir\u00e3o S\u00e9rie A",
+  "subcategory": "bra",
+  "kickoff_utc": "2026-12-03T00:30:00+00:00",
+  "kickoff_local": "2026-12-02 19:30 EST",
+  "home_matched": "Vasco",
+  "away_matched": "Vitoria",
+  "match_methods": {
+   "home": {
+    "source": "CR Vasco da Gama",
+    "matched": "Vasco",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "EC Vit\u00f3ria",
+    "matched": "Vitoria",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.5376391084591475,
+  "p_draw": 0.25254551605884096,
+  "p_away": 0.20981537548201173,
+  "xg_home": 1.7287651594888702,
+  "xg_away": 1.0082864450865767,
+  "xg_total": 2.7370516045754467,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.12264323621728931
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.12264323621728931
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.106729741423239
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10094229631996403
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.09590066842040179
+   },
+   {
+    "home": 0,
+    "away": 0,
+    "p": 0.06641903799602787
+   }
+  ],
+  "btts": 0.5384842780572564,
+  "totals_over": {
+   "over_0.5": 0.9335809620039723,
+   "over_1.5": 0.7668172578886471,
+   "over_2.5": 0.517049511219366,
+   "over_3.5": 0.2938320331562747,
+   "over_4.5": 0.13945010313000733,
+   "over_5.5": 0.05728531221341951,
+   "over_6.5": 0.02027541173157483
+  },
+  "total_buckets": {
+   "0-1": 0.23318274211135298,
+   "2": 0.24976774666928106,
+   "3": 0.22321747806309145,
+   "4": 0.15438193002626738,
+   "5+": 0.13945010313000733
+  },
+  "clean_sheet_home": 0.35724070904115,
+  "clean_sheet_away": 0.17069405089762163,
+  "home_goal_dist": [
+   0.17069405089762163,
+   0.3108236115172034,
+   0.27063520583243417,
+   0.15382421240000302,
+   0.0647512843359549,
+   0.021586639638321335,
+   0.005946667588326251,
+   0.0017383277901354057
+  ],
+  "away_goal_dist": [
+   0.35724070904115,
+   0.37662933734939785,
+   0.18798073794840067,
+   0.06061012890122165,
+   0.01437417673255656,
+   0.0026894515073346155,
+   0.0004144631007044972,
+   6.099541923436714e-05
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -1,
+    3
+   ]
+  },
+  "score_grid": [
+   [
+    0.066419,
+    0.060034,
+    0.031224,
+    0.010093,
+    0.002397,
+    0.000448,
+    6.9e-05
+   ],
+   [
+    0.10673,
+    0.122643,
+    0.057455,
+    0.018598,
+    0.004423,
+    0.000828,
+    0.000128
+   ],
+   [
+    0.095901,
+    0.100942,
+    0.052655,
+    0.016377,
+    0.0039,
+    0.000731,
+    0.000113
+   ],
+   [
+    0.054727,
+    0.05768,
+    0.028909,
+    0.009777,
+    0.002237,
+    0.00042,
+    6.5e-05
+   ],
+   [
+    0.023053,
+    0.024327,
+    0.012208,
+    0.003967,
+    0.000987,
+    0.000178,
+    2.8e-05
+   ],
+   [
+    0.00768,
+    0.008114,
+    0.004077,
+    0.001326,
+    0.000317,
+    6.2e-05,
+    9e-06
+   ],
+   [
+    0.002114,
+    0.002235,
+    0.001124,
+    0.000366,
+    8.8e-05,
+    1.6e-05,
+    3e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.53789,
+  "p_draw": 0.25277,
+  "p_away": 0.20934000000000003,
+  "se": [
+   0.0011148191510285425,
+   0.0009717955728958638,
+   0.0009097163415043175
+  ],
+  "max_abs_dev_vs_exact": 0.00047537548201170843,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.350428565604336,
+   2.1397421377193497
+  ],
+  "xg_away_80": [
+   0.7639470027357769,
+   1.2694771532034514
+  ],
+  "p_home_80": [
+   0.4289173484225185,
+   0.6449502171189835
+  ],
+  "p_draw_80": [
+   0.20718790645208232,
+   0.2834217878857051
+  ],
+  "p_away_80": [
+   0.14327513122716504,
+   0.2936746349373342
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.18247943577401224,
+   0.18847731318595934
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.5253341109832192,
+   "p_draw": 0.2461829222562653,
+   "p_away": 0.22848296676051533,
+   "xg_home": 1.7302586190386615,
+   "xg_away": 1.0644177537774915,
+   "weight": 0.0077
+  },
+  "elo": {
+   "p_home": 0.5051908799936032,
+   "p_draw": 0.255462988663717,
+   "p_away": 0.23934613134267982,
+   "xg_home": 1.54701130751778,
+   "xg_away": 0.9788904256708045,
+   "weight": 0.3721
+  },
+  "standard_dc": {
+   "p_home": 0.5072788684679371,
+   "p_draw": 0.24969716395804065,
+   "p_away": 0.24302396757402228,
+   "xg_home": 1.7259208223502582,
+   "xg_away": 1.1297401515980088,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.47872379370622964,
+   "p_draw": 0.25589123803885777,
+   "p_away": 0.26538496825491253,
+   "xg_home": 1.527879528416577,
+   "xg_away": 1.0687416969966606,
+   "weight": 0.001
+  },
+  "xg_dc": {
+   "p_home": 0.5512118759659382,
+   "p_draw": 0.2398313843522013,
+   "p_away": 0.20895673968186063,
+   "xg_home": 1.7894492476819412,
+   "xg_away": 1.015689763627472,
+   "weight": 0.6164
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Home advantage (Brazil, fitted from results): \u00d71.40 on Vasco's scoring rate.",
+   "effect": 0.3387
+  },
+  {
+   "text": "Vitoria attack vs Vasco defence: rate multiplier \u00d70.88 for the away side.",
+   "effect": 0.1262
+  },
+  {
+   "text": "Context \u2014 Understat xG component (validated, in ensemble): home win +3.0 pp, draw -1.0 pp, away win -1.9 pp (xG +0.15 / +0.02).",
+   "effect": 0.0888
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.5376391084591473,
+  "p_draw": 0.25254551605884085,
+  "p_away": 0.20981537548201162,
+  "xg_home": 1.7287651594888696,
+  "xg_away": 1.0082864450865763
+ },
+ "context": {
+  "fetched_at": "2026-11-30T06:42:41+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5103735",
+    "fetched_at": "2026-11-30T06:42:41+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "projected",
+    "source": "FotMob \u2014 previous match XI (no projection published yet)",
+    "formation": "4-1-4-1",
+    "starters": [
+     {
+      "name": "L\u00e9o",
+      "pos": "G",
+      "shirt": "1"
+     },
+     {
+      "name": "Jos\u00e9 Rodr\u00edguez",
+      "pos": "D",
+      "shirt": "2"
+     },
+     {
+      "name": "Gabriel Pereira",
+      "pos": "D",
+      "shirt": "55"
+     },
+     {
+      "name": "Lucas Freitas",
+      "pos": "D",
+      "shirt": "43"
+     },
+     {
+      "name": "Cuiabano",
+      "pos": "D",
+      "shirt": "66"
+     },
+     {
+      "name": "Santiago Sosa",
+      "pos": "M",
+      "shirt": "5"
+     },
+     {
+      "name": "Andr\u00e9s G\u00f3mez",
+      "pos": "F",
+      "shirt": "11"
+     },
+     {
+      "name": "Alan Lescano",
+      "pos": "M",
+      "shirt": "22"
+     },
+     {
+      "name": "Thiago Mendes",
+      "pos": "M",
+      "shirt": "23"
+     },
+     {
+      "name": "Brenner",
+      "pos": "F",
+      "shirt": "20"
+     },
+     {
+      "name": "Bruno Duarte",
+      "pos": "F",
+      "shirt": "19"
+     }
+    ],
+    "fetched_at": "2026-11-30T06:42:41+00:00",
+    "note": "No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied."
+   },
+   "away": {
+    "status": "projected",
+    "source": "FotMob \u2014 previous match XI (no projection published yet)",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "name": "Lucas Arcanjo",
+      "pos": "G",
+      "shirt": "1"
+     },
+     {
+      "name": "Jamerson",
+      "pos": "D",
+      "shirt": "83"
+     },
+     {
+      "name": "Cac\u00e1",
+      "pos": "D",
+      "shirt": "25"
+     },
+     {
+      "name": "Emanuel Br\u00edtez",
+      "pos": "D",
+      "shirt": "2"
+     },
+     {
+      "name": "Ramon",
+      "pos": "D",
+      "shirt": "13"
+     },
+     {
+      "name": "Gabriel Baralhas",
+      "pos": "M",
+      "shirt": "44"
+     },
+     {
+      "name": "Ca\u00edque",
+      "pos": "M",
+      "shirt": "95"
+     },
+     {
+      "name": "Erick",
+      "pos": "F",
+      "shirt": "33"
+     },
+     {
+      "name": "Matheuzinho",
+      "pos": "M",
+      "shirt": "10"
+     },
+     {
+      "name": "Diego Tarzia",
+      "pos": "F",
+      "shirt": "12"
+     },
+     {
+      "name": "Ren\u00ea",
+      "pos": "F",
+      "shirt": "91"
+     }
+    ],
+    "fetched_at": "2026-11-30T06:42:41+00:00",
+    "note": "No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied."
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "David",
+     "type": "suspension",
+     "expected_return": "Early December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5103735",
+     "fetched_at": "2026-11-30T06:42:41+00:00"
+    },
+    {
+     "player": "Alan Saldivia",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5103735",
+     "fetched_at": "2026-11-30T06:42:41+00:00"
+    },
+    {
+     "player": "Facundo Colidio",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5103735",
+     "fetched_at": "2026-11-30T06:42:41+00:00"
+    },
+    {
+     "player": "Tch\u00ea Tch\u00ea",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5103735",
+     "fetched_at": "2026-11-30T06:42:41+00:00"
+    },
+    {
+     "player": "Cauan Barros",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5103735",
+     "fetched_at": "2026-11-30T06:42:41+00:00"
+    },
+    {
+     "player": "Carlos Cuesta",
+     "type": "injury",
+     "expected_return": "Early December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5103735",
+     "fetched_at": "2026-11-30T06:42:41+00:00"
+    }
+   ],
+   "away": [
+    {
+     "player": "Fabiano Souza",
+     "type": "injury",
+     "expected_return": "Out for season",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5103735",
+     "fetched_at": "2026-11-30T06:42:41+00:00"
+    },
+    {
+     "player": "Nathan Mendes",
+     "type": "injury",
+     "expected_return": "Out for season",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5103735",
+     "fetched_at": "2026-11-30T06:42:41+00:00"
+    },
+    {
+     "player": "Riccieli",
+     "type": "injury",
+     "expected_return": "Early December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5103735",
+     "fetched_at": "2026-11-30T06:42:41+00:00"
+    },
+    {
+     "player": "Edu",
+     "type": "injury",
+     "expected_return": "Late November 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5103735",
+     "fetched_at": "2026-11-30T06:42:41+00:00"
+    },
+    {
+     "player": "Dudu",
+     "type": "injury",
+     "expected_return": "Out for season",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5103735",
+     "fetched_at": "2026-11-30T06:42:41+00:00"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 11,
+    "n21": 3,
+    "last_match": "2026-11-22"
+   },
+   "away": {
+    "rest_days": 10,
+    "n21": 2,
+    "last_match": "2026-11-23"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 1219.3
+  },
+  "venue": {
+   "name": "Est\u00e1dio S\u00e3o Janu\u00e1rio",
+   "city": "Rio de Janeiro, Rio de Janeiro",
+   "lat": -22.890903018,
+   "lon": -43.228250742
+  },
+  "weather": {
+   "precip_mm_2h": 0.2,
+   "wind_ms": 2.685,
+   "temp_c": 27.4,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=-22.891&longitude=-43.228",
+   "fetched_at": "2026-11-30T06:42:41+00:00",
+   "lat": -22.890903018,
+   "lon": -43.228250742
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 2.96,
+    "d_p_draw_pp": -1.04,
+    "d_p_away_pp": -1.92,
+    "d_xg_home": 0.153,
+    "d_xg_away": 0.023
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0372,
+    "away_rate_mult": 1.0119,
+    "d_p_home_pp": 1.21,
+    "d_p_draw_pp": -0.63,
+    "d_p_away_pp": -0.57,
+    "d_xg_home": 0.062,
+    "d_xg_away": 0.012,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.023,
+    "away_rate_mult": 1.023,
+    "d_p_home_pp": 0.38,
+    "d_p_draw_pp": -0.38,
+    "d_p_away_pp": -0.0,
+    "d_xg_home": 0.039,
+    "d_xg_away": 0.023,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "reason": "failed validation; no live features"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 11.0,
+   "rest_a": 10.0,
+   "n21_h": 3.0,
+   "n21_a": 2.0,
+   "travel_km": 1219.2845228458384,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.2,
+   "wind_ms": 2.685,
+   "temp_c": 27.4
+  }
+ },
+ "lineup_simulation": {
+  "applied": false,
+  "basis": {
+   "home": "projected",
+   "away": "projected"
+  },
+  "reason": "No player ratings exist for this league, so the lineup and formation are shown but cannot change the probabilities."
+ },
+ "confidence": {
+  "tier": "MODERATE",
+  "p_max": 0.5376391084591475,
+  "entropy_nats": 1.008817919584771,
+  "text": "Most likely result has P = 53.8%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9745, mean forecast 54.4%). Backtest RPS for BRA: 0.2063; exact-score top-5 hit rate 55.1% (n=1370). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: MODERATE (entropy 1.009 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Vasco: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).",
+  "Vasco: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.",
+  "Vitoria: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).",
+  "Vitoria: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied."
+ ],
+ "verdict": "Vasco 1\u20131 Vitoria is the single most probable scoreline at 12.3%: expected goals 1.73\u20131.01 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 53.8%/25.3%/21.0%.",
+ "resolved": {
+  "home_key": "Brazil:Vasco",
+  "away_key": "Brazil:Vitoria",
+  "div": "BRA",
+  "home_div": "BRA",
+  "away_div": "BRA",
+  "country": "Brazil"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: EC Vit\u00f3ria at CR Vasco da Gama\nCompetition: Brasileir\u00e3o S\u00e9rie A\nDate: 2026-12-02 19:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-27\n\nPRIMARY FINAL SCORE PREDICTION\n\nCR Vasco da Gama 1 \u2013 1 EC Vit\u00f3ria\n(modal exact score, probability 12.3%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.73\nAway: 1.01\nExpected Total: 2.74\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 53.8%\nDraw: 25.3%\nAway Win: 21.0%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 12.3%\n2. 1\u20130: 10.7%\n3. 2\u20131: 10.1%\n4. 2\u20130: 9.6%\n5. 0\u20130: 6.6%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 23.3%\nTotal 2 goals: 25.0%\nTotal 3 goals: 22.3%\nTotal 4 goals: 15.4%\nTotal 5+ goals: 13.9%\n\nBoth Teams Score: 53.8%\nClean sheet CR Vasco da Gama: 35.7% \u00b7 Clean sheet EC Vit\u00f3ria: 17.1%\n\nMATCH INTELLIGENCE\n\n1. Home advantage (Brazil, fitted from results): \u00d71.40 on Vasco's scoring rate.\n2. Vitoria attack vs Vasco defence: rate multiplier \u00d70.88 for the away side.\n3. Context \u2014 Understat xG component (validated, in ensemble): home win +3.0 pp, draw -1.0 pp, away win -1.9 pp (xG +0.15 / +0.02).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 53.8%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9745, mean forecast 54.4%). Backtest RPS for BRA: 0.2063; exact-score top-5 hit rate 55.1% (n=1370). Overall champion RPS 0.2093 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-22, n=41,487). Outcome-certainty tier: MODERATE (entropy 1.009 nats of max 1.099).\nParameter-uncertainty 80% bands: xG CR Vasco da Gama 1.35\u20132.14, xG EC Vit\u00f3ria 0.76\u20131.27; P(home win) 42.9%\u201364.5%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0005 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nVasco: PROJECTED \u2014 FotMob \u2014 previous match XI (no projection published yet), fetched 2026-11-30 01:42 EST (4-1-4-1)\n  L\u00e9o (G), Jos\u00e9 Rodr\u00edguez (D), Gabriel Pereira (D), Lucas Freitas (D), Cuiabano (D), Santiago Sosa (M), Andr\u00e9s G\u00f3mez (F), Alan Lescano (M), Thiago Mendes (M), Brenner (F), Bruno Duarte (F)\n  No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\nVitoria: PROJECTED \u2014 FotMob \u2014 previous match XI (no projection published yet), fetched 2026-11-30 01:42 EST (4-2-3-1)\n  Lucas Arcanjo (G), Jamerson (D), Cac\u00e1 (D), Emanuel Br\u00edtez (D), Ramon (D), Gabriel Baralhas (M), Ca\u00edque (M), Erick (F), Matheuzinho (M), Diego Tarzia (F), Ren\u00ea (F)\n  No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\n\nKEY ABSENCES\n\n- Vasco: David \u2014 suspension, Early December 2026 [FotMob, 2026-11-30 01:42 EST]\n- Vasco: Alan Saldivia \u2014 injury, About 1-2 weeks [FotMob, 2026-11-30 01:42 EST]\n- Vasco: Facundo Colidio \u2014 injury, About 1-2 weeks [FotMob, 2026-11-30 01:42 EST]\n- Vasco: Tch\u00ea Tch\u00ea \u2014 injury, About 1-2 weeks [FotMob, 2026-11-30 01:42 EST]\n- Vasco: Cauan Barros \u2014 injury, About 1-2 weeks [FotMob, 2026-11-30 01:42 EST]\n- Vasco: Carlos Cuesta \u2014 injury, Early December 2026 [FotMob, 2026-11-30 01:42 EST]\n- Vitoria: Fabiano Souza \u2014 injury, Out for season [FotMob, 2026-11-30 01:42 EST]\n- Vitoria: Nathan Mendes \u2014 injury, Out for season [FotMob, 2026-11-30 01:42 EST]\n- Vitoria: Riccieli \u2014 injury, Early December 2026 [FotMob, 2026-11-30 01:42 EST]\n- Vitoria: Edu \u2014 injury, Late November 2026 [FotMob, 2026-11-30 01:42 EST]\n- Vitoria: Dudu \u2014 injury, Out for season [FotMob, 2026-11-30 01:42 EST]\n\nWEATHER AT VENUE\n\nEst\u00e1dio S\u00e3o Janu\u00e1rio, Rio de Janeiro, Rio de Janeiro: 27.4 \u00b0C, wind 2.7 m/s, precipitation 0.2 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-11-30 01:42 EST]\n\nREST & TRAVEL\n\nVasco: 11 days' rest, 3 matches in previous 21 days \u00b7 Vitoria: 10 days' rest, 2 in 21 days \u00b7 away travel 1219.3 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 53.8% / 25.3% / 21.0%, xG 1.73\u20131.01\n- Understat xG component (validated, in ensemble): home +2.96 pp, draw -1.04 pp, away -1.92 pp; xG +0.153 / +0.023\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +1.21 pp, draw -0.63 pp, away -0.57 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.38 pp, draw -0.38 pp, away -0.00 pp\n- lineup: not applied (failed validation; no live features)\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Vasco: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n- Vasco: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\n- Vitoria: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n- Vitoria: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\n\nFINAL VERDICT\n\nVasco 1\u20131 Vitoria is the single most probable scoreline at 12.3%: expected goals 1.73\u20131.01 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 53.8%/25.3%/21.0%.\n",
+ "refresh_id": "aec261173bcf49c5a10691c2cdf81398",
+ "frozen_at": "2026-11-30T06:42:41+00:00",
+ "sha256": "74225f53bb44e57ffb6e1f2ab7fb1bf1c274c79c04223013ddb5cc0865737144"
+}
