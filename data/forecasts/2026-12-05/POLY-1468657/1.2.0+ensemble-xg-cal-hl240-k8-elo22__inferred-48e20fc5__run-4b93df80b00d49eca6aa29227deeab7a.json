@@ -1,0 +1,864 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-29",
+ "input_fingerprint": "2e24bc69914fe4758f651a44fe810980476c58d67b0650e5046c039f2d59a313",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-11-30T20:11:05+00:00",
+ "fixture": {
+  "event_id": "POLY-1468657",
+  "home_name": "AFC Bournemouth",
+  "away_name": "Hull City AFC",
+  "competition": "Premier League",
+  "subcategory": "epl",
+  "kickoff_utc": "2026-12-05T15:00:00+00:00",
+  "kickoff_local": "2026-12-05 10:00 EST",
+  "home_matched": "Bournemouth",
+  "away_matched": "Hull",
+  "match_methods": {
+   "home": {
+    "source": "AFC Bournemouth",
+    "matched": "Bournemouth",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "Hull City AFC",
+    "matched": "Hull",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.6954791792047066,
+  "p_draw": 0.18532437735684695,
+  "p_away": 0.1191964434384463,
+  "xg_home": 2.348458070877207,
+  "xg_away": 0.903947993005503,
+  "xg_total": 3.2524060638827104,
+  "median_total": 3,
+  "modal_score": {
+   "home": 2,
+   "away": 0,
+   "p": 0.10677982571493676
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.10677982571493676
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10005003958459803
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.08802326675508872
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.0859417797948739
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.08398561279432368
+   }
+  ],
+  "btts": 0.5517135456390311,
+  "totals_over": {
+   "over_0.5": 0.9610639451610296,
+   "over_1.5": 0.8446571578845748,
+   "over_2.5": 0.6354166558725324,
+   "over_3.5": 0.4104290410708856,
+   "over_4.5": 0.2252602563971531,
+   "over_5.5": 0.10734743530526752,
+   "over_6.5": 0.044452182104041546
+  },
+  "total_buckets": {
+   "0-1": 0.15534284211542487,
+   "2": 0.2092405020120425,
+   "3": 0.22498761480164678,
+   "4": 0.1851687846737325,
+   "5+": 0.2252602563971531
+  },
+  "clean_sheet_home": 0.39814857691792893,
+  "clean_sheet_away": 0.08907393228200966,
+  "home_goal_dist": [
+   0.08907393228200966,
+   0.22406343544318671,
+   0.26941118491829014,
+   0.21080384388781523,
+   0.12164105147910237,
+   0.055349535336021126,
+   0.02072769746950444,
+   0.008929319184070021
+  ],
+  "away_goal_dist": [
+   0.39814857691792893,
+   0.37444737486865953,
+   0.1671144793234567,
+   0.04814565486546103,
+   0.010182181012150232,
+   0.001698030953160355,
+   0.00023341649397638894,
+   3.0285565206564723e-05
+  ],
+  "intervals": {
+   "home_goals_80": [
+    1,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    -1,
+    4
+   ]
+  },
+  "score_grid": [
+   [
+    0.038936,
+    0.030465,
+    0.014437,
+    0.004175,
+    0.000888,
+    0.000149,
+    2.1e-05
+   ],
+   [
+    0.085942,
+    0.088023,
+    0.036777,
+    0.010627,
+    0.002258,
+    0.000378,
+    5.2e-05
+   ],
+   [
+    0.10678,
+    0.10005,
+    0.046437,
+    0.012882,
+    0.002734,
+    0.000457,
+    6.3e-05
+   ],
+   [
+    0.083986,
+    0.078665,
+    0.035057,
+    0.010535,
+    0.002147,
+    0.000359,
+    4.9e-05
+   ],
+   [
+    0.048552,
+    0.045462,
+    0.020254,
+    0.005844,
+    0.00129,
+    0.000207,
+    2.8e-05
+   ],
+   [
+    0.022105,
+    0.020693,
+    0.009216,
+    0.002659,
+    0.000564,
+    9.8e-05,
+    1.3e-05
+   ],
+   [
+    0.00828,
+    0.00775,
+    0.003451,
+    0.000995,
+    0.000211,
+    3.5e-05,
+    5e-06
+   ]
+  ],
+  "mass_check": 0.9999999999999999
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.696145,
+  "p_draw": 0.18455500000000002,
+  "p_away": 0.11929999999999999,
+  "se": [
+   0.0010284141650497623,
+   0.0008674515893552793,
+   0.000724801731510073
+  ],
+  "max_abs_dev_vs_exact": 0.0007693773568469287,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.8127340741647084,
+   2.9325753376908303
+  ],
+  "xg_away_80": [
+   0.6801443990849337,
+   1.1438065669790194
+  ],
+  "p_home_80": [
+   0.5763653071597463,
+   0.7921381199083217
+  ],
+  "p_draw_80": [
+   0.1335762470547206,
+   0.23374573859648878
+  ],
+  "p_away_80": [
+   0.07354853910289857,
+   0.18756334456419363
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.19071859358840115,
+   0.192912172103714
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.6036917366123498,
+   "p_draw": 0.22526215337027605,
+   "p_away": 0.17104611001737408,
+   "xg_home": 1.9205414022045983,
+   "xg_away": 0.9211639549939239,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.6964227134660065,
+   "p_draw": 0.1772830982634995,
+   "p_away": 0.12629418827049396,
+   "xg_home": 2.3220001700624016,
+   "xg_away": 0.8810303742129179,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.5484517649863112,
+   "p_draw": 0.2482986696391528,
+   "p_away": 0.20324956537453592,
+   "xg_home": 1.7418244703917904,
+   "xg_away": 0.9724931204501529,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4266471693725743,
+   "p_draw": 0.24935740675379128,
+   "p_away": 0.32399542387363434,
+   "xg_home": 1.5296378652944664,
+   "xg_away": 1.3017114167183153,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.6788830904806925,
+   "p_draw": 0.18897123193513127,
+   "p_away": 0.13214567758417628,
+   "xg_home": 2.2794829120786058,
+   "xg_away": 0.9100364758555679,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Independent results-only Elo: Bournemouth 1785 vs Hull 1522 (gap +263 before home advantage).",
+   "effect": 0.3945
+  },
+  {
+   "text": "Hull attack vs Bournemouth defence: rate multiplier \u00d70.76 for the away side.",
+   "effect": 0.2711
+  },
+  {
+   "text": "Bournemouth attack vs Hull defence: time-weighted strength gap multiplies Bournemouth's scoring rate by \u00d71.29 relative to an average pairing (from 32/36 decay-weighted matches).",
+   "effect": 0.2581
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.6954791792047066,
+  "p_draw": 0.185324377356847,
+  "p_away": 0.11919644343844632,
+  "xg_home": 2.3484580708772076,
+  "xg_away": 0.9039479930055031
+ },
+ "context": {
+  "fetched_at": "2026-11-30T20:11:05+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5795545",
+    "fetched_at": "2026-11-30T20:11:05+00:00"
+   },
+   {
+    "name": "Fantasy Premier League availability",
+    "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+    "fetched_at": "2026-11-30T20:11:05+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": "",
+    "starters": [
+     {
+      "name": "Djordje Petrovi\u0107",
+      "pos": "G"
+     },
+     {
+      "name": "Adrien Truffert",
+      "pos": "D"
+     },
+     {
+      "name": "James Hill",
+      "pos": "D"
+     },
+     {
+      "name": "Marcus Tavernier",
+      "pos": "F"
+     },
+     {
+      "name": "Evanilson",
+      "pos": "F"
+     },
+     {
+      "name": "Rayan",
+      "pos": "F"
+     },
+     {
+      "name": "Ant\u00f3nio Silva",
+      "pos": "D"
+     },
+     {
+      "name": "Adam Smith",
+      "pos": "D"
+     },
+     {
+      "name": "Tyler Adams",
+      "pos": "M"
+     },
+     {
+      "name": "Ryan Christie",
+      "pos": "M"
+     },
+     {
+      "name": "Lewis Cook",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": "2026-11-30T20:11:05+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.029,
+    "mean_continuity": -1.836,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": "",
+    "starters": [
+     {
+      "name": "Konstantinos Tzolakis",
+      "pos": "G"
+     },
+     {
+      "name": "Oli McBurnie",
+      "pos": "F"
+     },
+     {
+      "name": "Regan Slater",
+      "pos": "M"
+     },
+     {
+      "name": "Semi Ajayi",
+      "pos": "D"
+     },
+     {
+      "name": "John Egan",
+      "pos": "D"
+     },
+     {
+      "name": "Nobel Mendy",
+      "pos": "D"
+     },
+     {
+      "name": "Lewie Coyle",
+      "pos": "D"
+     },
+     {
+      "name": "Elliot Stroud",
+      "pos": "M"
+     },
+     {
+      "name": "Ryan Giles",
+      "pos": "D"
+     },
+     {
+      "name": "Mohamed Belloumi",
+      "pos": "M"
+     },
+     {
+      "name": "Lucas Gourna-Douath",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": "2026-11-30T20:11:05+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.202,
+    "mean_continuity": -0.849,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Ben Gannon-Doak",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00",
+     "chance_of_playing": 75,
+     "fpl_status": "doubtful",
+     "fpl_news": "Illness - 75% chance of playing",
+     "fpl_news_added": "2026-11-27T15:30:06.231137Z"
+    },
+    {
+     "player": "Juanlu S\u00e1nchez",
+     "type": "injury",
+     "expected_return": "Late November 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Ankle injury - Unknown return date",
+     "fpl_news_added": "2026-11-05T21:30:08.441541Z"
+    },
+    {
+     "player": "Alex T\u00f3th",
+     "type": "injury",
+     "expected_return": "Early February 2027",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Hamstring injury - Unknown return date",
+     "fpl_news_added": "2026-10-23T11:30:09.133819Z"
+    },
+    {
+     "player": "Juli\u00e1n Araujo",
+     "type": "injury",
+     "expected_return": "Late November 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Thigh injury - Unknown return date",
+     "fpl_news_added": "2026-08-09T08:00:05.645826Z"
+    },
+    {
+     "player": "Justin Kluivert",
+     "type": "suspended",
+     "expected_return": "Suspended until 5 Dec",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-29T16:30:05.093527Z"
+    }
+   ],
+   "away": [
+    {
+     "player": "Ilyas Ansah",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00"
+    },
+    {
+     "player": "Lewie Coyle",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00",
+     "chance_of_playing": 75,
+     "fpl_status": "doubtful",
+     "fpl_news": "Thigh injury - 75% chance of playing",
+     "fpl_news_added": "2026-11-29T22:30:05.487081Z"
+    },
+    {
+     "player": "Joe Gelhardt",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Thigh injury - Unknown return date",
+     "fpl_news_added": "2026-11-23T12:00:05.467109Z"
+    },
+    {
+     "player": "Tim Iroegbunam",
+     "type": "injury",
+     "expected_return": "Late February 2027",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Hamstring injury - Unknown return date",
+     "fpl_news_added": "2026-11-22T15:00:05.901794Z"
+    },
+    {
+     "player": "Hidemasa Morita",
+     "type": "injury",
+     "expected_return": "Late November 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Groin injury - Unknown return date",
+     "fpl_news_added": "2026-11-05T18:30:08.257672Z"
+    },
+    {
+     "player": "Matt Targett",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Ankle injury - Unknown return date",
+     "fpl_news_added": "2026-09-17T14:00:26.419938Z"
+    },
+    {
+     "player": "Charlie Hughes",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00",
+     "chance_of_playing": 50,
+     "fpl_status": "doubtful",
+     "fpl_news": "Groin injury - 50% chance of playing",
+     "fpl_news_added": "2026-08-02T09:00:11.030017Z"
+    },
+    {
+     "player": "Eliot Matazo",
+     "type": "injury",
+     "expected_return": "Early February 2027",
+     "source": "FotMob + FPL",
+     "source_url": "https://www.fotmob.com/match/5795545",
+     "fetched_at": "2026-11-30T20:11:05+00:00",
+     "chance_of_playing": 0,
+     "fpl_status": "injured",
+     "fpl_news": "Knee injury - Unknown return date",
+     "fpl_news_added": "2026-07-23T12:01:23.532635Z"
+    },
+    {
+     "player": "Darko Gyabi",
+     "type": "doubtful",
+     "expected_return": "Thigh injury - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-08-04T18:30:11.027155Z"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 6,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "away": {
+    "rest_days": 6,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 349.4
+  },
+  "venue": {
+   "name": "Vitality Stadium",
+   "city": "Bournemouth, Dorset",
+   "lat": 50.735240532,
+   "lon": -1.838309616
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.85,
+   "temp_c": 6.5,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=50.735&longitude=-1.838",
+   "fetched_at": "2026-11-30T20:11:05+00:00",
+   "lat": 50.735240532,
+   "lon": -1.838309616
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -0.9,
+    "d_p_draw_pp": 0.66,
+    "d_p_away_pp": 0.24,
+    "d_xg_home": -0.019,
+    "d_xg_away": 0.017
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": -0.0,
+    "d_p_away_pp": -0.0,
+    "d_xg_home": -0.0,
+    "d_xg_away": -0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0217,
+    "away_rate_mult": 1.0072,
+    "d_p_home_pp": 0.72,
+    "d_p_draw_pp": -0.43,
+    "d_p_away_pp": -0.3,
+    "d_xg_home": 0.049,
+    "d_xg_away": 0.006,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": -0.0,
+    "d_p_away_pp": -0.0,
+    "d_xg_home": -0.0,
+    "d_xg_away": -0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.961,
+    "away_rate_mult": 0.9516,
+    "d_p_home_pp": -0.64,
+    "d_p_draw_pp": 0.62,
+    "d_p_away_pp": 0.02,
+    "d_xg_home": -0.087,
+    "d_xg_away": -0.042,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": -0.0,
+   "d_p_away_pp": -0.0,
+   "d_xg_home": -0.0,
+   "d_xg_away": -0.0
+  },
+  "features": {
+   "rest_h": 6.0,
+   "rest_a": 6.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 349.44182351676477,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.85,
+   "temp_c": 6.5
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9803,
+  "away_rate_mult": 0.9755,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.6923298983135253,
+  "p_draw": 0.18839203047890635,
+  "p_away": 0.11927807120756814,
+  "xg_home": 2.3043559379986096,
+  "xg_away": 0.882457606027224,
+  "xg_total": 3.1868135440258336,
+  "btts": 0.5411327655700705,
+  "totals_over": {
+   "over_0.5": 0.9583061302276765,
+   "over_1.5": 0.8362808488481088,
+   "over_2.5": 0.6215825364489971,
+   "over_3.5": 0.3955642352656175,
+   "over_4.5": 0.21345220321191624,
+   "over_5.5": 0.09990222002044966,
+   "over_6.5": 0.04059726000698333
+  },
+  "modal_score": {
+   "home": 2,
+   "away": 0,
+   "p": 0.10985491121515438
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.10985491121515438
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10040328073921272
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.09019548337491351
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.09012270946019069
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.08471777638685586
+   }
+  ],
+  "score_grid": [
+   [
+    0.041694,
+    0.03183,
+    0.014721,
+    0.004156,
+    0.000863,
+    0.000141,
+    1.9e-05
+   ],
+   [
+    0.090195,
+    0.090123,
+    0.036742,
+    0.010362,
+    0.002149,
+    0.000351,
+    4.7e-05
+   ],
+   [
+    0.109855,
+    0.100403,
+    0.045466,
+    0.012308,
+    0.00255,
+    0.000416,
+    5.6e-05
+   ],
+   [
+    0.084718,
+    0.077392,
+    0.033646,
+    0.009865,
+    0.001962,
+    0.00032,
+    4.3e-05
+   ],
+   [
+    0.048029,
+    0.043857,
+    0.019058,
+    0.005365,
+    0.001156,
+    0.000181,
+    2.4e-05
+   ],
+   [
+    0.021449,
+    0.019579,
+    0.008504,
+    0.002393,
+    0.000495,
+    8.4e-05,
+    1.1e-05
+   ],
+   [
+    0.007883,
+    0.007193,
+    0.003123,
+    0.000878,
+    0.000182,
+    3e-05,
+    4e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "HIGH",
+  "p_max": 0.6954791792047066,
+  "entropy_nats": 0.8184865124259442,
+  "text": "Most likely result has P = 69.5%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.1% \u00b1 0.7% (n=4061, mean forecast 64.2%). Backtest RPS for E0: 0.2021; exact-score top-5 hit rate 46.0% (n=1260). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: HIGH (entropy 0.818 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Bournemouth: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Hull: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior)."
+ ],
+ "verdict": "Bournemouth 2\u20130 Hull is the single most probable scoreline at 10.7%: expected goals 2.35\u20130.90 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 69.5%/18.5%/11.9%.",
+ "resolved": {
+  "home_key": "England:Bournemouth",
+  "away_key": "England:Hull",
+  "div": "E0",
+  "home_div": "E0",
+  "away_div": "E0",
+  "country": "England"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Hull City AFC at AFC Bournemouth\nCompetition: Premier League\nDate: 2026-12-05 10:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-29\n\nPRIMARY FINAL SCORE PREDICTION\n\nAFC Bournemouth 2 \u2013 0 Hull City AFC\n(modal exact score, probability 10.7%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 2.35\nAway: 0.90\nExpected Total: 3.25\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 69.5%\nDraw: 18.5%\nAway Win: 11.9%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 2\u20130: 10.7%\n2. 2\u20131: 10.0%\n3. 1\u20131: 8.8%\n4. 1\u20130: 8.6%\n5. 3\u20130: 8.4%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 15.5%\nTotal 2 goals: 20.9%\nTotal 3 goals: 22.5%\nTotal 4 goals: 18.5%\nTotal 5+ goals: 22.5%\n\nBoth Teams Score: 55.2%\nClean sheet AFC Bournemouth: 39.8% \u00b7 Clean sheet Hull City AFC: 8.9%\n\nMATCH INTELLIGENCE\n\n1. Independent results-only Elo: Bournemouth 1785 vs Hull 1522 (gap +263 before home advantage).\n2. Hull attack vs Bournemouth defence: rate multiplier \u00d70.76 for the away side.\n3. Bournemouth attack vs Hull defence: time-weighted strength gap multiplies Bournemouth's scoring rate by \u00d71.29 relative to an average pairing (from 32/36 decay-weighted matches).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 69.5%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.1% \u00b1 0.7% (n=4061, mean forecast 64.2%). Backtest RPS for E0: 0.2021; exact-score top-5 hit rate 46.0% (n=1260). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: HIGH (entropy 0.818 nats of max 1.099).\nParameter-uncertainty 80% bands: xG AFC Bournemouth 1.81\u20132.93, xG Hull City AFC 0.68\u20131.14; P(home win) 57.6%\u201379.2%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0008 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nBournemouth: INFERRED, fetched 2026-11-30 15:11 EST\n  Djordje Petrovi\u0107 (G), Adrien Truffert (D), James Hill (D), Marcus Tavernier (F), Evanilson (F), Rayan (F), Ant\u00f3nio Silva (D), Adam Smith (D), Tyler Adams (M), Ryan Christie (M), Lewis Cook (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.029 (log) \u00b7 continuity -1.84 \u00b7 P(backup GK) 0%\nHull: INFERRED, fetched 2026-11-30 15:11 EST\n  Konstantinos Tzolakis (G), Oli McBurnie (F), Regan Slater (M), Semi Ajayi (D), John Egan (D), Nobel Mendy (D), Lewie Coyle (D), Elliot Stroud (M), Ryan Giles (D), Mohamed Belloumi (M), Lucas Gourna-Douath (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.202 (log) \u00b7 continuity -0.85 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- Bournemouth: Ben Gannon-Doak \u2014 injury, Doubtful, 75% chance of playing [FotMob + FPL, 2026-11-30 15:11 EST] \u2014 FPL: Illness - 75% chance of playing (updated 2026-11-27 10:30 EST)\n- Bournemouth: Juanlu S\u00e1nchez \u2014 injury, Late November 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 15:11 EST] \u2014 FPL: Ankle injury - Unknown return date (updated 2026-11-05 16:30 EST)\n- Bournemouth: Alex T\u00f3th \u2014 injury, Early February 2027, 0% chance of playing [FotMob + FPL, 2026-11-30 15:11 EST] \u2014 FPL: Hamstring injury - Unknown return date (updated 2026-10-23 07:30 EDT)\n- Bournemouth: Juli\u00e1n Araujo \u2014 injury, Late November 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 15:11 EST] \u2014 FPL: Thigh injury - Unknown return date (updated 2026-08-09 04:00 EDT)\n- Bournemouth: Justin Kluivert \u2014 suspended, Suspended until 5 Dec, 0% chance of playing [FPL, 2026-11-29 11:30 EST]\n- Hull: Ilyas Ansah \u2014 injury, Doubtful [FotMob, 2026-11-30 15:11 EST]\n- Hull: Lewie Coyle \u2014 injury, Doubtful, 75% chance of playing [FotMob + FPL, 2026-11-30 15:11 EST] \u2014 FPL: Thigh injury - 75% chance of playing (updated 2026-11-29 17:30 EST)\n- Hull: Joe Gelhardt \u2014 injury, Mid December 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 15:11 EST] \u2014 FPL: Thigh injury - Unknown return date (updated 2026-11-23 07:00 EST)\n- Hull: Tim Iroegbunam \u2014 injury, Late February 2027, 0% chance of playing [FotMob + FPL, 2026-11-30 15:11 EST] \u2014 FPL: Hamstring injury - Unknown return date (updated 2026-11-22 10:00 EST)\n- Hull: Hidemasa Morita \u2014 injury, Late November 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 15:11 EST] \u2014 FPL: Groin injury - Unknown return date (updated 2026-11-05 13:30 EST)\n- Hull: Matt Targett \u2014 injury, Mid December 2026, 0% chance of playing [FotMob + FPL, 2026-11-30 15:11 EST] \u2014 FPL: Ankle injury - Unknown return date (updated 2026-09-17 10:00 EDT)\n- Hull: Charlie Hughes \u2014 injury, Doubtful, 50% chance of playing [FotMob + FPL, 2026-11-30 15:11 EST] \u2014 FPL: Groin injury - 50% chance of playing (updated 2026-08-02 05:00 EDT)\n- Hull: Eliot Matazo \u2014 injury, Early February 2027, 0% chance of playing [FotMob + FPL, 2026-11-30 15:11 EST] \u2014 FPL: Knee injury - Unknown return date (updated 2026-07-23 08:01 EDT)\n- Hull: Darko Gyabi \u2014 doubtful, Thigh injury - 75% chance of playing, 75% chance of playing [FPL, 2026-08-04 14:30 EDT]\n\nWEATHER AT VENUE\n\nVitality Stadium, Bournemouth, Dorset: 6.5 \u00b0C, wind 1.9 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-11-30 15:11 EST]\n\nREST & TRAVEL\n\nBournemouth: 6 days' rest, 2 matches in previous 21 days \u00b7 Hull: 6 days' rest, 2 in 21 days \u00b7 away travel 349.4 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 69.5% / 18.5% / 11.9%, xG 2.35\u20130.90\n- Understat xG component (validated, in ensemble): home -0.90 pp, draw +0.66 pp, away +0.24 pp; xG -0.019 / +0.017\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw -0.00 pp, away -0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.72 pp, draw -0.43 pp, away -0.30 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw -0.00 pp, away -0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -0.64 pp, draw +0.62 pp, away +0.02 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Bournemouth: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Hull: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n\nFINAL VERDICT\n\nBournemouth 2\u20130 Hull is the single most probable scoreline at 10.7%: expected goals 2.35\u20130.90 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 69.5%/18.5%/11.9%.\n",
+ "refresh_id": "4b93df80b00d49eca6aa29227deeab7a",
+ "frozen_at": "2026-11-30T20:11:05+00:00",
+ "sha256": "e8bd0c563ac42cd6ade8db9994ae89dd4ef8626e1685cc0048f9a9e7bfbd454c"
+}
