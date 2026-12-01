@@ -1,0 +1,591 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-29",
+ "input_fingerprint": "2e24bc69914fe4758f651a44fe810980476c58d67b0650e5046c039f2d59a313",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-01T09:01:17+00:00",
+ "fixture": {
+  "event_id": "POLY-1473423",
+  "home_name": "Worthing FC",
+  "away_name": "Boston United FC",
+  "competition": "National League",
+  "subcategory": "enl",
+  "kickoff_utc": "2026-12-05T15:00:00+00:00",
+  "kickoff_local": "2026-12-05 10:00 EST",
+  "home_matched": "Worthing",
+  "away_matched": "Boston Utd",
+  "match_methods": {
+   "home": {
+    "source": "Worthing FC",
+    "matched": "Worthing",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "Boston United FC",
+    "matched": "Boston Utd",
+    "method": "fuzzy",
+    "score": 0.87
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.5732468542532416,
+  "p_draw": 0.22187505125472493,
+  "p_away": 0.20487809449203337,
+  "xg_home": 2.093988220998414,
+  "xg_away": 1.2055439801947558,
+  "xg_total": 3.29953220119317,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.10042196372888659
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.10042196372888659
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10011174075455807
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.07936152121130509
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.07311116706118811
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.06966831301992982
+   }
+  ],
+  "btts": 0.6287947320583521,
+  "totals_over": {
+   "over_0.5": 0.9612446988635427,
+   "over_1.5": 0.8472973843414946,
+   "over_2.5": 0.6420533216178776,
+   "over_3.5": 0.4207530513157127,
+   "over_4.5": 0.23544694541427036,
+   "over_5.5": 0.1153748887444844,
+   "over_6.5": 0.049299614394270004
+  },
+  "total_buckets": {
+   "0-1": 0.15270261565850535,
+   "2": 0.20524406272361684,
+   "3": 0.22130027030216495,
+   "4": 0.18530610590144242,
+   "5+": 0.23544694541427036
+  },
+  "clean_sheet_home": 0.2915203308053258,
+  "clean_sheet_away": 0.11844023827277912,
+  "home_goal_dist": [
+   0.11844023827277912,
+   0.2598061342530904,
+   0.27422356866219877,
+   0.1899687864347014,
+   0.09807886040752092,
+   0.04035294609257328,
+   0.013792186299078257,
+   0.005337279578057874
+  ],
+  "away_goal_dist": [
+   0.2915203308053258,
+   0.36891243669001395,
+   0.22181809073709677,
+   0.08625955338485178,
+   0.0246813450345866,
+   0.005577737037637557,
+   0.001039989802103899,
+   0.00019051650838351785
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    -1,
+    3
+   ]
+  },
+  "score_grid": [
+   [
+    0.038755,
+    0.040836,
+    0.025461,
+    0.00983,
+    0.002794,
+    0.000627,
+    0.000116
+   ],
+   [
+    0.073111,
+    0.100422,
+    0.056405,
+    0.021893,
+    0.006256,
+    0.00141,
+    0.000262
+   ],
+   [
+    0.079362,
+    0.100112,
+    0.062664,
+    0.02348,
+    0.006742,
+    0.001527,
+    0.000285
+   ],
+   [
+    0.054953,
+    0.069668,
+    0.042092,
+    0.017174,
+    0.004758,
+    0.001082,
+    0.000203
+   ],
+   [
+    0.028287,
+    0.036029,
+    0.021865,
+    0.008607,
+    0.002595,
+    0.000569,
+    0.000107
+   ],
+   [
+    0.011589,
+    0.014824,
+    0.009033,
+    0.003569,
+    0.001038,
+    0.000248,
+    4.5e-05
+   ],
+   [
+    0.003944,
+    0.005064,
+    0.003097,
+    0.001228,
+    0.000358,
+    8.2e-05,
+    1.6e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.573565,
+  "p_draw": 0.22203,
+  "p_away": 0.204405,
+  "se": [
+   0.0011058666076317705,
+   0.0009293349210591412,
+   0.0009017305472673087
+  ],
+  "max_abs_dev_vs_exact": 0.00047309449203336573,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.5982117811544778,
+   2.6364387513411014
+  ],
+  "xg_away_80": [
+   0.8793938273236125,
+   1.5590960059386523
+  ],
+  "p_home_80": [
+   0.44730668104061183,
+   0.6991617834861662
+  ],
+  "p_draw_80": [
+   0.1717490307571095,
+   0.255581002119953
+  ],
+  "p_away_80": [
+   0.12701119142061282,
+   0.3055652747870848
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.19844928681918586,
+   0.21251344787295345
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.5933146176642704,
+   "p_draw": 0.20643255517841955,
+   "p_away": 0.20025282715731008,
+   "xg_home": 2.210906935594849,
+   "xg_away": 1.2274524107619296,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.5255110900837453,
+   "p_draw": 0.23397529120691468,
+   "p_away": 0.2405136187093399,
+   "xg_home": 1.7702105067032665,
+   "xg_away": 1.1219992075445804,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.586864743687116,
+   "p_draw": 0.20518097143674513,
+   "p_away": 0.20795428487613882,
+   "xg_home": 2.284484859932338,
+   "xg_away": 1.3181834893505513,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4410724694367101,
+   "p_draw": 0.2449587676780026,
+   "p_away": 0.3139687628852875,
+   "xg_home": 1.5929189886549797,
+   "xg_away": 1.3073421868236115,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.5924829570021002,
+   "p_draw": 0.20637450840177296,
+   "p_away": 0.20114253459612674,
+   "xg_home": 2.20820886933559,
+   "xg_away": 1.2294634154397812,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Worthing attack vs Boston Utd defence: time-weighted strength gap multiplies Worthing's scoring rate by \u00d71.49 relative to an average pairing (from 17/40 decay-weighted matches).",
+   "effect": 0.3989
+  },
+  {
+   "text": "Home advantage (England, fitted from results): \u00d71.23 on Worthing's scoring rate.",
+   "effect": 0.2056
+  },
+  {
+   "text": "Context \u2014 Understat xG component (validated, in ensemble): home win +4.3 pp, draw -1.8 pp, away win -2.5 pp (xG +0.28 / +0.07).",
+   "effect": 0.1278
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.5732468542532416,
+  "p_draw": 0.22187505125472493,
+  "p_away": 0.20487809449203337,
+  "xg_home": 2.093988220998414,
+  "xg_away": 1.2055439801947558
+ },
+ "context": {
+  "fetched_at": "2026-12-01T09:01:17+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5906607",
+    "fetched_at": "2026-12-01T09:01:17+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "projected",
+    "source": "FotMob \u2014 previous match XI (no projection published yet)",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "name": "Harrison Foulkes",
+      "pos": "G",
+      "shirt": "1"
+     },
+     {
+      "name": "Joel Colbran",
+      "pos": "D",
+      "shirt": "2"
+     },
+     {
+      "name": "Joe Cook",
+      "pos": "D",
+      "shirt": "5"
+     },
+     {
+      "name": "Jayden Moore",
+      "pos": "D",
+      "shirt": "6"
+     },
+     {
+      "name": "Cory Adjetey-Brew",
+      "pos": "D",
+      "shirt": "3"
+     },
+     {
+      "name": "Jack Wadham",
+      "pos": "M",
+      "shirt": "4"
+     },
+     {
+      "name": "Sam Clucas",
+      "pos": "M",
+      "shirt": "26"
+     },
+     {
+      "name": "Razzaq Coleman De-Graft",
+      "pos": "F",
+      "shirt": "7"
+     },
+     {
+      "name": "Jordan Young",
+      "pos": "M",
+      "shirt": "27"
+     },
+     {
+      "name": "Ashley Nathaniel-George",
+      "pos": "M",
+      "shirt": "11"
+     },
+     {
+      "name": "Dominic Johnson-Fisher",
+      "pos": "F",
+      "shirt": "9"
+     }
+    ],
+    "fetched_at": "2026-12-01T09:01:17+00:00",
+    "note": "No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied."
+   },
+   "away": {
+    "status": "projected",
+    "source": "FotMob \u2014 previous match XI (no projection published yet)",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "name": "Louis Chadwick",
+      "pos": "G",
+      "shirt": "13"
+     },
+     {
+      "name": "Sai Sachdev",
+      "pos": "D",
+      "shirt": "2"
+     },
+     {
+      "name": "Connor Teale",
+      "pos": "D",
+      "shirt": "4"
+     },
+     {
+      "name": "Niall Canavan",
+      "pos": "D",
+      "shirt": "6"
+     },
+     {
+      "name": "Lewis Shipley",
+      "pos": "D",
+      "shirt": "3"
+     },
+     {
+      "name": "Jake Rooney",
+      "pos": "D",
+      "shirt": "20"
+     },
+     {
+      "name": "Gavan Holohan",
+      "pos": "M",
+      "shirt": "8"
+     },
+     {
+      "name": "Jack Holmes",
+      "pos": "M",
+      "shirt": "7"
+     },
+     {
+      "name": "Dylan Hill",
+      "pos": "M",
+      "shirt": "24"
+     },
+     {
+      "name": "Oliver Bostock",
+      "pos": "F",
+      "shirt": "15"
+     },
+     {
+      "name": "Tom Cursons",
+      "pos": "F",
+      "shirt": "9"
+     }
+    ],
+    "fetched_at": "2026-12-01T09:01:17+00:00",
+    "note": "No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied."
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 7,
+    "n21": 4,
+    "last_match": "2026-11-28"
+   },
+   "away": {
+    "rest_days": 7,
+    "n21": 4,
+    "last_match": "2026-11-28"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 238.8
+  },
+  "venue": {
+   "name": "Sussex Transport Community Stadium",
+   "city": "Worthing, West Sussex",
+   "lat": 50.820360504,
+   "lon": -0.384867489
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.4,
+   "temp_c": 7.1,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=50.82&longitude=-0.385",
+   "fetched_at": "2026-12-01T09:01:17+00:00",
+   "lat": 50.820360504,
+   "lon": -0.384867489
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 4.26,
+    "d_p_draw_pp": -1.81,
+    "d_p_away_pp": -2.45,
+    "d_xg_home": 0.276,
+    "d_xg_away": 0.068
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0176,
+    "away_rate_mult": 1.0059,
+    "d_p_home_pp": 0.6,
+    "d_p_draw_pp": -0.29,
+    "d_p_away_pp": -0.31,
+    "d_xg_home": 0.036,
+    "d_xg_away": 0.007,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "reason": "failed validation; no live features"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 7.0,
+   "rest_a": 7.0,
+   "n21_h": 4.0,
+   "n21_a": 4.0,
+   "travel_km": 238.77015410285267,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.4,
+   "temp_c": 7.1
+  }
+ },
+ "lineup_simulation": {
+  "applied": false,
+  "basis": {
+   "home": "projected",
+   "away": "projected"
+  },
+  "reason": "No player ratings exist for this league, so the lineup and formation are shown but cannot change the probabilities."
+ },
+ "confidence": {
+  "tier": "MODERATE",
+  "p_max": 0.5732468542532416,
+  "entropy_nats": 0.9778424330613252,
+  "text": "Most likely result has P = 57.3%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9825, mean forecast 54.4%). Backtest RPS for EC: 0.2167; exact-score top-5 hit rate 47.0% (n=1891). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 0.978 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Worthing: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).",
+  "Worthing: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.",
+  "Boston Utd: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).",
+  "Boston Utd: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied."
+ ],
+ "verdict": "Worthing 1\u20131 Boston Utd is the single most probable scoreline at 10.0%: expected goals 2.09\u20131.21 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 57.3%/22.2%/20.5%.",
+ "resolved": {
+  "home_key": "England:Worthing",
+  "away_key": "England:Boston Utd",
+  "div": "EC",
+  "home_div": "EC",
+  "away_div": "EC",
+  "country": "England"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Boston United FC at Worthing FC\nCompetition: National League\nDate: 2026-12-05 10:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-29\n\nPRIMARY FINAL SCORE PREDICTION\n\nWorthing FC 1 \u2013 1 Boston United FC\n(modal exact score, probability 10.0%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 2.09\nAway: 1.21\nExpected Total: 3.30\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 57.3%\nDraw: 22.2%\nAway Win: 20.5%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 10.0%\n2. 2\u20131: 10.0%\n3. 2\u20130: 7.9%\n4. 1\u20130: 7.3%\n5. 3\u20131: 7.0%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 15.3%\nTotal 2 goals: 20.5%\nTotal 3 goals: 22.1%\nTotal 4 goals: 18.5%\nTotal 5+ goals: 23.5%\n\nBoth Teams Score: 62.9%\nClean sheet Worthing FC: 29.2% \u00b7 Clean sheet Boston United FC: 11.8%\n\nMATCH INTELLIGENCE\n\n1. Worthing attack vs Boston Utd defence: time-weighted strength gap multiplies Worthing's scoring rate by \u00d71.49 relative to an average pairing (from 17/40 decay-weighted matches).\n2. Home advantage (England, fitted from results): \u00d71.23 on Worthing's scoring rate.\n3. Context \u2014 Understat xG component (validated, in ensemble): home win +4.3 pp, draw -1.8 pp, away win -2.5 pp (xG +0.28 / +0.07).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 57.3%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9825, mean forecast 54.4%). Backtest RPS for EC: 0.2167; exact-score top-5 hit rate 47.0% (n=1891). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 0.978 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Worthing FC 1.60\u20132.64, xG Boston United FC 0.88\u20131.56; P(home win) 44.7%\u201369.9%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0005 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nWorthing: PROJECTED \u2014 FotMob \u2014 previous match XI (no projection published yet), fetched 2026-12-01 04:01 EST (4-2-3-1)\n  Harrison Foulkes (G), Joel Colbran (D), Joe Cook (D), Jayden Moore (D), Cory Adjetey-Brew (D), Jack Wadham (M), Sam Clucas (M), Razzaq Coleman De-Graft (F), Jordan Young (M), Ashley Nathaniel-George (M), Dominic Johnson-Fisher (F)\n  No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\nBoston Utd: PROJECTED \u2014 FotMob \u2014 previous match XI (no projection published yet), fetched 2026-12-01 04:01 EST (4-2-3-1)\n  Louis Chadwick (G), Sai Sachdev (D), Connor Teale (D), Niall Canavan (D), Lewis Shipley (D), Jake Rooney (D), Gavan Holohan (M), Jack Holmes (M), Dylan Hill (M), Oliver Bostock (F), Tom Cursons (F)\n  No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nSussex Transport Community Stadium, Worthing, West Sussex: 7.1 \u00b0C, wind 1.4 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-01 04:01 EST]\n\nREST & TRAVEL\n\nWorthing: 7 days' rest, 4 matches in previous 21 days \u00b7 Boston Utd: 7 days' rest, 4 in 21 days \u00b7 away travel 238.8 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 57.3% / 22.2% / 20.5%, xG 2.09\u20131.21\n- Understat xG component (validated, in ensemble): home +4.26 pp, draw -1.81 pp, away -2.45 pp; xG +0.276 / +0.068\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.60 pp, draw -0.29 pp, away -0.31 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: not applied (failed validation; no live features)\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Worthing: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n- Worthing: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\n- Boston Utd: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 0 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n- Boston Utd: No point-in-time player-rating history for this league (Understat covers the top-5 leagues only): lineup shown for information, NOT applied.\n\nFINAL VERDICT\n\nWorthing 1\u20131 Boston Utd is the single most probable scoreline at 10.0%: expected goals 2.09\u20131.21 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 57.3%/22.2%/20.5%.\n",
+ "refresh_id": "b99e42ebd8ef411680891970036740e5",
+ "frozen_at": "2026-12-01T09:01:17+00:00",
+ "sha256": "94a0ab0eac9d3e8c29b035b5d52dc877297fa1d69a62b2190bc254ebea65845c"
+}
