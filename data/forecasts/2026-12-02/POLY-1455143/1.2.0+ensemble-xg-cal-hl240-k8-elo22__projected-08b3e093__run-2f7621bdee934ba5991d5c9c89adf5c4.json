@@ -1,0 +1,803 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-29",
+ "input_fingerprint": "2e24bc69914fe4758f651a44fe810980476c58d67b0650e5046c039f2d59a313",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-01T06:00:37+00:00",
+ "fixture": {
+  "event_id": "POLY-1455143",
+  "home_name": "FC Barcelona",
+  "away_name": "Club Atl\u00e9tico de Madrid",
+  "competition": "LaLiga",
+  "subcategory": "lal",
+  "kickoff_utc": "2026-12-02T20:30:00+00:00",
+  "kickoff_local": "2026-12-02 15:30 EST",
+  "home_matched": "Barcelona",
+  "away_matched": "Ath Madrid",
+  "match_methods": {
+   "home": {
+    "source": "FC Barcelona",
+    "matched": "Barcelona",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "Club Atl\u00e9tico de Madrid",
+    "matched": "Ath Madrid",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.6251709568466645,
+  "p_draw": 0.20037603683257232,
+  "p_away": 0.17445300632076322,
+  "xg_home": 2.394017591311303,
+  "xg_away": 1.2472061032405635,
+  "xg_total": 3.6412236945518663,
+  "median_total": 3,
+  "modal_score": {
+   "home": 2,
+   "away": 1,
+   "p": 0.09235723905723034
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09235723905723034
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.08300838946032313
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.07595451677808826
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.07304176699606417
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.0656862588926726
+   }
+  ],
+  "btts": 0.6513451524173629,
+  "totals_over": {
+   "over_0.5": 0.9672180230968133,
+   "over_1.5": 0.8704187415172622,
+   "over_2.5": 0.6932017250309855,
+   "over_3.5": 0.49047395365855223,
+   "over_4.5": 0.3050368668624012,
+   "over_5.5": 0.16971774995289063,
+   "over_6.5": 0.08399737822356287
+  },
+  "total_buckets": {
+   "0-1": 0.1295812584827378,
+   "2": 0.1772170164862767,
+   "3": 0.20272777137243336,
+   "4": 0.185437086796151,
+   "5+": 0.3050368668624012
+  },
+  "clean_sheet_home": 0.2895213720034007,
+  "clean_sheet_away": 0.09191545248242333,
+  "home_goal_dist": [
+   0.09191545248242333,
+   0.22038110230168023,
+   0.26056255649839233,
+   0.20637335746070776,
+   0.12393004771606306,
+   0.06015475594085722,
+   0.024519654630500178,
+   0.01216307296937593
+  ],
+  "away_goal_dist": [
+   0.2895213720034007,
+   0.3572153508244029,
+   0.22121670105127608,
+   0.09276091780521317,
+   0.029612550166180356,
+   0.007648749680374439,
+   0.0016573864660410116,
+   0.0003669720031114087
+  ],
+  "intervals": {
+   "home_goals_80": [
+    1,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    -1,
+    4
+   ]
+  },
+  "score_grid": [
+   [
+    0.032782,
+    0.031113,
+    0.018254,
+    0.007026,
+    0.002095,
+    0.000514,
+    0.000107
+   ],
+   [
+    0.065686,
+    0.083008,
+    0.045824,
+    0.018382,
+    0.005677,
+    0.001432,
+    0.000305
+   ],
+   [
+    0.075955,
+    0.092357,
+    0.058828,
+    0.023513,
+    0.007475,
+    0.001926,
+    0.000417
+   ],
+   [
+    0.057521,
+    0.073042,
+    0.046433,
+    0.020744,
+    0.006482,
+    0.001697,
+    0.000371
+   ],
+   [
+    0.03309,
+    0.043724,
+    0.028719,
+    0.012634,
+    0.004355,
+    0.001109,
+    0.000244
+   ],
+   [
+    0.015457,
+    0.021141,
+    0.014261,
+    0.006396,
+    0.002146,
+    0.000597,
+    0.000127
+   ],
+   [
+    0.006101,
+    0.008586,
+    0.005914,
+    0.002691,
+    0.000912,
+    0.000245,
+    5.7e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.6240400000000002,
+  "p_draw": 0.201425,
+  "p_away": 0.174535,
+  "se": [
+   0.0010830837419147238,
+   0.0008968081438496195,
+   0.00084874181520354
+  ],
+  "max_abs_dev_vs_exact": 0.0011309568466643105,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.9339640998311434,
+   2.8884587975992013
+  ],
+  "xg_away_80": [
+   0.9695841881174602,
+   1.5411208075289486
+  ],
+  "p_home_80": [
+   0.5181509434780633,
+   0.7258866521162889
+  ],
+  "p_draw_80": [
+   0.15575951642473507,
+   0.22603245696137578
+  ],
+  "p_away_80": [
+   0.11788275733621009,
+   0.25437603763580086
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.1590434139484347,
+   0.17197584715117092
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.6262531778873355,
+   "p_draw": 0.18546965975679916,
+   "p_away": 0.1882771623558655,
+   "xg_home": 2.5329512179321836,
+   "xg_away": 1.3610343926942448,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.5960199492727545,
+   "p_draw": 0.22516659315671145,
+   "p_away": 0.17881345757053385,
+   "xg_home": 1.834673526911596,
+   "xg_away": 0.8916971961910618,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.6718691292216004,
+   "p_draw": 0.17885046138665264,
+   "p_away": 0.14928040939174697,
+   "xg_home": 2.56110582959174,
+   "xg_away": 1.1627119676491933,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4484389384620159,
+   "p_draw": 0.2528426865740567,
+   "p_away": 0.2987183749639276,
+   "xg_home": 1.526309516765387,
+   "xg_away": 1.1986836004169568,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.629038158185968,
+   "p_draw": 0.1807704815385832,
+   "p_away": 0.1901913602754487,
+   "xg_home": 2.6233167929172234,
+   "xg_away": 1.426932335693412,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Barcelona attack vs Ath Madrid defence: time-weighted strength gap multiplies Barcelona's scoring rate by \u00d71.62 relative to an average pairing (from 41/42 decay-weighted matches).",
+   "effect": 0.4836
+  },
+  {
+   "text": "Home advantage (Spain, fitted from results): \u00d71.29 on Barcelona's scoring rate.",
+   "effect": 0.2571
+  },
+  {
+   "text": "Independent results-only Elo: Barcelona 1949 vs Ath Madrid 1798 (gap +151 before home advantage).",
+   "effect": 0.226
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.6251709568466645,
+  "p_draw": 0.20037603683257232,
+  "p_away": 0.17445300632076322,
+  "xg_home": 2.394017591311303,
+  "xg_away": 1.2472061032405635
+ },
+ "context": {
+  "fetched_at": "2026-12-01T06:00:37+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5868237",
+    "fetched_at": "2026-12-01T06:00:37+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "projected",
+    "source": "FotMob projected XI (enetpulse)",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "name": "Joan Garc\u00eda",
+      "pos": "G",
+      "shirt": "1"
+     },
+     {
+      "name": "Eric Garc\u00eda",
+      "pos": "D",
+      "shirt": "24"
+     },
+     {
+      "name": "Pau Cubars\u00ed",
+      "pos": "D",
+      "shirt": "5"
+     },
+     {
+      "name": "Gerard Mart\u00edn",
+      "pos": "D",
+      "shirt": "18"
+     },
+     {
+      "name": "Jo\u00e3o Cancelo",
+      "pos": "D",
+      "shirt": "2"
+     },
+     {
+      "name": "Frenkie de Jong",
+      "pos": "M",
+      "shirt": "21"
+     },
+     {
+      "name": "Pedri",
+      "pos": "M",
+      "shirt": "8"
+     },
+     {
+      "name": "Lamine Yamal",
+      "pos": "F",
+      "shirt": "10"
+     },
+     {
+      "name": "Dani Olmo",
+      "pos": "M",
+      "shirt": "20"
+     },
+     {
+      "name": "Anthony Gordon",
+      "pos": "F",
+      "shirt": "17"
+     },
+     {
+      "name": "Raphinha",
+      "pos": "F",
+      "shirt": "11"
+     }
+    ],
+    "fetched_at": "2026-12-01T06:00:37+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.045,
+    "mean_continuity": 0.128,
+    "p_backup_gk": 0.175
+   },
+   "away": {
+    "status": "projected",
+    "source": "FotMob projected XI (enetpulse)",
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "name": "Jan Oblak",
+      "pos": "G",
+      "shirt": "13"
+     },
+     {
+      "name": "Marcos Llorente",
+      "pos": "D",
+      "shirt": "14"
+     },
+     {
+      "name": "Marc Pubill",
+      "pos": "D",
+      "shirt": "18"
+     },
+     {
+      "name": "D\u00e1vid Hancko",
+      "pos": "D",
+      "shirt": "17"
+     },
+     {
+      "name": "Alejandro Grimaldo",
+      "pos": "M",
+      "shirt": "22"
+     },
+     {
+      "name": "Giuliano Simeone",
+      "pos": "M",
+      "shirt": "20"
+     },
+     {
+      "name": "Pablo Barrios",
+      "pos": "M",
+      "shirt": "8"
+     },
+     {
+      "name": "Morten Hjulmand",
+      "pos": "M",
+      "shirt": "23"
+     },
+     {
+      "name": "\u00c1lex Baena",
+      "pos": "M",
+      "shirt": "10"
+     },
+     {
+      "name": "Juli\u00e1n \u00c1lvarez",
+      "pos": "F",
+      "shirt": "19"
+     },
+     {
+      "name": "Kang-In Lee",
+      "pos": "F",
+      "shirt": "7"
+     }
+    ],
+    "fetched_at": "2026-12-01T06:00:37+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.017,
+    "mean_continuity": 0.366,
+    "p_backup_gk": 0.165
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Jordi Pesquer",
+     "type": "internationalDuty",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868237",
+     "fetched_at": "2026-12-01T06:00:37+00:00"
+    },
+    {
+     "player": "Andreas Christensen",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868237",
+     "fetched_at": "2026-12-01T06:00:37+00:00"
+    },
+    {
+     "player": "Marc Bernal",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868237",
+     "fetched_at": "2026-12-01T06:00:37+00:00"
+    },
+    {
+     "player": "Hamza Abdelkarim",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868237",
+     "fetched_at": "2026-12-01T06:00:37+00:00"
+    },
+    {
+     "player": "Xavi Espart",
+     "type": "injury",
+     "expected_return": "Early January 2027",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868237",
+     "fetched_at": "2026-12-01T06:00:37+00:00"
+    },
+    {
+     "player": "Ferm\u00edn L\u00f3pez",
+     "type": "suspension",
+     "expected_return": "Early December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868237",
+     "fetched_at": "2026-12-01T06:00:37+00:00"
+    },
+    {
+     "player": "Roony Bardghji",
+     "type": "injury",
+     "expected_return": "Late February 2027",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868237",
+     "fetched_at": "2026-12-01T06:00:37+00:00"
+    }
+   ],
+   "away": [
+    {
+     "player": "Jorge Dom\u00ednguez",
+     "type": "internationalDuty",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868237",
+     "fetched_at": "2026-12-01T06:00:37+00:00"
+    },
+    {
+     "player": "Ademola Lookman",
+     "type": "injury",
+     "expected_return": "Early January 2027",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868237",
+     "fetched_at": "2026-12-01T06:00:37+00:00"
+    },
+    {
+     "player": "Alexander S\u00f8rloth",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5868237",
+     "fetched_at": "2026-12-01T06:00:37+00:00"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 3,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "away": {
+    "rest_days": 4,
+    "n21": 2,
+    "last_match": "2026-11-28"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 492.1
+  },
+  "venue": {
+   "name": "Spotify Camp Nou",
+   "city": "Barcelona",
+   "lat": 41.380890137,
+   "lon": 2.122812867
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.125,
+   "temp_c": 11.2,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=41.381&longitude=2.123",
+   "fetched_at": "2026-12-01T06:00:37+00:00",
+   "lat": 41.380890137,
+   "lon": 2.122812867
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 2.11,
+    "d_p_draw_pp": -2.78,
+    "d_p_away_pp": 0.66,
+    "d_xg_home": 0.504,
+    "d_xg_away": 0.341
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0265,
+    "away_rate_mult": 1.0025,
+    "d_p_home_pp": 1.1,
+    "d_p_draw_pp": -0.51,
+    "d_p_away_pp": -0.59,
+    "d_xg_home": 0.065,
+    "d_xg_away": 0.006,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0257,
+    "away_rate_mult": 1.0086,
+    "d_p_home_pp": 0.91,
+    "d_p_draw_pp": -0.47,
+    "d_p_away_pp": -0.44,
+    "d_xg_home": 0.063,
+    "d_xg_away": 0.014,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9901,
+    "away_rate_mult": 1.0086,
+    "d_p_home_pp": -0.68,
+    "d_p_draw_pp": 0.2,
+    "d_p_away_pp": 0.48,
+    "d_xg_home": -0.022,
+    "d_xg_away": 0.011,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 3.0,
+   "rest_a": 4.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 492.11583593459005,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.125,
+   "temp_c": 11.2
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "projected",
+   "away": "projected"
+  },
+  "home_rate_mult": 0.995,
+  "away_rate_mult": 1.0043,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.6218361878600533,
+  "p_draw": 0.20143708362410784,
+  "p_away": 0.17672672851583876,
+  "xg_home": 2.382843673638683,
+  "xg_away": 1.2522904336807248,
+  "xg_total": 3.6351341073194074,
+  "btts": 0.6518343732564796,
+  "totals_over": {
+   "over_0.5": 0.9670018092301769,
+   "over_1.5": 0.8697759391969418,
+   "over_2.5": 0.6920957472683947,
+   "over_3.5": 0.489210868364585,
+   "over_4.5": 0.30391705089780346,
+   "over_5.5": 0.1689144495143469,
+   "over_6.5": 0.08350728374401516
+  },
+  "modal_score": {
+   "home": 2,
+   "away": 1,
+   "p": 0.0923848957955872
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.0923848957955872
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.08346566301571691
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.07567006349172445
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.07270732411807307
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.06576892784897925
+   }
+  ],
+  "score_grid": [
+   [
+    0.032998,
+    0.031457,
+    0.018544,
+    0.007174,
+    0.002152,
+    0.000531,
+    0.000112
+   ],
+   [
+    0.065769,
+    0.083466,
+    0.046289,
+    0.018661,
+    0.005794,
+    0.00147,
+    0.000315
+   ],
+   [
+    0.07567,
+    0.092385,
+    0.059106,
+    0.023738,
+    0.007585,
+    0.001965,
+    0.000428
+   ],
+   [
+    0.057036,
+    0.072707,
+    0.046417,
+    0.020833,
+    0.006542,
+    0.001722,
+    0.000379
+   ],
+   [
+    0.032667,
+    0.043325,
+    0.028573,
+    0.012625,
+    0.004373,
+    0.001119,
+    0.000248
+   ],
+   [
+    0.015197,
+    0.020859,
+    0.014125,
+    0.006362,
+    0.002144,
+    0.0006,
+    0.000128
+   ],
+   [
+    0.005976,
+    0.008438,
+    0.005834,
+    0.002665,
+    0.000907,
+    0.000245,
+    5.7e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "MODERATE",
+  "p_max": 0.6251709568466645,
+  "entropy_nats": 0.9203904118089469,
+  "text": "Most likely result has P = 62.5%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.1% \u00b1 0.7% (n=4061, mean forecast 64.2%). Backtest RPS for SP1: 0.1938; exact-score top-5 hit rate 54.8% (n=1278). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 0.920 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Barcelona: lineup is PROJECTED (FotMob projected XI (enetpulse)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).",
+  "Ath Madrid: lineup is PROJECTED (FotMob projected XI (enetpulse)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior)."
+ ],
+ "verdict": "Barcelona 2\u20131 Ath Madrid is the single most probable scoreline at 9.2%: expected goals 2.39\u20131.25 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 62.5%/20.0%/17.4%.",
+ "resolved": {
+  "home_key": "Spain:Barcelona",
+  "away_key": "Spain:Ath Madrid",
+  "div": "SP1",
+  "home_div": "SP1",
+  "away_div": "SP1",
+  "country": "Spain"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Club Atl\u00e9tico de Madrid at FC Barcelona\nCompetition: LaLiga\nDate: 2026-12-02 15:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-29\n\nPRIMARY FINAL SCORE PREDICTION\n\nFC Barcelona 2 \u2013 1 Club Atl\u00e9tico de Madrid\n(modal exact score, probability 9.2%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 2.39\nAway: 1.25\nExpected Total: 3.64\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 62.5%\nDraw: 20.0%\nAway Win: 17.4%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 2\u20131: 9.2%\n2. 1\u20131: 8.3%\n3. 2\u20130: 7.6%\n4. 3\u20131: 7.3%\n5. 1\u20130: 6.6%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 13.0%\nTotal 2 goals: 17.7%\nTotal 3 goals: 20.3%\nTotal 4 goals: 18.5%\nTotal 5+ goals: 30.5%\n\nBoth Teams Score: 65.1%\nClean sheet FC Barcelona: 29.0% \u00b7 Clean sheet Club Atl\u00e9tico de Madrid: 9.2%\n\nMATCH INTELLIGENCE\n\n1. Barcelona attack vs Ath Madrid defence: time-weighted strength gap multiplies Barcelona's scoring rate by \u00d71.62 relative to an average pairing (from 41/42 decay-weighted matches).\n2. Home advantage (Spain, fitted from results): \u00d71.29 on Barcelona's scoring rate.\n3. Independent results-only Elo: Barcelona 1949 vs Ath Madrid 1798 (gap +151 before home advantage).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 62.5%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.1% \u00b1 0.7% (n=4061, mean forecast 64.2%). Backtest RPS for SP1: 0.1938; exact-score top-5 hit rate 54.8% (n=1278). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 0.920 nats of max 1.099).\nParameter-uncertainty 80% bands: xG FC Barcelona 1.93\u20132.89, xG Club Atl\u00e9tico de Madrid 0.97\u20131.54; P(home win) 51.8%\u201372.6%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0011 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nBarcelona: PROJECTED \u2014 FotMob projected XI (enetpulse), fetched 2026-12-01 01:00 EST (4-2-3-1)\n  Joan Garc\u00eda (G), Eric Garc\u00eda (D), Pau Cubars\u00ed (D), Gerard Mart\u00edn (D), Jo\u00e3o Cancelo (D), Frenkie de Jong (M), Pedri (M), Lamine Yamal (F), Dani Olmo (M), Anthony Gordon (F), Raphinha (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.045 (log) \u00b7 continuity +0.13 \u00b7 P(backup GK) 18%\nAth Madrid: PROJECTED \u2014 FotMob projected XI (enetpulse), fetched 2026-12-01 01:00 EST (4-4-2)\n  Jan Oblak (G), Marcos Llorente (D), Marc Pubill (D), D\u00e1vid Hancko (D), Alejandro Grimaldo (M), Giuliano Simeone (M), Pablo Barrios (M), Morten Hjulmand (M), \u00c1lex Baena (M), Juli\u00e1n \u00c1lvarez (F), Kang-In Lee (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.017 (log) \u00b7 continuity +0.37 \u00b7 P(backup GK) 16%\n\nKEY ABSENCES\n\n- Barcelona: Jordi Pesquer \u2014 internationalDuty, Mid December 2026 [FotMob, 2026-12-01 01:00 EST]\n- Barcelona: Andreas Christensen \u2014 injury, Doubtful [FotMob, 2026-12-01 01:00 EST]\n- Barcelona: Marc Bernal \u2014 injury, Doubtful [FotMob, 2026-12-01 01:00 EST]\n- Barcelona: Hamza Abdelkarim \u2014 injury, Doubtful [FotMob, 2026-12-01 01:00 EST]\n- Barcelona: Xavi Espart \u2014 injury, Early January 2027 [FotMob, 2026-12-01 01:00 EST]\n- Barcelona: Ferm\u00edn L\u00f3pez \u2014 suspension, Early December 2026 [FotMob, 2026-12-01 01:00 EST]\n- Barcelona: Roony Bardghji \u2014 injury, Late February 2027 [FotMob, 2026-12-01 01:00 EST]\n- Ath Madrid: Jorge Dom\u00ednguez \u2014 internationalDuty, Mid December 2026 [FotMob, 2026-12-01 01:00 EST]\n- Ath Madrid: Ademola Lookman \u2014 injury, Early January 2027 [FotMob, 2026-12-01 01:00 EST]\n- Ath Madrid: Alexander S\u00f8rloth \u2014 injury, About 1-2 weeks [FotMob, 2026-12-01 01:00 EST]\n\nWEATHER AT VENUE\n\nSpotify Camp Nou, Barcelona: 11.2 \u00b0C, wind 1.1 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-01 01:00 EST]\n\nREST & TRAVEL\n\nBarcelona: 3 days' rest, 2 matches in previous 21 days \u00b7 Ath Madrid: 4 days' rest, 2 in 21 days \u00b7 away travel 492.1 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 62.5% / 20.0% / 17.4%, xG 2.39\u20131.25\n- Understat xG component (validated, in ensemble): home +2.11 pp, draw -2.78 pp, away +0.66 pp; xG +0.504 / +0.341\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +1.10 pp, draw -0.51 pp, away -0.59 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.91 pp, draw -0.47 pp, away -0.44 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -0.68 pp, draw +0.20 pp, away +0.48 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Barcelona: lineup is PROJECTED (FotMob projected XI (enetpulse)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n- Ath Madrid: lineup is PROJECTED (FotMob projected XI (enetpulse)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n\nFINAL VERDICT\n\nBarcelona 2\u20131 Ath Madrid is the single most probable scoreline at 9.2%: expected goals 2.39\u20131.25 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 62.5%/20.0%/17.4%.\n",
+ "refresh_id": "2f7621bdee934ba5991d5c9c89adf5c4",
+ "frozen_at": "2026-12-01T06:00:37+00:00",
+ "sha256": "192b7c8097e8fd4ed558571d3de32f79f0eeb033b7eeca8095174a04ee3cd362"
+}

@@ -1,0 +1,795 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-29",
+ "input_fingerprint": "2e24bc69914fe4758f651a44fe810980476c58d67b0650e5046c039f2d59a313",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-01T06:00:43+00:00",
+ "fixture": {
+  "event_id": "POLY-1465143",
+  "home_name": "Bologna FC 1909",
+  "away_name": "AS Roma",
+  "competition": "Serie A",
+  "subcategory": "sea",
+  "kickoff_utc": "2026-12-04T19:45:00+00:00",
+  "kickoff_local": "2026-12-04 14:45 EST",
+  "home_matched": "Bologna",
+  "away_matched": "Roma",
+  "match_methods": {
+   "home": {
+    "source": "Bologna FC 1909",
+    "matched": "Bologna",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "AS Roma",
+    "matched": "Roma",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.26328720468279915,
+  "p_draw": 0.2626133557050387,
+  "p_away": 0.47409943961216217,
+  "xg_home": 1.1606790176947137,
+  "xg_away": 1.617127719407861,
+  "xg_total": 2.7778067371025745,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.1263195623371734
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.1263195623371734
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.09717380188528342
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.09608795480526935
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.08091993488356113
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.06844296380200798
+   }
+  ],
+  "btts": 0.5662309707964339,
+  "totals_over": {
+   "over_0.5": 0.935631771443941,
+   "over_1.5": 0.7735589460216443,
+   "over_2.5": 0.5267179047777422,
+   "over_3.5": 0.30319007991621516,
+   "over_4.5": 0.1459981895352162,
+   "over_5.5": 0.0609957005438407,
+   "over_6.5": 0.02196287586834541
+  },
+  "total_buckets": {
+   "0-1": 0.2264410539783559,
+   "2": 0.24684104124390216,
+   "3": 0.22352782486152684,
+   "4": 0.157191890380999,
+   "5+": 0.1459981895352162
+  },
+  "clean_sheet_home": 0.1903169413029057,
+  "clean_sheet_away": 0.3078203164567196,
+  "home_goal_dist": [
+   0.3078203164567196,
+   0.36954512633046577,
+   0.21319111856841594,
+   0.0805603340380528,
+   0.022671427748954802,
+   0.005087501507868129,
+   0.0009489122027360959,
+   0.000175263146786879
+  ],
+  "away_goal_dist": [
+   0.1903169413029057,
+   0.32614117196314446,
+   0.26580919602459235,
+   0.14060980320831373,
+   0.05484215524510345,
+   0.016878763773874983,
+   0.004278009602378352,
+   0.0011239588796871133
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -3,
+    2
+   ]
+  },
+  "score_grid": [
+   [
+    0.064368,
+    0.096088,
+    0.08092,
+    0.042923,
+    0.016738,
+    0.005142,
+    0.0013
+   ],
+   [
+    0.065985,
+    0.12632,
+    0.097174,
+    0.051666,
+    0.020194,
+    0.006218,
+    0.001576
+   ],
+   [
+    0.039602,
+    0.068443,
+    0.058608,
+    0.029999,
+    0.011751,
+    0.003626,
+    0.000921
+   ],
+   [
+    0.014988,
+    0.02596,
+    0.021399,
+    0.011896,
+    0.004485,
+    0.001387,
+    0.000353
+   ],
+   [
+    0.00422,
+    0.007323,
+    0.006048,
+    0.003236,
+    0.001324,
+    0.000394,
+    0.0001
+   ],
+   [
+    0.000946,
+    0.001644,
+    0.00136,
+    0.000729,
+    0.000287,
+    9.3e-05,
+    2.3e-05
+   ],
+   [
+    0.000176,
+    0.000307,
+    0.000254,
+    0.000136,
+    5.4e-05,
+    1.7e-05,
+    4e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.263555,
+  "p_draw": 0.262975,
+  "p_away": 0.47347,
+  "se": [
+   0.000985123753583782,
+   0.0009844266081709698,
+   0.0011164590433598539
+  ],
+  "max_abs_dev_vs_exact": 0.0006294396121621637,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   0.871017341401334,
+   1.4792582403710877
+  ],
+  "xg_away_80": [
+   1.2363467968708435,
+   2.0227997912635316
+  ],
+  "p_home_80": [
+   0.18820355682988227,
+   0.3712242914676801
+  ],
+  "p_draw_80": [
+   0.21975242155618782,
+   0.2851864903896314
+  ],
+  "p_away_80": [
+   0.35762412563365564,
+   0.58423270775121
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.20998271848903047,
+   0.1827100109419762
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.24501351978046487,
+   "p_draw": 0.25857848218790574,
+   "p_away": 0.49640799803162927,
+   "xg_home": 1.053845245644409,
+   "xg_away": 1.602270803868952,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.2410270347607556,
+   "p_draw": 0.25533933739116066,
+   "p_away": 0.5036336278480836,
+   "xg_home": 0.9857461837696446,
+   "xg_away": 1.5474636103046728,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.15766307139088187,
+   "p_draw": 0.22237326074788322,
+   "p_away": 0.619963667861235,
+   "xg_home": 0.8920806461385989,
+   "xg_away": 1.9701302832887817,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.40173255033716876,
+   "p_draw": 0.2655755198062457,
+   "p_away": 0.33269192985658563,
+   "xg_home": 1.352240773607286,
+   "xg_away": 1.2058041027793207,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.29144961637104205,
+   "p_draw": 0.2534088443382538,
+   "p_away": 0.4551415392907041,
+   "xg_home": 1.2493914423076753,
+   "xg_away": 1.6159855168986104,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Bologna attack vs Roma defence: time-weighted strength gap multiplies Bologna's scoring rate by \u00d70.71 relative to an average pairing (from 34/33 decay-weighted matches).",
+   "effect": 0.3367
+  },
+  {
+   "text": "Roma attack vs Bologna defence: rate multiplier \u00d71.33 for the away side.",
+   "effect": 0.2825
+  },
+  {
+   "text": "Independent results-only Elo: Bologna 1649 vs Roma 1836 (gap -187 before home advantage).",
+   "effect": 0.2811
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.26328720468279915,
+  "p_draw": 0.2626133557050387,
+  "p_away": 0.47409943961216217,
+  "xg_home": 1.1606790176947137,
+  "xg_away": 1.617127719407861
+ },
+ "context": {
+  "fetched_at": "2026-12-01T06:00:43+00:00",
+  "families_applied": [],
+  "flags": [],
+  "sources": [
+   {
+    "name": "FotMob match page",
+    "url": "https://www.fotmob.com/match/5749771",
+    "fetched_at": "2026-12-01T06:00:43+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "projected",
+    "source": "FotMob \u2014 previous match XI (no projection published yet)",
+    "formation": "3-4-3",
+    "starters": [
+     {
+      "name": "\u0141ukasz Skorupski",
+      "pos": "G",
+      "shirt": "1"
+     },
+     {
+      "name": "Martin Vit\u00edk",
+      "pos": "D",
+      "shirt": "41"
+     },
+     {
+      "name": "Nicol\u00f2 Casale",
+      "pos": "D",
+      "shirt": "16"
+     },
+     {
+      "name": "Arthur Theate",
+      "pos": "D",
+      "shirt": "3"
+     },
+     {
+      "name": "Nadir Zortea",
+      "pos": "D",
+      "shirt": "20"
+     },
+     {
+      "name": "Lewis Ferguson",
+      "pos": "M",
+      "shirt": "19"
+     },
+     {
+      "name": "Tommaso Pobega",
+      "pos": "M",
+      "shirt": "4"
+     },
+     {
+      "name": "Rahim Alhassane",
+      "pos": "D",
+      "shirt": "23"
+     },
+     {
+      "name": "Federico Bernardeschi",
+      "pos": "F",
+      "shirt": "10"
+     },
+     {
+      "name": "Jens Odgaard",
+      "pos": "M",
+      "shirt": "21"
+     },
+     {
+      "name": "Samuel Mbangula",
+      "pos": "F",
+      "shirt": "11"
+     }
+    ],
+    "fetched_at": "2026-12-01T06:00:43+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.017,
+    "mean_continuity": -0.286,
+    "p_backup_gk": 0.175
+   },
+   "away": {
+    "status": "projected",
+    "source": "FotMob \u2014 previous match XI (no projection published yet)",
+    "formation": "3-4-2-1",
+    "starters": [
+     {
+      "name": "Mile Svilar",
+      "pos": "G",
+      "shirt": "99"
+     },
+     {
+      "name": "Leonardo Balerdi",
+      "pos": "D",
+      "shirt": "26"
+     },
+     {
+      "name": "Evan N'Dicka",
+      "pos": "D",
+      "shirt": "5"
+     },
+     {
+      "name": "Mario Hermoso",
+      "pos": "D",
+      "shirt": "22"
+     },
+     {
+      "name": "Emanuele Lulli",
+      "pos": "M",
+      "shirt": "77"
+     },
+     {
+      "name": "Bryan Cristante",
+      "pos": "M",
+      "shirt": "4"
+     },
+     {
+      "name": "Manu Kon\u00e9",
+      "pos": "M",
+      "shirt": "17"
+     },
+     {
+      "name": "Wesley",
+      "pos": "M",
+      "shirt": "43"
+     },
+     {
+      "name": "Mat\u00edas Soul\u00e9",
+      "pos": "M",
+      "shirt": "18"
+     },
+     {
+      "name": "Rodrigo Mora",
+      "pos": "M",
+      "shirt": "86"
+     },
+     {
+      "name": "Donyell Malen",
+      "pos": "F",
+      "shirt": "14"
+     }
+    ],
+    "fetched_at": "2026-12-01T06:00:43+00:00",
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.048,
+    "mean_continuity": 0.503,
+    "p_backup_gk": 0.15
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Lorenzo De Silvestri",
+     "type": "injury",
+     "expected_return": "About 1-2 weeks",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749771",
+     "fetched_at": "2026-12-01T06:00:43+00:00"
+    },
+    {
+     "player": "Ukko Happonen",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749771",
+     "fetched_at": "2026-12-01T06:00:43+00:00"
+    },
+    {
+     "player": "Emil Holm",
+     "type": "injury",
+     "expected_return": "Late February 2027",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749771",
+     "fetched_at": "2026-12-01T06:00:43+00:00"
+    },
+    {
+     "player": "Juan Miranda",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749771",
+     "fetched_at": "2026-12-01T06:00:43+00:00"
+    },
+    {
+     "player": "Oussama El Azzouzi",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749771",
+     "fetched_at": "2026-12-01T06:00:43+00:00"
+    },
+    {
+     "player": "Jay Enem",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749771",
+     "fetched_at": "2026-12-01T06:00:43+00:00"
+    }
+   ],
+   "away": [
+    {
+     "player": "Donyell Malen",
+     "type": "injury",
+     "expected_return": "Doubtful",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749771",
+     "fetched_at": "2026-12-01T06:00:43+00:00"
+    },
+    {
+     "player": "Devyne Rensch",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749771",
+     "fetched_at": "2026-12-01T06:00:43+00:00"
+    },
+    {
+     "player": "Lorenzo Pellegrini",
+     "type": "injury",
+     "expected_return": "Mid December 2026",
+     "source": "FotMob",
+     "source_url": "https://www.fotmob.com/match/5749771",
+     "fetched_at": "2026-12-01T06:00:43+00:00"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-11-27"
+   },
+   "away": {
+    "rest_days": 5,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 299.2
+  },
+  "venue": {
+   "name": "Stadio Renato Dall'Ara",
+   "city": "Bologna",
+   "lat": 44.492290396,
+   "lon": 11.309956759
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.55,
+   "temp_c": 0.4,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=44.492&longitude=11.31",
+   "fetched_at": "2026-12-01T06:00:43+00:00",
+   "lat": 44.492290396,
+   "lon": 11.309956759
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 3.21,
+    "d_p_draw_pp": -0.03,
+    "d_p_away_pp": -3.18,
+    "d_xg_home": 0.168,
+    "d_xg_away": 0.044
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0199,
+    "away_rate_mult": 1.0067,
+    "d_p_home_pp": 0.39,
+    "d_p_draw_pp": -0.13,
+    "d_p_away_pp": -0.26,
+    "d_xg_home": 0.023,
+    "d_xg_away": 0.011,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 0.9908,
+    "away_rate_mult": 0.9908,
+    "d_p_home_pp": -0.03,
+    "d_p_draw_pp": 0.15,
+    "d_p_away_pp": -0.12,
+    "d_xg_home": -0.011,
+    "d_xg_away": -0.014,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9853,
+    "away_rate_mult": 1.0382,
+    "d_p_home_pp": -1.32,
+    "d_p_draw_pp": -0.54,
+    "d_p_away_pp": 1.86,
+    "d_xg_home": -0.016,
+    "d_xg_away": 0.06,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 7.0,
+   "rest_a": 5.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 299.2117555251055,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.55,
+   "temp_c": 0.4
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "projected",
+   "away": "projected"
+  },
+  "home_rate_mult": 0.9926,
+  "away_rate_mult": 1.0189,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.256601891939337,
+  "p_draw": 0.26002541216068964,
+  "p_away": 0.4833726958999732,
+  "xg_home": 1.1527476520805415,
+  "xg_away": 1.6466596395305149,
+  "xg_total": 2.7994072916110566,
+  "btts": 0.567963264446458,
+  "totals_over": {
+   "over_0.5": 0.9370300437369471,
+   "over_1.5": 0.777207023007462,
+   "over_2.5": 0.53193009021387,
+   "over_3.5": 0.30802959211932524,
+   "over_4.5": 0.14934568573699394,
+   "over_5.5": 0.06283726349535962,
+   "over_6.5": 0.02279853017726275
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.12493282357258347
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.12493282357258347
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.09792103963476759
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.09574479161574738
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.08216136748361869
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.0672015486626027
+   }
+  ],
+  "score_grid": [
+   [
+    0.06297,
+    0.095745,
+    0.082161,
+    0.044427,
+    0.017668,
+    0.005538,
+    0.001429
+   ],
+   [
+    0.064078,
+    0.124933,
+    0.097921,
+    0.053068,
+    0.021151,
+    0.006644,
+    0.001718
+   ],
+   [
+    0.038183,
+    0.067202,
+    0.058625,
+    0.030584,
+    0.012215,
+    0.003844,
+    0.000996
+   ],
+   [
+    0.014351,
+    0.02531,
+    0.021252,
+    0.01204,
+    0.004628,
+    0.001459,
+    0.000379
+   ],
+   [
+    0.004013,
+    0.007091,
+    0.005965,
+    0.003252,
+    0.001357,
+    0.000412,
+    0.000107
+   ],
+   [
+    0.000894,
+    0.001581,
+    0.001332,
+    0.000727,
+    0.000292,
+    9.6e-05,
+    2.4e-05
+   ],
+   [
+    0.000165,
+    0.000293,
+    0.000247,
+    0.000135,
+    5.4e-05,
+    1.7e-05,
+    5e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.47409943961216217,
+  "entropy_nats": 1.056330960803026,
+  "text": "Most likely result has P = 47.4%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17452, mean forecast 44.7%). Backtest RPS for I1: 0.1933; exact-score top-5 hit rate 53.9% (n=1268). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: LOW (entropy 1.056 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Bologna: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).",
+  "Roma: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior)."
+ ],
+ "verdict": "Bologna 1\u20131 Roma is the single most probable scoreline at 12.6%: expected goals 1.16\u20131.62 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 26.3%/26.3%/47.4%.",
+ "resolved": {
+  "home_key": "Italy:Bologna",
+  "away_key": "Italy:Roma",
+  "div": "I1",
+  "home_div": "I1",
+  "away_div": "I1",
+  "country": "Italy"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: AS Roma at Bologna FC 1909\nCompetition: Serie A\nDate: 2026-12-04 14:45 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-29\n\nPRIMARY FINAL SCORE PREDICTION\n\nBologna FC 1909 1 \u2013 1 AS Roma\n(modal exact score, probability 12.6%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.16\nAway: 1.62\nExpected Total: 2.78\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 26.3%\nDraw: 26.3%\nAway Win: 47.4%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 12.6%\n2. 1\u20132: 9.7%\n3. 0\u20131: 9.6%\n4. 0\u20132: 8.1%\n5. 2\u20131: 6.8%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 22.6%\nTotal 2 goals: 24.7%\nTotal 3 goals: 22.4%\nTotal 4 goals: 15.7%\nTotal 5+ goals: 14.6%\n\nBoth Teams Score: 56.6%\nClean sheet Bologna FC 1909: 19.0% \u00b7 Clean sheet AS Roma: 30.8%\n\nMATCH INTELLIGENCE\n\n1. Bologna attack vs Roma defence: time-weighted strength gap multiplies Bologna's scoring rate by \u00d70.71 relative to an average pairing (from 34/33 decay-weighted matches).\n2. Roma attack vs Bologna defence: rate multiplier \u00d71.33 for the away side.\n3. Independent results-only Elo: Bologna 1649 vs Roma 1836 (gap -187 before home advantage).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 47.4%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17452, mean forecast 44.7%). Backtest RPS for I1: 0.1933; exact-score top-5 hit rate 53.9% (n=1268). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: LOW (entropy 1.056 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Bologna FC 1909 0.87\u20131.48, xG AS Roma 1.24\u20132.02; P(home win) 18.8%\u201337.1%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0006 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nBologna: PROJECTED \u2014 FotMob \u2014 previous match XI (no projection published yet), fetched 2026-12-01 01:00 EST (3-4-3)\n  \u0141ukasz Skorupski (G), Martin Vit\u00edk (D), Nicol\u00f2 Casale (D), Arthur Theate (D), Nadir Zortea (D), Lewis Ferguson (M), Tommaso Pobega (M), Rahim Alhassane (D), Federico Bernardeschi (F), Jens Odgaard (M), Samuel Mbangula (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.017 (log) \u00b7 continuity -0.29 \u00b7 P(backup GK) 18%\nRoma: PROJECTED \u2014 FotMob \u2014 previous match XI (no projection published yet), fetched 2026-12-01 01:00 EST (3-4-2-1)\n  Mile Svilar (G), Leonardo Balerdi (D), Evan N'Dicka (D), Mario Hermoso (D), Emanuele Lulli (M), Bryan Cristante (M), Manu Kon\u00e9 (M), Wesley (M), Mat\u00edas Soul\u00e9 (M), Rodrigo Mora (M), Donyell Malen (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.048 (log) \u00b7 continuity +0.50 \u00b7 P(backup GK) 15%\n\nKEY ABSENCES\n\n- Bologna: Lorenzo De Silvestri \u2014 injury, About 1-2 weeks [FotMob, 2026-12-01 01:00 EST]\n- Bologna: Ukko Happonen \u2014 injury, Mid December 2026 [FotMob, 2026-12-01 01:00 EST]\n- Bologna: Emil Holm \u2014 injury, Late February 2027 [FotMob, 2026-12-01 01:00 EST]\n- Bologna: Juan Miranda \u2014 injury, Doubtful [FotMob, 2026-12-01 01:00 EST]\n- Bologna: Oussama El Azzouzi \u2014 injury, Mid December 2026 [FotMob, 2026-12-01 01:00 EST]\n- Bologna: Jay Enem \u2014 injury, Doubtful [FotMob, 2026-12-01 01:00 EST]\n- Roma: Donyell Malen \u2014 injury, Doubtful [FotMob, 2026-12-01 01:00 EST]\n- Roma: Devyne Rensch \u2014 injury, Mid December 2026 [FotMob, 2026-12-01 01:00 EST]\n- Roma: Lorenzo Pellegrini \u2014 injury, Mid December 2026 [FotMob, 2026-12-01 01:00 EST]\n\nWEATHER AT VENUE\n\nStadio Renato Dall'Ara, Bologna: 0.4 \u00b0C, wind 1.6 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-01 01:00 EST]\n\nREST & TRAVEL\n\nBologna: 7 days' rest, 2 matches in previous 21 days \u00b7 Roma: 5 days' rest, 2 in 21 days \u00b7 away travel 299.2 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 26.3% / 26.3% / 47.4%, xG 1.16\u20131.62\n- Understat xG component (validated, in ensemble): home +3.21 pp, draw -0.03 pp, away -3.18 pp; xG +0.168 / +0.044\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.39 pp, draw -0.13 pp, away -0.26 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home -0.03 pp, draw +0.15 pp, away -0.12 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -1.32 pp, draw -0.54 pp, away +1.86 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Bologna: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n- Roma: lineup is PROJECTED (FotMob \u2014 previous match XI (no projection published yet)), not confirmed \u2014 200 lineup configurations simulated (each projected starter starts with P=0.85, UNVALIDATED prior).\n\nFINAL VERDICT\n\nBologna 1\u20131 Roma is the single most probable scoreline at 12.6%: expected goals 1.16\u20131.62 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 26.3%/26.3%/47.4%.\n",
+ "refresh_id": "3957d71e688d46de91c3a5f43a1e68a5",
+ "frozen_at": "2026-12-01T06:00:43+00:00",
+ "sha256": "3b225c099e4ce974ae80cb0c52db91cb1325dd83078f21c772356c8cddd4b27e"
+}
