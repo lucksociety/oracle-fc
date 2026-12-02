@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-11-30",
+ "input_fingerprint": "5179e724d89ea892b6a7066718be3f3132bf7e06dd14678bc0c70db1139a20c0",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-02T19:26:04+00:00",
+ "fixture": {
+  "event_id": "POLY-1468726",
+  "home_name": "Rayo Vallecano de Madrid",
+  "away_name": "Levante UD",
+  "competition": "LaLiga",
+  "subcategory": "lal",
+  "kickoff_utc": "2026-12-05T15:15:00+00:00",
+  "kickoff_local": "2026-12-05 10:15 EST",
+  "home_matched": "Vallecano",
+  "away_matched": "Levante",
+  "match_methods": {
+   "home": {
+    "source": "Rayo Vallecano de Madrid",
+    "matched": "Vallecano",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "Levante UD",
+    "matched": "Levante",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.5012563810656032,
+  "p_draw": 0.2583561903107642,
+  "p_away": 0.24038742862363266,
+  "xg_home": 1.6709672165346159,
+  "xg_away": 1.1015961087149881,
+  "xg_total": 2.772563325249604,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.12494897817790482
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.12494897817790482
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09959514815605532
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.09939994175480785
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.086556593340228
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.0642635142077303
+   }
+  ],
+  "btts": 0.5590267584109972,
+  "totals_over": {
+   "over_0.5": 0.9359890117112498,
+   "over_1.5": 0.7734601954309583,
+   "over_2.5": 0.5260007173145013,
+   "over_3.5": 0.301783982082843,
+   "over_4.5": 0.1445947529025106,
+   "over_5.5": 0.05997210516563282,
+   "over_6.5": 0.0214066949923204
+  },
+  "total_buckets": {
+   "0-1": 0.22653980456904171,
+   "2": 0.24745947811645708,
+   "3": 0.22421673523165825,
+   "4": 0.15718922918033243,
+   "5+": 0.1445947529025106
+  },
+  "clean_sheet_home": 0.32493181425438383,
+  "clean_sheet_away": 0.18005241562336907,
+  "home_goal_dist": [
+   0.18005241562336907,
+   0.3189789475730973,
+   0.2689490998512921,
+   0.14726827251948468,
+   0.05946933588226707,
+   0.01894852213859082,
+   0.004971430905430762,
+   0.001361975506468361
+  ],
+  "away_goal_dist": [
+   0.32493181425438383,
+   0.3741157294557532,
+   0.20468622148113166,
+   0.07257455609648376,
+   0.01898263956624194,
+   0.003927140569484767,
+   0.000670717209202647,
+   0.00011118136731821651
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -1,
+    3
+   ]
+  },
+  "score_grid": [
+   [
+    0.064011,
+    0.063129,
+    0.035954,
+    0.012781,
+    0.003348,
+    0.000692,
+    0.000118
+   ],
+   [
+    0.0994,
+    0.124949,
+    0.064264,
+    0.022877,
+    0.006,
+    0.001242,
+    0.000212
+   ],
+   [
+    0.086557,
+    0.099595,
+    0.056917,
+    0.019489,
+    0.005118,
+    0.001061,
+    0.000181
+   ],
+   [
+    0.047577,
+    0.054822,
+    0.030137,
+    0.011199,
+    0.002829,
+    0.000587,
+    0.000101
+   ],
+   [
+    0.019225,
+    0.022184,
+    0.012212,
+    0.004365,
+    0.001196,
+    0.000239,
+    4.1e-05
+   ],
+   [
+    0.00612,
+    0.007072,
+    0.003898,
+    0.001395,
+    0.000368,
+    8e-05,
+    1.3e-05
+   ],
+   [
+    0.001604,
+    0.001856,
+    0.001024,
+    0.000367,
+    9.7e-05,
+    2e-05,
+    4e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.502675,
+  "p_draw": 0.25721499999999997,
+  "p_away": 0.24011,
+  "se": [
+   0.0011180179881714783,
+   0.0009773828415083825,
+   0.0009551366077687526
+  ],
+  "max_abs_dev_vs_exact": 0.0014186189343967648,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.2797538021609365,
+   2.098554824004977
+  ],
+  "xg_away_80": [
+   0.8275603004661355,
+   1.3954611731958668
+  ],
+  "p_home_80": [
+   0.388687689698778,
+   0.617749080513588
+  ],
+  "p_draw_80": [
+   0.21329318762853358,
+   0.28573760468088427
+  ],
+  "p_away_80": [
+   0.16334192105173634,
+   0.33595934337170574
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.19608536133214602,
+   0.1939091127527431
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.46718695063003657,
+   "p_draw": 0.27076870158017624,
+   "p_away": 0.2620443477897872,
+   "xg_home": 1.474684119360533,
+   "xg_away": 1.0396618468899568,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.5072090034854231,
+   "p_draw": 0.2505501842729324,
+   "p_away": 0.24224081224164457,
+   "xg_home": 1.5927863085930103,
+   "xg_away": 1.0182763844455587,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.4580034196240552,
+   "p_draw": 0.2758182270113211,
+   "p_away": 0.26617835336462364,
+   "xg_home": 1.4623661694851604,
+   "xg_away": 1.055744353209503,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.44990049770694274,
+   "p_draw": 0.2530891892505097,
+   "p_away": 0.2970103130425475,
+   "xg_home": 1.5257533261932712,
+   "xg_away": 1.1915449992331397,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.4950855761539277,
+   "p_draw": 0.2501777243460795,
+   "p_away": 0.2547366994999928,
+   "xg_home": 1.6749573801507776,
+   "xg_away": 1.1377238771869413,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Home advantage (Spain, fitted from results): \u00d71.29 on Vallecano's scoring rate.",
+   "effect": 0.2559
+  },
+  {
+   "text": "Levante attack vs Vallecano defence: rate multiplier \u00d70.86 for the away side.",
+   "effect": 0.1491
+  },
+  {
+   "text": "Independent results-only Elo: Vallecano 1584 vs Levante 1522 (gap +62 before home advantage).",
+   "effect": 0.0926
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.5012563810656032,
+  "p_draw": 0.2583561903107641,
+  "p_away": 0.2403874286236326,
+  "xg_home": 1.6709672165346157,
+  "xg_away": 1.1015961087149881
+ },
+ "context": {
+  "fetched_at": "2026-12-02T19:26:04+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Emil Audero",
+      "pos": "G"
+     },
+     {
+      "name": "Florian Lejeune",
+      "pos": "D"
+     },
+     {
+      "name": "Unai L\u00f3pez",
+      "pos": "M"
+     },
+     {
+      "name": "Path\u00e9 Ciss",
+      "pos": "M"
+     },
+     {
+      "name": "Jorge de Frutos",
+      "pos": "F"
+     },
+     {
+      "name": "Sergio Camello",
+      "pos": "F"
+     },
+     {
+      "name": "Andrei Ra\u021biu",
+      "pos": "D"
+     },
+     {
+      "name": "Adri\u00e0 Pedrosa",
+      "pos": "D"
+     },
+     {
+      "name": "\u00c1lvaro Garc\u00eda",
+      "pos": "F"
+     },
+     {
+      "name": "Pedro D\u00edaz",
+      "pos": "M"
+     },
+     {
+      "name": "Mujaid Sadick",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.058,
+    "mean_continuity": -0.484,
+    "p_backup_gk": 0.3
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Mathew Ryan",
+      "pos": "G"
+     },
+     {
+      "name": "Jon Olasagasti",
+      "pos": "M"
+     },
+     {
+      "name": "Iv\u00e1n Romero",
+      "pos": "F"
+     },
+     {
+      "name": "A\u00efssa Mandi",
+      "pos": "D"
+     },
+     {
+      "name": "Roger Brugu\u00e9",
+      "pos": "F"
+     },
+     {
+      "name": "Thiago Fern\u00e1ndez",
+      "pos": "F"
+     },
+     {
+      "name": "Adri\u00e1n De La Fuente",
+      "pos": "D"
+     },
+     {
+      "name": "Dani Requena",
+      "pos": "M"
+     },
+     {
+      "name": "Nacho P\u00e9rez",
+      "pos": "D"
+     },
+     {
+      "name": "Manuel S\u00e1nchez",
+      "pos": "D"
+     },
+     {
+      "name": "Oriol Rey",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.11,
+    "mean_continuity": -0.074,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-11-28"
+   },
+   "away": {
+    "rest_days": 8,
+    "n21": 2,
+    "last_match": "2026-11-27"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 298.0
+  },
+  "venue": {
+   "name": "Estadio de Vallecas",
+   "city": "Madrid",
+   "lat": 40.391822825,
+   "lon": -3.658589423
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.05,
+   "temp_c": 12.3,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=40.392&longitude=-3.659",
+   "fetched_at": "2026-12-02T19:26:05+00:00",
+   "lat": 40.391822825,
+   "lon": -3.658589423
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -0.71,
+    "d_p_draw_pp": -0.03,
+    "d_p_away_pp": 0.74,
+    "d_xg_home": 0.056,
+    "d_xg_away": 0.076
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0199,
+    "away_rate_mult": 1.0066,
+    "d_p_home_pp": 0.62,
+    "d_p_draw_pp": -0.31,
+    "d_p_away_pp": -0.31,
+    "d_xg_home": 0.032,
+    "d_xg_away": 0.007,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9729,
+    "away_rate_mult": 0.9851,
+    "d_p_home_pp": -0.72,
+    "d_p_draw_pp": 0.41,
+    "d_p_away_pp": 0.31,
+    "d_xg_home": -0.043,
+    "d_xg_away": -0.015,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 7.0,
+   "rest_a": 8.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 298.04768410380285,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.05,
+   "temp_c": 12.3
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9863,
+  "away_rate_mult": 0.9925,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.4976625247073204,
+  "p_draw": 0.26045685061502477,
+  "p_away": 0.24188062467765492,
+  "xg_home": 1.6491304913707783,
+  "xg_away": 1.0936577347601315,
+  "xg_total": 2.7427882261309096,
+  "btts": 0.5539980897225746,
+  "totals_over": {
+   "over_0.5": 0.9339806844525147,
+   "over_1.5": 0.7682443828025559,
+   "over_2.5": 0.5187051820953279,
+   "over_3.5": 0.2951176497626029,
+   "over_4.5": 0.14009031025008212,
+   "over_5.5": 0.05754671766191362,
+   "over_6.5": 0.020336099748953073
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.12613211395939944
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.12613211395939944
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.10110893627797396
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09916260478038677
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.0868566183245567
+   },
+   {
+    "home": 0,
+    "away": 0,
+    "p": 0.06601931554748529
+   }
+  ],
+  "score_grid": [
+   [
+    0.066019,
+    0.064627,
+    0.03655,
+    0.012908,
+    0.00336,
+    0.000691,
+    0.000117
+   ],
+   [
+    0.101109,
+    0.126132,
+    0.064407,
+    0.022774,
+    0.005935,
+    0.001222,
+    0.000207
+   ],
+   [
+    0.086857,
+    0.099163,
+    0.056253,
+    0.019129,
+    0.004991,
+    0.001028,
+    0.000175
+   ],
+   [
+    0.04711,
+    0.053851,
+    0.029379,
+    0.01084,
+    0.00272,
+    0.000561,
+    9.5e-05
+   ],
+   [
+    0.018789,
+    0.021504,
+    0.011746,
+    0.004168,
+    0.001135,
+    0.000225,
+    3.8e-05
+   ],
+   [
+    0.005905,
+    0.006767,
+    0.0037,
+    0.001314,
+    0.000344,
+    7.4e-05,
+    1.2e-05
+   ],
+   [
+    0.001528,
+    0.001753,
+    0.00096,
+    0.000341,
+    8.9e-05,
+    1.9e-05,
+    3e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "MODERATE",
+  "p_max": 0.5012563810656032,
+  "entropy_nats": 1.0385229970422012,
+  "text": "Most likely result has P = 50.1%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9825, mean forecast 54.4%). Backtest RPS for SP1: 0.1938; exact-score top-5 hit rate 54.8% (n=1278). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 1.039 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Vallecano: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Levante: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Vallecano 1\u20131 Levante is the single most probable scoreline at 12.5%: expected goals 1.67\u20131.10 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 50.1%/25.8%/24.0%.",
+ "resolved": {
+  "home_key": "Spain:Vallecano",
+  "away_key": "Spain:Levante",
+  "div": "SP1",
+  "home_div": "SP1",
+  "away_div": "SP1",
+  "country": "Spain"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Levante UD at Rayo Vallecano de Madrid\nCompetition: LaLiga\nDate: 2026-12-05 10:15 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-11-30\n\nPRIMARY FINAL SCORE PREDICTION\n\nRayo Vallecano de Madrid 1 \u2013 1 Levante UD\n(modal exact score, probability 12.5%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.67\nAway: 1.10\nExpected Total: 2.77\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 50.1%\nDraw: 25.8%\nAway Win: 24.0%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 12.5%\n2. 2\u20131: 10.0%\n3. 1\u20130: 9.9%\n4. 2\u20130: 8.7%\n5. 1\u20132: 6.4%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 22.7%\nTotal 2 goals: 24.7%\nTotal 3 goals: 22.4%\nTotal 4 goals: 15.7%\nTotal 5+ goals: 14.5%\n\nBoth Teams Score: 55.9%\nClean sheet Rayo Vallecano de Madrid: 32.5% \u00b7 Clean sheet Levante UD: 18.0%\n\nMATCH INTELLIGENCE\n\n1. Home advantage (Spain, fitted from results): \u00d71.29 on Vallecano's scoring rate.\n2. Levante attack vs Vallecano defence: rate multiplier \u00d70.86 for the away side.\n3. Independent results-only Elo: Vallecano 1584 vs Levante 1522 (gap +62 before home advantage).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 50.1%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9825, mean forecast 54.4%). Backtest RPS for SP1: 0.1938; exact-score top-5 hit rate 54.8% (n=1278). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 1.039 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Rayo Vallecano de Madrid 1.28\u20132.10, xG Levante UD 0.83\u20131.40; P(home win) 38.9%\u201361.8%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0014 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nVallecano: INFERRED\n  Emil Audero (G), Florian Lejeune (D), Unai L\u00f3pez (M), Path\u00e9 Ciss (M), Jorge de Frutos (F), Sergio Camello (F), Andrei Ra\u021biu (D), Adri\u00e0 Pedrosa (D), \u00c1lvaro Garc\u00eda (F), Pedro D\u00edaz (M), Mujaid Sadick (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.058 (log) \u00b7 continuity -0.48 \u00b7 P(backup GK) 30%\nLevante: INFERRED\n  Mathew Ryan (G), Jon Olasagasti (M), Iv\u00e1n Romero (F), A\u00efssa Mandi (D), Roger Brugu\u00e9 (F), Thiago Fern\u00e1ndez (F), Adri\u00e1n De La Fuente (D), Dani Requena (M), Nacho P\u00e9rez (D), Manuel S\u00e1nchez (D), Oriol Rey (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.110 (log) \u00b7 continuity -0.07 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nEstadio de Vallecas, Madrid: 12.3 \u00b0C, wind 0.1 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-02 14:26 EST]\n\nREST & TRAVEL\n\nVallecano: 7 days' rest, 2 matches in previous 21 days \u00b7 Levante: 8 days' rest, 2 in 21 days \u00b7 away travel 298.0 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 50.1% / 25.8% / 24.0%, xG 1.67\u20131.10\n- Understat xG component (validated, in ensemble): home -0.71 pp, draw -0.03 pp, away +0.74 pp; xG +0.056 / +0.076\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.62 pp, draw -0.31 pp, away -0.31 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -0.72 pp, draw +0.41 pp, away +0.31 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Vallecano: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Levante: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nVallecano 1\u20131 Levante is the single most probable scoreline at 12.5%: expected goals 1.67\u20131.10 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 50.1%/25.8%/24.0%.\n",
+ "refresh_id": "3f771562f37a47f5bf319571a146068e",
+ "frozen_at": "2026-12-02T19:26:05+00:00",
+ "sha256": "93d25bc5adda94eb4e4cd39dfdd5f50a4c69dd1713b1f6d7dc68b1fc602fc827"
+}
