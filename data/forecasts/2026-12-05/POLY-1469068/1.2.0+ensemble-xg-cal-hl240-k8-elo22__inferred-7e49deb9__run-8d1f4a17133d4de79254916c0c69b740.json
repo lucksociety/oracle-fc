@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-02",
+ "input_fingerprint": "862d680e4a38a8c82a9c97f859e1c169e81bd64d10d04e613416e9e0ae15ada1",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-04T03:39:06+00:00",
+ "fixture": {
+  "event_id": "POLY-1469068",
+  "home_name": "Eintracht Frankfurt",
+  "away_name": "SV Werder Bremen",
+  "competition": "Bundesliga",
+  "subcategory": "bun",
+  "kickoff_utc": "2026-12-05T17:30:00+00:00",
+  "kickoff_local": "2026-12-05 12:30 EST",
+  "home_matched": "Ein Frankfurt",
+  "away_matched": "Werder Bremen",
+  "match_methods": {
+   "home": {
+    "source": "Eintracht Frankfurt",
+    "matched": "Ein Frankfurt",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "SV Werder Bremen",
+    "matched": "Werder Bremen",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.4730493982824514,
+  "p_draw": 0.2412284934024027,
+  "p_away": 0.2857221083151458,
+  "xg_home": 1.8556361008158717,
+  "xg_away": 1.4184212368055675,
+  "xg_total": 3.2740573376214392,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.10782708754284374
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.10782708754284374
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09562802602636353
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.07207219634941722
+   },
+   {
+    "home": 2,
+    "away": 2,
+    "p": 0.07101031221373591
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.06538644199169012
+   }
+  ],
+  "btts": 0.657239883151163,
+  "totals_over": {
+   "over_0.5": 0.9612066459855751,
+   "over_1.5": 0.8470089905272208,
+   "over_2.5": 0.6390733398087234,
+   "over_3.5": 0.4155680111213393,
+   "over_4.5": 0.2293881640028,
+   "over_5.5": 0.11048788375861483,
+   "over_6.5": 0.046104015037554055
+  },
+  "total_buckets": {
+   "0-1": 0.15299100947277905,
+   "2": 0.2079356507184974,
+   "3": 0.22350532868738415,
+   "4": 0.18617984711853927,
+   "5+": 0.2293881640028
+  },
+  "clean_sheet_home": 0.2333447117843493,
+  "clean_sheet_away": 0.1482087590789123,
+  "home_goal_dist": [
+   0.1482087590789123,
+   0.29369027329359837,
+   0.2763569452384095,
+   0.16857216004526124,
+   0.075836995237819,
+   0.026953271553679266,
+   0.00789754481188133,
+   0.0024840507404389743
+  ],
+  "away_goal_dist": [
+   0.2333447117843493,
+   0.3503521153526815,
+   0.24946330641222578,
+   0.11479530889803864,
+   0.03886326421769128,
+   0.010385541914488724,
+   0.002287482324485362,
+   0.0005082690960392039
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    -2,
+    3
+   ]
+  },
+  "score_grid": [
+   [
+    0.038793,
+    0.048811,
+    0.036281,
+    0.016729,
+    0.005672,
+    0.001515,
+    0.000333
+   ],
+   [
+    0.065386,
+    0.107827,
+    0.072072,
+    0.033274,
+    0.011296,
+    0.003022,
+    0.000665
+   ],
+   [
+    0.063827,
+    0.095628,
+    0.07101,
+    0.03153,
+    0.010717,
+    0.00287,
+    0.000633
+   ],
+   [
+    0.039076,
+    0.05862,
+    0.041865,
+    0.020172,
+    0.006594,
+    0.001768,
+    0.00039
+   ],
+   [
+    0.017604,
+    0.026441,
+    0.018906,
+    0.008761,
+    0.003107,
+    0.000801,
+    0.000177
+   ],
+   [
+    0.006253,
+    0.009404,
+    0.006732,
+    0.003123,
+    0.001065,
+    0.000298,
+    6.3e-05
+   ],
+   [
+    0.00183,
+    0.002755,
+    0.001975,
+    0.000917,
+    0.000313,
+    8.4e-05,
+    1.9e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.473795,
+  "p_draw": 0.24081,
+  "p_away": 0.285395,
+  "se": [
+   0.0011164974204515656,
+   0.0009560871924150014,
+   0.0010098135817441752
+  ],
+  "max_abs_dev_vs_exact": 0.0007456017175486163,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.442632032346158,
+   2.304942714807582
+  ],
+  "xg_away_80": [
+   1.0817869523663102,
+   1.7773887532187191
+  ],
+  "p_home_80": [
+   0.36295209675873624,
+   0.5913413643265254
+  ],
+  "p_draw_80": [
+   0.20244369716598246,
+   0.25959867960750616
+  ],
+  "p_away_80": [
+   0.19779449527861387,
+   0.3917755541509791
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.18577933416871836,
+   0.18427218055745362
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.4883742977768539,
+   "p_draw": 0.22739938517104236,
+   "p_away": 0.28422631705210355,
+   "xg_home": 1.9407146143451712,
+   "xg_away": 1.4461497408651702,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.4650819370274238,
+   "p_draw": 0.23541693421271237,
+   "p_away": 0.2995011287598638,
+   "xg_home": 1.7237043683859583,
+   "xg_away": 1.3414661270834114,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.49628880507834816,
+   "p_draw": 0.2397345140861982,
+   "p_away": 0.26397668083545356,
+   "xg_home": 1.8354830612065338,
+   "xg_away": 1.2913392459249258,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4531266061725091,
+   "p_draw": 0.23021382012040803,
+   "p_away": 0.31665957370708264,
+   "xg_home": 1.7727772094775767,
+   "xg_away": 1.4510740653264478,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.4767280489674045,
+   "p_draw": 0.23188828071056622,
+   "p_away": 0.2913836703220294,
+   "xg_home": 1.8701984621430827,
+   "xg_away": 1.427313781932952,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Home advantage (Germany, fitted from results): \u00d71.33 on Ein Frankfurt's scoring rate.",
+   "effect": 0.2831
+  },
+  {
+   "text": "Ein Frankfurt attack vs Werder Bremen defence: time-weighted strength gap multiplies Ein Frankfurt's scoring rate by \u00d71.21 relative to an average pairing (from 32/29 decay-weighted matches).",
+   "effect": 0.192
+  },
+  {
+   "text": "Werder Bremen attack vs Ein Frankfurt defence: rate multiplier \u00d71.20 for the away side.",
+   "effect": 0.1809
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.4730493982824515,
+  "p_draw": 0.24122849340240277,
+  "p_away": 0.2857221083151459,
+  "xg_home": 1.8556361008158722,
+  "xg_away": 1.418421236805568
+ },
+ "context": {
+  "fetched_at": "2026-12-04T03:39:06+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Noah Atubolu",
+      "pos": "G"
+     },
+     {
+      "name": "Robin Koch",
+      "pos": "D"
+     },
+     {
+      "name": "Raphael Onyedika",
+      "pos": "M"
+     },
+     {
+      "name": "Lilian Brassier",
+      "pos": "D"
+     },
+     {
+      "name": "Ritsu Doan",
+      "pos": "M"
+     },
+     {
+      "name": "Jonathan Burkardt",
+      "pos": "F"
+     },
+     {
+      "name": "Far\u00e8s Cha\u00efbi",
+      "pos": "M"
+     },
+     {
+      "name": "Younes Ebnoutalib",
+      "pos": "F"
+     },
+     {
+      "name": "Elias Baum",
+      "pos": "D"
+     },
+     {
+      "name": "Ansgar Knauff",
+      "pos": "D"
+     },
+     {
+      "name": "No\u00ebl As\u00e9ko",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.008,
+    "mean_continuity": -0.656,
+    "p_backup_gk": 0.3
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Karl Hein",
+      "pos": "G"
+     },
+     {
+      "name": "Marco Friedl",
+      "pos": "D"
+     },
+     {
+      "name": "Amos Pieper",
+      "pos": "D"
+     },
+     {
+      "name": "Niclas F\u00fcllkrug",
+      "pos": "F"
+     },
+     {
+      "name": "Ludovit Reis",
+      "pos": "M"
+     },
+     {
+      "name": "Olivier Deman",
+      "pos": "D"
+     },
+     {
+      "name": "Youri Regeer",
+      "pos": "M"
+     },
+     {
+      "name": "Arthur",
+      "pos": "D"
+     },
+     {
+      "name": "Chuki",
+      "pos": "M"
+     },
+     {
+      "name": "Eren Dink\u00e7i",
+      "pos": "F"
+     },
+     {
+      "name": "Marco Gr\u00fcll",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.035,
+    "mean_continuity": -1.381,
+    "p_backup_gk": 0.305
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-11-28"
+   },
+   "away": {
+    "rest_days": 8,
+    "n21": 2,
+    "last_match": "2026-11-27"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 333.6
+  },
+  "venue": {
+   "name": "Deutsche Bank Park",
+   "city": "Frankfurt am Main",
+   "lat": 50.06857736,
+   "lon": 8.645448312
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.28,
+   "temp_c": 2.8,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=50.069&longitude=8.645",
+   "fetched_at": "2026-12-04T03:39:07+00:00",
+   "lat": 50.06857736,
+   "lon": 8.645448312
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 0.71,
+    "d_p_draw_pp": -0.23,
+    "d_p_away_pp": -0.49,
+    "d_xg_home": 0.091,
+    "d_xg_away": 0.055
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": -0.0,
+    "d_p_draw_pp": -0.0,
+    "d_p_away_pp": -0.0,
+    "d_xg_home": -0.0,
+    "d_xg_away": -0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0211,
+    "away_rate_mult": 1.0071,
+    "d_p_home_pp": 0.66,
+    "d_p_draw_pp": -0.27,
+    "d_p_away_pp": -0.39,
+    "d_xg_home": 0.038,
+    "d_xg_away": 0.01,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": -0.0,
+    "d_p_draw_pp": -0.0,
+    "d_p_away_pp": -0.0,
+    "d_xg_home": -0.0,
+    "d_xg_away": -0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0155,
+    "away_rate_mult": 0.978,
+    "d_p_home_pp": 1.28,
+    "d_p_draw_pp": -0.22,
+    "d_p_away_pp": -1.06,
+    "d_xg_home": 0.029,
+    "d_xg_away": -0.028,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": -0.0,
+   "d_p_draw_pp": -0.0,
+   "d_p_away_pp": -0.0,
+   "d_xg_home": -0.0,
+   "d_xg_away": -0.0
+  },
+  "features": {
+   "rest_h": 7.0,
+   "rest_a": 8.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 333.60970329626184,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.28,
+   "temp_c": 2.8
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.0077,
+  "away_rate_mult": 0.989,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.4794535119655575,
+  "p_draw": 0.24029686273260312,
+  "p_away": 0.2802496253018393,
+  "xg_home": 1.8696302510256644,
+  "xg_away": 1.4038901232272458,
+  "xg_total": 3.27352037425291,
+  "btts": 0.6555705667898157,
+  "totals_over": {
+   "over_0.5": 0.9611616128519903,
+   "over_1.5": 0.8468821692154263,
+   "over_2.5": 0.6389174116892258,
+   "over_3.5": 0.4154316434938721,
+   "over_4.5": 0.2293221621108345,
+   "over_5.5": 0.11046444309328492,
+   "over_6.5": 0.046106824616349865
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.10752406990234671
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.10752406990234671
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09608738895820211
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.07110077919775548
+   },
+   {
+    "home": 2,
+    "away": 2,
+    "p": 0.07056435483294153
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.06594640214680822
+   }
+  ],
+  "score_grid": [
+   [
+    0.038838,
+    0.048333,
+    0.035553,
+    0.016233,
+    0.005453,
+    0.001444,
+    0.000315
+   ],
+   [
+    0.065946,
+    0.107524,
+    0.071101,
+    0.032493,
+    0.010926,
+    0.002896,
+    0.000632
+   ],
+   [
+    0.064887,
+    0.096087,
+    0.070564,
+    0.031005,
+    0.010434,
+    0.002769,
+    0.000605
+   ],
+   [
+    0.040065,
+    0.059385,
+    0.041929,
+    0.019985,
+    0.006466,
+    0.001717,
+    0.000376
+   ],
+   [
+    0.018213,
+    0.027021,
+    0.019095,
+    0.00875,
+    0.003071,
+    0.000784,
+    0.000172
+   ],
+   [
+    0.006533,
+    0.0097,
+    0.006861,
+    0.003146,
+    0.001062,
+    0.000294,
+    6.2e-05
+   ],
+   [
+    0.001931,
+    0.00287,
+    0.002032,
+    0.000932,
+    0.000315,
+    8.4e-05,
+    1.9e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.4730493982824514,
+  "entropy_nats": 1.0550674598936276,
+  "text": "Most likely result has P = 47.3%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17452, mean forecast 44.7%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.4% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: LOW (entropy 1.055 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Ein Frankfurt: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Werder Bremen: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Ein Frankfurt 1\u20131 Werder Bremen is the single most probable scoreline at 10.8%: expected goals 1.86\u20131.42 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 47.3%/24.1%/28.6%.",
+ "resolved": {
+  "home_key": "Germany:Ein Frankfurt",
+  "away_key": "Germany:Werder Bremen",
+  "div": "D1",
+  "home_div": "D1",
+  "away_div": "D1",
+  "country": "Germany"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: SV Werder Bremen at Eintracht Frankfurt\nCompetition: Bundesliga\nDate: 2026-12-05 12:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-02\n\nPRIMARY FINAL SCORE PREDICTION\n\nEintracht Frankfurt 1 \u2013 1 SV Werder Bremen\n(modal exact score, probability 10.8%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.86\nAway: 1.42\nExpected Total: 3.27\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 47.3%\nDraw: 24.1%\nAway Win: 28.6%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 10.8%\n2. 2\u20131: 9.6%\n3. 1\u20132: 7.2%\n4. 2\u20132: 7.1%\n5. 1\u20130: 6.5%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 15.3%\nTotal 2 goals: 20.8%\nTotal 3 goals: 22.4%\nTotal 4 goals: 18.6%\nTotal 5+ goals: 22.9%\n\nBoth Teams Score: 65.7%\nClean sheet Eintracht Frankfurt: 23.3% \u00b7 Clean sheet SV Werder Bremen: 14.8%\n\nMATCH INTELLIGENCE\n\n1. Home advantage (Germany, fitted from results): \u00d71.33 on Ein Frankfurt's scoring rate.\n2. Ein Frankfurt attack vs Werder Bremen defence: time-weighted strength gap multiplies Ein Frankfurt's scoring rate by \u00d71.21 relative to an average pairing (from 32/29 decay-weighted matches).\n3. Werder Bremen attack vs Ein Frankfurt defence: rate multiplier \u00d71.20 for the away side.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 47.3%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17452, mean forecast 44.7%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.4% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: LOW (entropy 1.055 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Eintracht Frankfurt 1.44\u20132.30, xG SV Werder Bremen 1.08\u20131.78; P(home win) 36.3%\u201359.1%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0007 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nEin Frankfurt: INFERRED\n  Noah Atubolu (G), Robin Koch (D), Raphael Onyedika (M), Lilian Brassier (D), Ritsu Doan (M), Jonathan Burkardt (F), Far\u00e8s Cha\u00efbi (M), Younes Ebnoutalib (F), Elias Baum (D), Ansgar Knauff (D), No\u00ebl As\u00e9ko (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.008 (log) \u00b7 continuity -0.66 \u00b7 P(backup GK) 30%\nWerder Bremen: INFERRED\n  Karl Hein (G), Marco Friedl (D), Amos Pieper (D), Niclas F\u00fcllkrug (F), Ludovit Reis (M), Olivier Deman (D), Youri Regeer (M), Arthur (D), Chuki (M), Eren Dink\u00e7i (F), Marco Gr\u00fcll (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.035 (log) \u00b7 continuity -1.38 \u00b7 P(backup GK) 30%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nDeutsche Bank Park, Frankfurt am Main: 2.8 \u00b0C, wind 1.3 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-03 22:39 EST]\n\nREST & TRAVEL\n\nEin Frankfurt: 7 days' rest, 2 matches in previous 21 days \u00b7 Werder Bremen: 8 days' rest, 2 in 21 days \u00b7 away travel 333.6 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 47.3% / 24.1% / 28.6%, xG 1.86\u20131.42\n- Understat xG component (validated, in ensemble): home +0.71 pp, draw -0.23 pp, away -0.49 pp; xG +0.091 / +0.055\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home -0.00 pp, draw -0.00 pp, away -0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.66 pp, draw -0.27 pp, away -0.39 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home -0.00 pp, draw -0.00 pp, away -0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +1.28 pp, draw -0.22 pp, away -1.06 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Ein Frankfurt: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Werder Bremen: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nEin Frankfurt 1\u20131 Werder Bremen is the single most probable scoreline at 10.8%: expected goals 1.86\u20131.42 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 47.3%/24.1%/28.6%.\n",
+ "refresh_id": "8d1f4a17133d4de79254916c0c69b740",
+ "frozen_at": "2026-12-04T03:39:07+00:00",
+ "sha256": "6789e3866c46cc8be36d23be01d00c5a018df5e603d588f96dd6d94049bda8b3"
+}
