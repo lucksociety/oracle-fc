@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-04",
+ "input_fingerprint": "548474ede193f03ccf937fb6fd2edaee48baf732ac7e4b6a4dad80130ef58f89",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-04T18:08:38+00:00",
+ "fixture": {
+  "event_id": "POLY-1469028",
+  "home_name": "Frosinone Calcio",
+  "away_name": "FC Internazionale Milano",
+  "competition": "Serie A",
+  "subcategory": "sea",
+  "kickoff_utc": "2026-12-05T17:00:00+00:00",
+  "kickoff_local": "2026-12-05 12:00 EST",
+  "home_matched": "Frosinone",
+  "away_matched": "Inter",
+  "match_methods": {
+   "home": {
+    "source": "Frosinone Calcio",
+    "matched": "Frosinone",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "FC Internazionale Milano",
+    "matched": "Inter",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.17749723458588956,
+  "p_draw": 0.213631425052569,
+  "p_away": 0.6088713403615413,
+  "xg_home": 1.131966079949998,
+  "xg_away": 2.1748771320771363,
+  "xg_total": 3.3068432120271343,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 2,
+   "p": 0.0983127431332663
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.0983127431332663
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.09521809213908543
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.0872490167033902
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.07984216663146716
+   },
+   {
+    "home": 1,
+    "away": 3,
+    "p": 0.07110437766783188
+   }
+  ],
+  "btts": 0.6086767169736124,
+  "totals_over": {
+   "over_0.5": 0.9584370186488964,
+   "over_1.5": 0.8409599620326088,
+   "over_2.5": 0.6375481817537223,
+   "over_3.5": 0.4214253962403204,
+   "over_4.5": 0.24049873080454154,
+   "over_5.5": 0.1213013481073548,
+   "over_6.5": 0.05385327909790267
+  },
+  "total_buckets": {
+   "0-1": 0.15904003796739113,
+   "2": 0.20341178027888634,
+   "3": 0.21612278551340203,
+   "4": 0.18092666543577884,
+   "5+": 0.24049873080454154
+  },
+  "clean_sheet_home": 0.11034531300982747,
+  "clean_sheet_away": 0.3225409513676637,
+  "home_goal_dist": [
+   0.3225409513676637,
+   0.36551402722621196,
+   0.20567674863540994,
+   0.07770699902987771,
+   0.022238861677356878,
+   0.005136110346677625,
+   0.0009937735471065169,
+   0.0001925281696956352
+  ],
+  "away_goal_dist": [
+   0.11034531300982747,
+   0.24851776335049752,
+   0.2714976624038129,
+   0.19567259171552356,
+   0.10547553380832514,
+   0.04544189301654035,
+   0.016303774204279056,
+   0.006745468491194008
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    4
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    -3,
+    1
+   ]
+  },
+  "score_grid": [
+   [
+    0.041563,
+    0.079842,
+    0.087249,
+    0.061376,
+    0.032261,
+    0.013566,
+    0.004761
+   ],
+   [
+    0.037635,
+    0.095218,
+    0.098313,
+    0.071104,
+    0.03836,
+    0.016517,
+    0.00592
+   ],
+   [
+    0.020945,
+    0.048886,
+    0.057418,
+    0.040876,
+    0.02254,
+    0.009893,
+    0.003604
+   ],
+   [
+    0.007548,
+    0.018062,
+    0.020843,
+    0.016406,
+    0.008841,
+    0.003937,
+    0.001452
+   ],
+   [
+    0.002082,
+    0.005085,
+    0.005975,
+    0.004587,
+    0.002714,
+    0.001173,
+    0.000436
+   ],
+   [
+    0.000467,
+    0.00116,
+    0.001381,
+    0.001073,
+    0.000615,
+    0.00029,
+    0.000104
+   ],
+   [
+    8.9e-05,
+    0.000222,
+    0.000267,
+    0.000209,
+    0.000121,
+    5.5e-05,
+    2.2e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.17725,
+  "p_draw": 0.21410500000000002,
+  "p_away": 0.608645,
+  "se": [
+   0.0008539099410944926,
+   0.0009172351088325174,
+   0.0010913209060010717
+  ],
+  "max_abs_dev_vs_exact": 0.0004735749474310269,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   0.8818434703729622,
+   1.403898658113797
+  ],
+  "xg_away_80": [
+   1.6705254178239675,
+   2.7112591305872695
+  ],
+  "p_home_80": [
+   0.12151089086985728,
+   0.2699249775026053
+  ],
+  "p_draw_80": [
+   0.16293469599511298,
+   0.2482939593845307
+  ],
+  "p_away_80": [
+   0.4816121701473288,
+   0.7112125515266624
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.18435492716400922,
+   0.179723713538187
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.19664801508913204,
+   "p_draw": 0.19934615404948441,
+   "p_away": 0.6040058308613836,
+   "xg_home": 1.2709553422061501,
+   "xg_away": 2.3128042652318554,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.1710015557997418,
+   "p_draw": 0.22781234787569948,
+   "p_away": 0.6011860963245588,
+   "xg_home": 0.8374642844119932,
+   "xg_away": 1.7973077969671916,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.18713521485759574,
+   "p_draw": 0.18875023846456376,
+   "p_away": 0.6241145466778404,
+   "xg_home": 1.3504590176069184,
+   "xg_away": 2.515497318064545,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4004226999046449,
+   "p_draw": 0.26561059026328016,
+   "p_away": 0.333966709832075,
+   "xg_home": 1.3497321070886261,
+   "xg_away": 1.2087759334085304,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.198680480482423,
+   "p_draw": 0.19900407157939073,
+   "p_away": 0.6023154479381863,
+   "xg_home": 1.2832819566727947,
+   "xg_away": 2.3170823094283364,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Inter attack vs Frosinone defence: rate multiplier \u00d71.92 for the away side.",
+   "effect": 0.6508
+  },
+  {
+   "text": "Independent results-only Elo: Frosinone 1604 vs Inter 1892 (gap -288 before home advantage).",
+   "effect": 0.4319
+  },
+  {
+   "text": "Home advantage (Italy, fitted from results): \u00d71.22 on Frosinone's scoring rate.",
+   "effect": 0.2003
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.17749723458588956,
+  "p_draw": 0.213631425052569,
+  "p_away": 0.6088713403615413,
+  "xg_home": 1.131966079949998,
+  "xg_away": 2.1748771320771363
+ },
+ "context": {
+  "fetched_at": "2026-12-04T18:08:38+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Lorenzo Palmisani",
+      "pos": "G"
+     },
+     {
+      "name": "Giacomo Cal\u00f2",
+      "pos": "M"
+     },
+     {
+      "name": "Gabriele Calvani",
+      "pos": "D"
+     },
+     {
+      "name": "Romano Schmid",
+      "pos": "M"
+     },
+     {
+      "name": "Giorgi Kvernadze",
+      "pos": "F"
+     },
+     {
+      "name": "Far\u00e8s Ghedjemis",
+      "pos": "F"
+     },
+     {
+      "name": "Anthony Oyono",
+      "pos": "D"
+     },
+     {
+      "name": "Patrizio Masini",
+      "pos": "M"
+     },
+     {
+      "name": "Ilario Monterisi",
+      "pos": "D"
+     },
+     {
+      "name": "Gabriele Bracaglia",
+      "pos": "D"
+     },
+     {
+      "name": "Antonio Raimondo",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.041,
+    "mean_continuity": -1.073,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Josep Mart\u00ednez",
+      "pos": "G"
+     },
+     {
+      "name": "Marcus Thuram",
+      "pos": "F"
+     },
+     {
+      "name": "Nicol\u00f2 Barella",
+      "pos": "M"
+     },
+     {
+      "name": "Manuel Akanji",
+      "pos": "D"
+     },
+     {
+      "name": "Carlos Augusto",
+      "pos": "D"
+     },
+     {
+      "name": "Alessandro Bastoni",
+      "pos": "D"
+     },
+     {
+      "name": "Federico Dimarco",
+      "pos": "M"
+     },
+     {
+      "name": "Yann Aurel Bisseck",
+      "pos": "D"
+     },
+     {
+      "name": "Petar Su\u010di\u0107",
+      "pos": "M"
+     },
+     {
+      "name": "Andy Diouf",
+      "pos": "M"
+     },
+     {
+      "name": "Francesco Pio Esposito",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.009,
+    "mean_continuity": 0.015,
+    "p_backup_gk": 0.29
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-11-28"
+   },
+   "away": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-11-28"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 544.9
+  },
+  "venue": {
+   "name": "Stadio Benito Stirpe",
+   "city": "Frosinone",
+   "lat": 41.634077242,
+   "lon": 13.321822114
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.99,
+   "temp_c": 7.6,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=41.634&longitude=13.322",
+   "fetched_at": "2026-12-04T18:08:38+00:00",
+   "lat": 41.634077242,
+   "lon": 13.321822114
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 1.63,
+    "d_p_draw_pp": -1.74,
+    "d_p_away_pp": 0.11,
+    "d_xg_home": 0.28,
+    "d_xg_away": 0.33
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0269,
+    "away_rate_mult": 1.009,
+    "d_p_home_pp": 0.37,
+    "d_p_draw_pp": -0.09,
+    "d_p_away_pp": -0.28,
+    "d_xg_home": 0.031,
+    "d_xg_away": 0.021,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9962,
+    "away_rate_mult": 1.0154,
+    "d_p_home_pp": -0.41,
+    "d_p_draw_pp": -0.32,
+    "d_p_away_pp": 0.73,
+    "d_xg_home": -0.003,
+    "d_xg_away": 0.034,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 7.0,
+   "rest_a": 7.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 544.927502191524,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.99,
+   "temp_c": 7.6
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9981,
+  "away_rate_mult": 1.0077,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.17537508930478748,
+  "p_draw": 0.21205908198251563,
+  "p_away": 0.6125658287126969,
+  "xg_home": 1.1304873015327042,
+  "xg_away": 2.1913532196392755,
+  "xg_total": 3.3218405211719797,
+  "btts": 0.6093262160042779,
+  "totals_over": {
+   "over_0.5": 0.9590366851861262,
+   "over_1.5": 0.8427339609512786,
+   "over_2.5": 0.640501305160735,
+   "over_3.5": 0.42467252885884627,
+   "over_4.5": 0.24321553585251648,
+   "over_5.5": 0.12313326397889225,
+   "over_6.5": 0.054888916408028156
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 2,
+   "p": 0.09816142739291124
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.09816142739291124
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.0943601719881557
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.0872983286882661
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.07927866718470705
+   },
+   {
+    "home": 1,
+    "away": 3,
+    "p": 0.07154419418256479
+   }
+  ],
+  "score_grid": [
+   [
+    0.040963,
+    0.079279,
+    0.087298,
+    0.061895,
+    0.032796,
+    0.013904,
+    0.004921
+   ],
+   [
+    0.037024,
+    0.09436,
+    0.098161,
+    0.071544,
+    0.038904,
+    0.016887,
+    0.006103
+   ],
+   [
+    0.020574,
+    0.048367,
+    0.057228,
+    0.041051,
+    0.022813,
+    0.010093,
+    0.003707
+   ],
+   [
+    0.007406,
+    0.017847,
+    0.020745,
+    0.016451,
+    0.008933,
+    0.004009,
+    0.00149
+   ],
+   [
+    0.002041,
+    0.00502,
+    0.00594,
+    0.004594,
+    0.002738,
+    0.001193,
+    0.000447
+   ],
+   [
+    0.000458,
+    0.001145,
+    0.001372,
+    0.001073,
+    0.00062,
+    0.000295,
+    0.000107
+   ],
+   [
+    8.7e-05,
+    0.000219,
+    0.000266,
+    0.000209,
+    0.000122,
+    5.6e-05,
+    2.2e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "MODERATE",
+  "p_max": 0.6088713403615413,
+  "entropy_nats": 0.9386885009997552,
+  "text": "Most likely result has P = 60.9%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.1% \u00b1 0.7% (n=4061, mean forecast 64.2%). Backtest RPS for I1: 0.1933; exact-score top-5 hit rate 53.9% (n=1268). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 0.939 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Frosinone: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Inter: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Frosinone 1\u20132 Inter is the single most probable scoreline at 9.8%: expected goals 1.13\u20132.17 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 17.7%/21.4%/60.9%.",
+ "resolved": {
+  "home_key": "Italy:Frosinone",
+  "away_key": "Italy:Inter",
+  "div": "I1",
+  "home_div": "I1",
+  "away_div": "I1",
+  "country": "Italy"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: FC Internazionale Milano at Frosinone Calcio\nCompetition: Serie A\nDate: 2026-12-05 12:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-04\n\nPRIMARY FINAL SCORE PREDICTION\n\nFrosinone Calcio 1 \u2013 2 FC Internazionale Milano\n(modal exact score, probability 9.8%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.13\nAway: 2.17\nExpected Total: 3.31\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 17.7%\nDraw: 21.4%\nAway Win: 60.9%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20132: 9.8%\n2. 1\u20131: 9.5%\n3. 0\u20132: 8.7%\n4. 0\u20131: 8.0%\n5. 1\u20133: 7.1%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 15.9%\nTotal 2 goals: 20.3%\nTotal 3 goals: 21.6%\nTotal 4 goals: 18.1%\nTotal 5+ goals: 24.0%\n\nBoth Teams Score: 60.9%\nClean sheet Frosinone Calcio: 11.0% \u00b7 Clean sheet FC Internazionale Milano: 32.3%\n\nMATCH INTELLIGENCE\n\n1. Inter attack vs Frosinone defence: rate multiplier \u00d71.92 for the away side.\n2. Independent results-only Elo: Frosinone 1604 vs Inter 1892 (gap -288 before home advantage).\n3. Home advantage (Italy, fitted from results): \u00d71.22 on Frosinone's scoring rate.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 60.9%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.1% \u00b1 0.7% (n=4061, mean forecast 64.2%). Backtest RPS for I1: 0.1933; exact-score top-5 hit rate 53.9% (n=1268). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 0.939 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Frosinone Calcio 0.88\u20131.40, xG FC Internazionale Milano 1.67\u20132.71; P(home win) 12.2%\u201327.0%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0005 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nFrosinone: INFERRED\n  Lorenzo Palmisani (G), Giacomo Cal\u00f2 (M), Gabriele Calvani (D), Romano Schmid (M), Giorgi Kvernadze (F), Far\u00e8s Ghedjemis (F), Anthony Oyono (D), Patrizio Masini (M), Ilario Monterisi (D), Gabriele Bracaglia (D), Antonio Raimondo (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.041 (log) \u00b7 continuity -1.07 \u00b7 P(backup GK) 0%\nInter: INFERRED\n  Josep Mart\u00ednez (G), Marcus Thuram (F), Nicol\u00f2 Barella (M), Manuel Akanji (D), Carlos Augusto (D), Alessandro Bastoni (D), Federico Dimarco (M), Yann Aurel Bisseck (D), Petar Su\u010di\u0107 (M), Andy Diouf (M), Francesco Pio Esposito (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.009 (log) \u00b7 continuity +0.01 \u00b7 P(backup GK) 29%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nStadio Benito Stirpe, Frosinone: 7.6 \u00b0C, wind 1.0 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-04 13:08 EST]\n\nREST & TRAVEL\n\nFrosinone: 7 days' rest, 2 matches in previous 21 days \u00b7 Inter: 7 days' rest, 2 in 21 days \u00b7 away travel 544.9 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 17.7% / 21.4% / 60.9%, xG 1.13\u20132.17\n- Understat xG component (validated, in ensemble): home +1.63 pp, draw -1.74 pp, away +0.11 pp; xG +0.280 / +0.330\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.37 pp, draw -0.09 pp, away -0.28 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -0.41 pp, draw -0.32 pp, away +0.73 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Frosinone: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Inter: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nFrosinone 1\u20132 Inter is the single most probable scoreline at 9.8%: expected goals 1.13\u20132.17 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 17.7%/21.4%/60.9%.\n",
+ "refresh_id": "5c43ce45986641bf969edfba5babc28d",
+ "frozen_at": "2026-12-04T18:08:38+00:00",
+ "sha256": "9eb97cb3f3ff57c5c7f1729a0daf266d76f00476f7139ec40aad11a8ee181fe2"
+}
