@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-04",
+ "input_fingerprint": "548474ede193f03ccf937fb6fd2edaee48baf732ac7e4b6a4dad80130ef58f89",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-05T19:47:31+00:00",
+ "fixture": {
+  "event_id": "POLY-1469683",
+  "home_name": "FC Barcelona",
+  "away_name": "RC Celta de Vigo",
+  "competition": "LaLiga",
+  "subcategory": "lal",
+  "kickoff_utc": "2026-12-05T20:00:00+00:00",
+  "kickoff_local": "2026-12-05 15:00 EST",
+  "home_matched": "Barcelona",
+  "away_matched": "Celta",
+  "match_methods": {
+   "home": {
+    "source": "FC Barcelona",
+    "matched": "Barcelona",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "RC Celta de Vigo",
+    "matched": "Celta",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.7974863440345603,
+  "p_draw": 0.13124835189341247,
+  "p_away": 0.07126530407202722,
+  "xg_home": 2.9121827732708554,
+  "xg_away": 0.8396502568279902,
+  "xg_total": 3.7518330300988456,
+  "median_total": 4,
+  "modal_score": {
+   "home": 2,
+   "away": 0,
+   "p": 0.10131035443938333
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.10131035443938333
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.09895722991292635
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.08409457033868672
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.08294086244301867
+   },
+   {
+    "home": 4,
+    "away": 0,
+    "p": 0.07116480401672239
+   }
+  ],
+  "btts": 0.5424096422092978,
+  "totals_over": {
+   "over_0.5": 0.9758865398754643,
+   "over_1.5": 0.893682688734186,
+   "over_2.5": 0.7262933822467172,
+   "over_3.5": 0.5185883115327445,
+   "over_4.5": 0.32155074569095937,
+   "over_5.5": 0.1752299433851959,
+   "over_6.5": 0.0840980152182326
+  },
+  "total_buckets": {
+   "0-1": 0.10631731126581405,
+   "2": 0.1673893064874687,
+   "3": 0.2077050707139727,
+   "4": 0.19703756584178517,
+   "5+": 0.32155074569095937
+  },
+  "clean_sheet_home": 0.4319001524526087,
+  "clean_sheet_away": 0.049803665462629244,
+  "home_goal_dist": [
+   0.049803665462629244,
+   0.15561336069620052,
+   0.23381046818606568,
+   0.22912231986960196,
+   0.1658039343215574,
+   0.09474749448750192,
+   0.04462682220212386,
+   0.026471934774319437
+  ],
+  "away_goal_dist": [
+   0.4319001524526087,
+   0.36290648320189234,
+   0.15175144909721835,
+   0.04260667636508308,
+   0.009040086110263168,
+   0.001544202987810473,
+   0.00022068429575674065,
+   3.0265489366973237e-05
+  ],
+  "intervals": {
+   "home_goals_80": [
+    1,
+    5
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    0,
+    5
+   ]
+  },
+  "score_grid": [
+   [
+    0.024113,
+    0.016188,
+    0.007069,
+    0.001946,
+    0.000408,
+    6.9e-05,
+    1e-05
+   ],
+   [
+    0.066016,
+    0.05901,
+    0.022708,
+    0.006292,
+    0.001325,
+    0.000225,
+    3.2e-05
+   ],
+   [
+    0.10131,
+    0.084095,
+    0.036232,
+    0.00971,
+    0.002055,
+    0.000351,
+    5e-05
+   ],
+   [
+    0.098957,
+    0.082941,
+    0.034618,
+    0.010125,
+    0.002069,
+    0.000354,
+    5.1e-05
+   ],
+   [
+    0.071165,
+    0.060223,
+    0.025346,
+    0.007168,
+    0.001596,
+    0.000263,
+    3.8e-05
+   ],
+   [
+    0.040375,
+    0.034492,
+    0.014635,
+    0.004165,
+    0.000895,
+    0.000161,
+    2.2e-05
+   ],
+   [
+    0.018878,
+    0.016278,
+    0.00696,
+    0.001993,
+    0.00043,
+    7.4e-05,
+    1.1e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.79633,
+  "p_draw": 0.132255,
+  "p_away": 0.071415,
+  "se": [
+   0.0009005235452224445,
+   0.0007575078051578083,
+   0.000575825050579601
+  ],
+  "max_abs_dev_vs_exact": 0.0011563440345603304,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   2.3226309074616465,
+   3.5484029253826894
+  ],
+  "xg_away_80": [
+   0.6310511676492115,
+   1.0633075126245228
+  ],
+  "p_home_80": [
+   0.6964219451502676,
+   0.8678088293026028
+  ],
+  "p_draw_80": [
+   0.09038602794186736,
+   0.18178445892869852
+  ],
+  "p_away_80": [
+   0.04232475117156047,
+   0.12142826458375586
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.16802174906056333,
+   0.1936324139300038
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.7751746607269827,
+   "p_draw": 0.13815521533986083,
+   "p_away": 0.08667012393315654,
+   "xg_home": 2.8819679494418287,
+   "xg_away": 0.9076489476429825,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.8075479497625776,
+   "p_draw": 0.1294325938514844,
+   "p_away": 0.06301945638593787,
+   "xg_home": 2.6753555984708317,
+   "xg_away": 0.6234697664413081,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.7550734606302544,
+   "p_draw": 0.1572612029790397,
+   "p_away": 0.08766533639070591,
+   "xg_home": 2.576698572918502,
+   "xg_away": 0.7875302618060598,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4494515198982175,
+   "p_draw": 0.2532321925844882,
+   "p_away": 0.2973162875172943,
+   "xg_home": 1.523929989554608,
+   "xg_away": 1.191488786564745,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.7692637529354662,
+   "p_draw": 0.13864493757894783,
+   "p_away": 0.09209130948558607,
+   "xg_home": 2.9207524950233568,
+   "xg_away": 0.9652953019411387,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Barcelona attack vs Celta defence: time-weighted strength gap multiplies Barcelona's scoring rate by \u00d71.86 relative to an average pairing (from 41/33 decay-weighted matches).",
+   "effect": 0.6187
+  },
+  {
+   "text": "Independent results-only Elo: Barcelona 1954 vs Celta 1564 (gap +390 before home advantage).",
+   "effect": 0.5844
+  },
+  {
+   "text": "Celta attack vs Barcelona defence: rate multiplier \u00d70.75 for the away side.",
+   "effect": 0.2847
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.7974863440345603,
+  "p_draw": 0.13124835189341247,
+  "p_away": 0.07126530407202722,
+  "xg_home": 2.9121827732708554,
+  "xg_away": 0.8396502568279902
+ },
+ "context": {
+  "fetched_at": "2026-12-05T19:47:31+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Joan Garc\u00eda",
+      "pos": "G"
+     },
+     {
+      "name": "Lamine Yamal",
+      "pos": "F"
+     },
+     {
+      "name": "Pedri",
+      "pos": "M"
+     },
+     {
+      "name": "Gerard Mart\u00edn",
+      "pos": "D"
+     },
+     {
+      "name": "Raphinha",
+      "pos": "F"
+     },
+     {
+      "name": "Pau Cubars\u00ed",
+      "pos": "D"
+     },
+     {
+      "name": "Ferm\u00edn L\u00f3pez",
+      "pos": "M"
+     },
+     {
+      "name": "Anthony Gordon",
+      "pos": "F"
+     },
+     {
+      "name": "Eric Garc\u00eda",
+      "pos": "D"
+     },
+     {
+      "name": "Jo\u00e3o Cancelo",
+      "pos": "D"
+     },
+     {
+      "name": "Rodri",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.036,
+    "mean_continuity": -0.205,
+    "p_backup_gk": 0.3
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Ionu\u021b Radu",
+      "pos": "G"
+     },
+     {
+      "name": "Ilaix Moriba",
+      "pos": "M"
+     },
+     {
+      "name": "Marcos Alonso",
+      "pos": "D"
+     },
+     {
+      "name": "Yoel Lago",
+      "pos": "D"
+     },
+     {
+      "name": "Hugo \u00c1lvarez",
+      "pos": "F"
+     },
+     {
+      "name": "Javi Rueda",
+      "pos": "M"
+     },
+     {
+      "name": "Sergio Carreira",
+      "pos": "M"
+     },
+     {
+      "name": "Ferr\u00e1n Jutgl\u00e0",
+      "pos": "F"
+     },
+     {
+      "name": "Javi Gal\u00e1n",
+      "pos": "D"
+     },
+     {
+      "name": "Javi Rodr\u00edguez",
+      "pos": "D"
+     },
+     {
+      "name": "Pablo Dur\u00e1n",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.019,
+    "mean_continuity": 0.334,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 3,
+    "n21": 3,
+    "last_match": "2026-12-02"
+   },
+   "away": {
+    "rest_days": 6,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 904.6
+  },
+  "venue": {
+   "name": "Spotify Camp Nou",
+   "city": "Barcelona",
+   "lat": 41.380890137,
+   "lon": 2.122812867
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.525,
+   "temp_c": 10.5,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=41.381&longitude=2.123",
+   "fetched_at": "2026-12-05T19:47:32+00:00",
+   "lat": 41.380890137,
+   "lon": 2.122812867
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -2.27,
+    "d_p_draw_pp": 0.66,
+    "d_p_away_pp": 1.61,
+    "d_xg_home": 0.16,
+    "d_xg_away": 0.214
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0338,
+    "away_rate_mult": 0.986,
+    "d_p_home_pp": 1.39,
+    "d_p_draw_pp": -0.79,
+    "d_p_away_pp": -0.6,
+    "d_xg_home": 0.093,
+    "d_xg_away": -0.011,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0334,
+    "away_rate_mult": 1.0111,
+    "d_p_home_pp": 0.99,
+    "d_p_draw_pp": -0.63,
+    "d_p_away_pp": -0.36,
+    "d_xg_home": 0.093,
+    "d_xg_away": 0.01,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9792,
+    "away_rate_mult": 1.0287,
+    "d_p_home_pp": -1.26,
+    "d_p_draw_pp": 0.62,
+    "d_p_away_pp": 0.63,
+    "d_xg_home": -0.056,
+    "d_xg_away": 0.024,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 3.0,
+   "rest_a": 6.0,
+   "n21_h": 3.0,
+   "n21_a": 2.0,
+   "travel_km": 904.5850403441061,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.525,
+   "temp_c": 10.5
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9895,
+  "away_rate_mult": 1.0143,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.7913349166174569,
+  "p_draw": 0.13434377512586212,
+  "p_away": 0.0743213082566809,
+  "xg_home": 2.883696207302786,
+  "xg_away": 0.85153354189688,
+  "xg_total": 3.735229749199666,
+  "btts": 0.546383400851416,
+  "totals_over": {
+   "over_0.5": 0.9754268876397921,
+   "over_1.5": 0.8921522491193646,
+   "over_2.5": 0.7233819117799121,
+   "over_3.5": 0.5150593939649829,
+   "over_4.5": 0.31831808979429776,
+   "over_5.5": 0.17289523819734995,
+   "over_6.5": 0.08269011513892988
+  },
+  "modal_score": {
+   "home": 2,
+   "away": 0,
+   "p": 0.10101933971905858
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.10101933971905858
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.0976417421930281
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.08504913894030064
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.0829938802150175
+   },
+   {
+    "home": 4,
+    "away": 0,
+    "p": 0.06950209335665335
+   }
+  ],
+  "score_grid": [
+   [
+    0.024573,
+    0.016736,
+    0.007417,
+    0.002073,
+    0.000441,
+    7.6e-05,
+    1.1e-05
+   ],
+   [
+    0.066538,
+    0.060334,
+    0.023559,
+    0.006626,
+    0.001417,
+    0.000245,
+    3.5e-05
+   ],
+   [
+    0.101019,
+    0.085049,
+    0.037178,
+    0.010112,
+    0.002173,
+    0.000377,
+    5.5e-05
+   ],
+   [
+    0.097642,
+    0.082994,
+    0.035141,
+    0.010429,
+    0.002163,
+    0.000376,
+    5.5e-05
+   ],
+   [
+    0.069502,
+    0.059638,
+    0.025459,
+    0.007305,
+    0.00165,
+    0.000277,
+    4e-05
+   ],
+   [
+    0.039039,
+    0.033812,
+    0.014549,
+    0.004201,
+    0.000916,
+    0.000167,
+    2.3e-05
+   ],
+   [
+    0.018076,
+    0.015799,
+    0.006851,
+    0.00199,
+    0.000436,
+    7.7e-05,
+    1.2e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "HIGH",
+  "p_max": 0.7974863440345603,
+  "entropy_nats": 0.6352212360576037,
+  "text": "Most likely result has P = 79.7%. In the out-of-sample backtest, favourites priced 0.70\u20130.80 won 76.3% \u00b1 1.1% (n=1427, mean forecast 74.2%). Backtest RPS for SP1: 0.1938; exact-score top-5 hit rate 54.8% (n=1278). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: HIGH (entropy 0.635 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Barcelona: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Celta: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Barcelona 2\u20130 Celta is the single most probable scoreline at 10.1%: expected goals 2.91\u20130.84 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 79.7%/13.1%/7.1%.",
+ "resolved": {
+  "home_key": "Spain:Barcelona",
+  "away_key": "Spain:Celta",
+  "div": "SP1",
+  "home_div": "SP1",
+  "away_div": "SP1",
+  "country": "Spain"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: RC Celta de Vigo at FC Barcelona\nCompetition: LaLiga\nDate: 2026-12-05 15:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-04\n\nPRIMARY FINAL SCORE PREDICTION\n\nFC Barcelona 2 \u2013 0 RC Celta de Vigo\n(modal exact score, probability 10.1%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 2.91\nAway: 0.84\nExpected Total: 3.75\nMedian Total: 4\n\nRESULT PROBABILITIES\n\nHome Win: 79.7%\nDraw: 13.1%\nAway Win: 7.1%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 2\u20130: 10.1%\n2. 3\u20130: 9.9%\n3. 2\u20131: 8.4%\n4. 3\u20131: 8.3%\n5. 4\u20130: 7.1%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 10.6%\nTotal 2 goals: 16.7%\nTotal 3 goals: 20.8%\nTotal 4 goals: 19.7%\nTotal 5+ goals: 32.2%\n\nBoth Teams Score: 54.2%\nClean sheet FC Barcelona: 43.2% \u00b7 Clean sheet RC Celta de Vigo: 5.0%\n\nMATCH INTELLIGENCE\n\n1. Barcelona attack vs Celta defence: time-weighted strength gap multiplies Barcelona's scoring rate by \u00d71.86 relative to an average pairing (from 41/33 decay-weighted matches).\n2. Independent results-only Elo: Barcelona 1954 vs Celta 1564 (gap +390 before home advantage).\n3. Celta attack vs Barcelona defence: rate multiplier \u00d70.75 for the away side.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 79.7%. In the out-of-sample backtest, favourites priced 0.70\u20130.80 won 76.3% \u00b1 1.1% (n=1427, mean forecast 74.2%). Backtest RPS for SP1: 0.1938; exact-score top-5 hit rate 54.8% (n=1278). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: HIGH (entropy 0.635 nats of max 1.099).\nParameter-uncertainty 80% bands: xG FC Barcelona 2.32\u20133.55, xG RC Celta de Vigo 0.63\u20131.06; P(home win) 69.6%\u201386.8%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0012 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nBarcelona: INFERRED\n  Joan Garc\u00eda (G), Lamine Yamal (F), Pedri (M), Gerard Mart\u00edn (D), Raphinha (F), Pau Cubars\u00ed (D), Ferm\u00edn L\u00f3pez (M), Anthony Gordon (F), Eric Garc\u00eda (D), Jo\u00e3o Cancelo (D), Rodri (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.036 (log) \u00b7 continuity -0.20 \u00b7 P(backup GK) 30%\nCelta: INFERRED\n  Ionu\u021b Radu (G), Ilaix Moriba (M), Marcos Alonso (D), Yoel Lago (D), Hugo \u00c1lvarez (F), Javi Rueda (M), Sergio Carreira (M), Ferr\u00e1n Jutgl\u00e0 (F), Javi Gal\u00e1n (D), Javi Rodr\u00edguez (D), Pablo Dur\u00e1n (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.019 (log) \u00b7 continuity +0.33 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nSpotify Camp Nou, Barcelona: 10.5 \u00b0C, wind 1.5 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-05 14:47 EST]\n\nREST & TRAVEL\n\nBarcelona: 3 days' rest, 3 matches in previous 21 days \u00b7 Celta: 6 days' rest, 2 in 21 days \u00b7 away travel 904.6 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 79.7% / 13.1% / 7.1%, xG 2.91\u20130.84\n- Understat xG component (validated, in ensemble): home -2.27 pp, draw +0.66 pp, away +1.61 pp; xG +0.160 / +0.214\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +1.39 pp, draw -0.79 pp, away -0.60 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.99 pp, draw -0.63 pp, away -0.36 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -1.26 pp, draw +0.62 pp, away +0.63 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Barcelona: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Celta: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nBarcelona 2\u20130 Celta is the single most probable scoreline at 10.1%: expected goals 2.91\u20130.84 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 79.7%/13.1%/7.1%.\n",
+ "refresh_id": "d41dee462d6542299d72c503366bb1dc",
+ "frozen_at": "2026-12-05T19:47:32+00:00",
+ "sha256": "940a5d42f634b1ca0926dd04cc353fb8ac3e043f5d89cc6c7f553ab834775e7e"
+}
