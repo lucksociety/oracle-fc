@@ -1,0 +1,758 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-04",
+ "input_fingerprint": "548474ede193f03ccf937fb6fd2edaee48baf732ac7e4b6a4dad80130ef58f89",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-06T03:22:36+00:00",
+ "fixture": {
+  "event_id": "POLY-1507195",
+  "home_name": "Manchester City FC",
+  "away_name": "Chelsea FC",
+  "competition": "Premier League",
+  "subcategory": "epl",
+  "kickoff_utc": "2026-12-12T17:30:00+00:00",
+  "kickoff_local": "2026-12-12 12:30 EST",
+  "home_matched": "Man City",
+  "away_matched": "Chelsea",
+  "match_methods": {
+   "home": {
+    "source": "Manchester City FC",
+    "matched": "Man City",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "Chelsea FC",
+    "matched": "Chelsea",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.6218499413848074,
+  "p_draw": 0.2049773092274843,
+  "p_away": 0.1731727493877084,
+  "xg_home": 2.2628877633156126,
+  "xg_away": 1.1552270170684225,
+  "xg_total": 3.418114780384035,
+  "median_total": 3,
+  "modal_score": {
+   "home": 2,
+   "away": 1,
+   "p": 0.09979575217464069
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09979575217464069
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.09134046234035478
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08418379015115345
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.07535907143001175
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.07072722478534434
+   }
+  ],
+  "btts": 0.6267404337917409,
+  "totals_over": {
+   "over_0.5": 0.9661002608548928,
+   "over_1.5": 0.8621405793302709,
+   "over_2.5": 0.6666920481997438,
+   "over_3.5": 0.44725055601172553,
+   "over_4.5": 0.25685317534720786,
+   "over_5.5": 0.12909808943524972,
+   "over_6.5": 0.05661053850371789
+  },
+  "total_buckets": {
+   "0-1": 0.1378594206697292,
+   "2": 0.19544853113052707,
+   "3": 0.21944149218801837,
+   "4": 0.19039738066451767,
+   "5+": 0.25685317534720786
+  },
+  "clean_sheet_home": 0.31000286193401694,
+  "clean_sheet_away": 0.09715644341934944,
+  "home_goal_dist": [
+   0.09715644341934944,
+   0.23594131381356676,
+   0.27291504631083247,
+   0.20509577594093328,
+   0.11373337547512938,
+   0.04980290175482051,
+   0.017971161171726174,
+   0.0073839821136421945
+  ],
+  "away_goal_dist": [
+   0.31000286193401694,
+   0.36926179341676757,
+   0.21222434652041197,
+   0.07995998622357132,
+   0.022425215450501943,
+   0.005018421707162143,
+   0.000934748156423802,
+   0.00017262659114448855
+  ],
+  "intervals": {
+   "home_goals_80": [
+    1,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    -1,
+    3
+   ]
+  },
+  "score_grid": [
+   [
+    0.0339,
+    0.033232,
+    0.019924,
+    0.007455,
+    0.00208,
+    0.000463,
+    8.6e-05
+   ],
+   [
+    0.070727,
+    0.09134,
+    0.048931,
+    0.018387,
+    0.005151,
+    0.001151,
+    0.000214
+   ],
+   [
+    0.084184,
+    0.099796,
+    0.059595,
+    0.021602,
+    0.006075,
+    0.001362,
+    0.000254
+   ],
+   [
+    0.06326,
+    0.075359,
+    0.043425,
+    0.017131,
+    0.004645,
+    0.001045,
+    0.000195
+   ],
+   [
+    0.034976,
+    0.041866,
+    0.024233,
+    0.00922,
+    0.002719,
+    0.000589,
+    0.00011
+   ],
+   [
+    0.015247,
+    0.018337,
+    0.01066,
+    0.004071,
+    0.001157,
+    0.000273,
+    4.9e-05
+   ],
+   [
+    0.005475,
+    0.006615,
+    0.003862,
+    0.00148,
+    0.000422,
+    9.6e-05,
+    1.9e-05
+   ]
+  ],
+  "mass_check": 1.0000000000000002
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.620995,
+  "p_draw": 0.20626999999999998,
+  "p_away": 0.172735,
+  "se": [
+   0.001084804613686262,
+   0.0009047725877257776,
+   0.0008452739785862333
+  ],
+  "max_abs_dev_vs_exact": 0.0012926907725156755,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.8050071043882947,
+   2.756994067709073
+  ],
+  "xg_away_80": [
+   0.8804290451909793,
+   1.4483339904697117
+  ],
+  "p_home_80": [
+   0.5097639292947341,
+   0.7248047513779992
+  ],
+  "p_draw_80": [
+   0.1607439415046861,
+   0.23631988540535812
+  ],
+  "p_away_80": [
+   0.1139000087600952,
+   0.25372842269908913
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.1679342825899306,
+   0.18472822194719468
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.6103779507485756,
+   "p_draw": 0.2012687082233459,
+   "p_away": 0.18835334102807838,
+   "xg_home": 2.266033891737628,
+   "xg_away": 1.2001688673819702,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.6367758953551367,
+   "p_draw": 0.20068172875369972,
+   "p_away": 0.1625423758911637,
+   "xg_home": 2.105805717717108,
+   "xg_away": 0.9611829078359518,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.6892757942848221,
+   "p_draw": 0.17720404496915185,
+   "p_away": 0.1335201607460263,
+   "xg_home": 2.5209035835855733,
+   "xg_away": 1.0489240299528286,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.42419786185372793,
+   "p_draw": 0.25085247538504146,
+   "p_away": 0.32494966276123044,
+   "xg_home": 1.5119623496669923,
+   "xg_away": 1.2925519185111438,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.599989136995105,
+   "p_draw": 0.20207029798626133,
+   "p_away": 0.1979405650186337,
+   "xg_home": 2.267052907977,
+   "xg_away": 1.2489206570948446,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Man City attack vs Chelsea defence: time-weighted strength gap multiplies Man City's scoring rate by \u00d71.53 relative to an average pairing (from 38/36 decay-weighted matches).",
+   "effect": 0.4246
+  },
+  {
+   "text": "Independent results-only Elo: Man City 1879 vs Chelsea 1677 (gap +201 before home advantage).",
+   "effect": 0.3021
+  },
+  {
+   "text": "Home advantage (England, fitted from results): \u00d71.23 on Man City's scoring rate.",
+   "effect": 0.2057
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.6218499413848073,
+  "p_draw": 0.20497730922748428,
+  "p_away": 0.17317274938770838,
+  "xg_home": 2.262887763315612,
+  "xg_away": 1.1552270170684222
+ },
+ "context": {
+  "fetched_at": "2026-12-06T03:22:36+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [
+   {
+    "name": "Fantasy Premier League availability",
+    "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+    "fetched_at": "2026-12-06T03:22:36+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Gianluigi Donnarumma",
+      "pos": "G"
+     },
+     {
+      "name": "Erling Haaland",
+      "pos": "F"
+     },
+     {
+      "name": "Elliot Anderson",
+      "pos": "M"
+     },
+     {
+      "name": "R\u00faben Dias",
+      "pos": "D"
+     },
+     {
+      "name": "Marc Gu\u00e9hi",
+      "pos": "D"
+     },
+     {
+      "name": "Abdukodir Khusanov",
+      "pos": "D"
+     },
+     {
+      "name": "Iliman Ndiaye",
+      "pos": "F"
+     },
+     {
+      "name": "J\u00e9r\u00e9my Doku",
+      "pos": "F"
+     },
+     {
+      "name": "Jo\u0161ko Gvardiol",
+      "pos": "D"
+     },
+     {
+      "name": "Matheus Nunes",
+      "pos": "D"
+     },
+     {
+      "name": "Enzo Fern\u00e1ndez",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.052,
+    "mean_continuity": 0.131,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Emiliano Mart\u00ednez",
+      "pos": "G"
+     },
+     {
+      "name": "Cole Palmer",
+      "pos": "M"
+     },
+     {
+      "name": "Morgan Rogers",
+      "pos": "M"
+     },
+     {
+      "name": "Pedro Neto",
+      "pos": "F"
+     },
+     {
+      "name": "Levi Colwill",
+      "pos": "D"
+     },
+     {
+      "name": "Josh Acheampong",
+      "pos": "D"
+     },
+     {
+      "name": "Mois\u00e9s Caicedo",
+      "pos": "M"
+     },
+     {
+      "name": "Wesley Fofana",
+      "pos": "D"
+     },
+     {
+      "name": "Rom\u00e9o Lavia",
+      "pos": "M"
+     },
+     {
+      "name": "Jordan Henderson",
+      "pos": "M"
+     },
+     {
+      "name": "Pep Chavarr\u00eda",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.166,
+    "mean_continuity": -0.367,
+    "p_backup_gk": 0.35
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Mateo Kova\u010di\u0107",
+     "type": "doubtful",
+     "expected_return": "Unspecified injury - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-05T21:30:05.970410Z"
+    }
+   ],
+   "away": [
+    {
+     "player": "Reece James",
+     "type": "injured",
+     "expected_return": "Knee injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-10-10T13:30:08.699019Z"
+    },
+    {
+     "player": "Jorrel Hato",
+     "type": "injured",
+     "expected_return": "Back injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-10-29T22:00:09.909621Z"
+    },
+    {
+     "player": "Jo\u00e3o Pedro Junqueira de Jesus",
+     "type": "injured",
+     "expected_return": "Thigh injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-10-24T16:30:09.687729Z"
+    },
+    {
+     "player": "Maxence Lacroix",
+     "type": "injured",
+     "expected_return": "Hamstring injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-10-28T23:00:10.088612Z"
+    },
+    {
+     "player": "Aaron Anselmino",
+     "type": "injured",
+     "expected_return": "Thigh injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-01T14:30:05.580941Z"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 10,
+    "n21": 3,
+    "last_match": "2026-12-02"
+   },
+   "away": {
+    "rest_days": 10,
+    "n21": 3,
+    "last_match": "2026-12-02"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 260.8
+  },
+  "venue": {
+   "name": "Etihad Stadium",
+   "city": "Manchester",
+   "lat": 53.483152259,
+   "lon": -2.200409174
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.8049999999999999,
+   "temp_c": 3.0,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=53.483&longitude=-2.2",
+   "fetched_at": "2026-12-06T03:22:36+00:00",
+   "lat": 53.483152259,
+   "lon": -2.200409174
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -2.34,
+    "d_p_draw_pp": 0.19,
+    "d_p_away_pp": 2.15,
+    "d_xg_home": 0.102,
+    "d_xg_away": 0.182
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0185,
+    "away_rate_mult": 1.0062,
+    "d_p_home_pp": 0.63,
+    "d_p_draw_pp": -0.32,
+    "d_p_away_pp": -0.3,
+    "d_xg_home": 0.04,
+    "d_xg_away": 0.007,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.007,
+    "away_rate_mult": 0.9422,
+    "d_p_home_pp": 1.74,
+    "d_p_draw_pp": -0.38,
+    "d_p_away_pp": -1.36,
+    "d_xg_home": 0.016,
+    "d_xg_away": -0.065,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 10.0,
+   "rest_a": 10.0,
+   "n21_h": 3.0,
+   "n21_a": 3.0,
+   "travel_km": 260.83011101107274,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 0.8049999999999999,
+   "temp_c": 3.0
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.0035,
+  "away_rate_mult": 0.9707,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.6307133134220431,
+  "p_draw": 0.20312393179980365,
+  "p_away": 0.16616275477815323,
+  "xg_home": 2.2702498601466323,
+  "xg_away": 1.1223169437240021,
+  "xg_total": 3.3925668038706345,
+  "btts": 0.6175164777019153,
+  "totals_over": {
+   "over_0.5": 0.965194514207499,
+   "over_1.5": 0.8592471741514276,
+   "over_2.5": 0.6617105291434856,
+   "over_3.5": 0.4415735512481958,
+   "over_4.5": 0.25209653851372926,
+   "over_5.5": 0.12589367660483264,
+   "over_6.5": 0.05484756939867493
+  },
+  "modal_score": {
+   "home": 2,
+   "away": 1,
+   "p": 0.10005479735430783
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10005479735430783
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.09128621012822491
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08696872151550168
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.07582609834825989
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.07282701866939731
+   }
+  ],
+  "score_grid": [
+   [
+    0.034805,
+    0.03312,
+    0.019282,
+    0.007007,
+    0.0019,
+    0.000411,
+    7.4e-05
+   ],
+   [
+    0.072827,
+    0.091286,
+    0.04748,
+    0.017329,
+    0.004717,
+    0.001024,
+    0.000185
+   ],
+   [
+    0.086969,
+    0.100055,
+    0.058007,
+    0.02042,
+    0.005579,
+    0.001216,
+    0.00022
+   ],
+   [
+    0.065595,
+    0.075826,
+    0.042415,
+    0.016248,
+    0.004279,
+    0.000935,
+    0.00017
+   ],
+   [
+    0.036415,
+    0.042294,
+    0.023761,
+    0.008778,
+    0.002514,
+    0.000529,
+    9.6e-05
+   ],
+   [
+    0.015945,
+    0.018606,
+    0.010497,
+    0.003892,
+    0.001074,
+    0.000246,
+    4.3e-05
+   ],
+   [
+    0.005753,
+    0.006744,
+    0.00382,
+    0.001422,
+    0.000394,
+    8.7e-05,
+    1.7e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "MODERATE",
+  "p_max": 0.6218499413848074,
+  "entropy_nats": 0.9239258174705993,
+  "text": "Most likely result has P = 62.2%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.1% \u00b1 0.7% (n=4061, mean forecast 64.2%). Backtest RPS for E0: 0.2021; exact-score top-5 hit rate 46.0% (n=1260). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 0.924 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Man City: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Chelsea: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Man City 2\u20131 Chelsea is the single most probable scoreline at 10.0%: expected goals 2.26\u20131.16 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 62.2%/20.5%/17.3%.",
+ "resolved": {
+  "home_key": "England:Man City",
+  "away_key": "England:Chelsea",
+  "div": "E0",
+  "home_div": "E0",
+  "away_div": "E0",
+  "country": "England"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Chelsea FC at Manchester City FC\nCompetition: Premier League\nDate: 2026-12-12 12:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-04\n\nPRIMARY FINAL SCORE PREDICTION\n\nManchester City FC 2 \u2013 1 Chelsea FC\n(modal exact score, probability 10.0%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 2.26\nAway: 1.16\nExpected Total: 3.42\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 62.2%\nDraw: 20.5%\nAway Win: 17.3%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 2\u20131: 10.0%\n2. 1\u20131: 9.1%\n3. 2\u20130: 8.4%\n4. 3\u20131: 7.5%\n5. 1\u20130: 7.1%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 13.8%\nTotal 2 goals: 19.5%\nTotal 3 goals: 21.9%\nTotal 4 goals: 19.0%\nTotal 5+ goals: 25.7%\n\nBoth Teams Score: 62.7%\nClean sheet Manchester City FC: 31.0% \u00b7 Clean sheet Chelsea FC: 9.7%\n\nMATCH INTELLIGENCE\n\n1. Man City attack vs Chelsea defence: time-weighted strength gap multiplies Man City's scoring rate by \u00d71.53 relative to an average pairing (from 38/36 decay-weighted matches).\n2. Independent results-only Elo: Man City 1879 vs Chelsea 1677 (gap +201 before home advantage).\n3. Home advantage (England, fitted from results): \u00d71.23 on Man City's scoring rate.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 62.2%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.1% \u00b1 0.7% (n=4061, mean forecast 64.2%). Backtest RPS for E0: 0.2021; exact-score top-5 hit rate 46.0% (n=1260). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 0.924 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Manchester City FC 1.81\u20132.76, xG Chelsea FC 0.88\u20131.45; P(home win) 51.0%\u201372.5%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0013 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nMan City: INFERRED\n  Gianluigi Donnarumma (G), Erling Haaland (F), Elliot Anderson (M), R\u00faben Dias (D), Marc Gu\u00e9hi (D), Abdukodir Khusanov (D), Iliman Ndiaye (F), J\u00e9r\u00e9my Doku (F), Jo\u0161ko Gvardiol (D), Matheus Nunes (D), Enzo Fern\u00e1ndez (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.052 (log) \u00b7 continuity +0.13 \u00b7 P(backup GK) 0%\nChelsea: INFERRED\n  Emiliano Mart\u00ednez (G), Cole Palmer (M), Morgan Rogers (M), Pedro Neto (F), Levi Colwill (D), Josh Acheampong (D), Mois\u00e9s Caicedo (M), Wesley Fofana (D), Rom\u00e9o Lavia (M), Jordan Henderson (M), Pep Chavarr\u00eda (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.166 (log) \u00b7 continuity -0.37 \u00b7 P(backup GK) 35%\n\nKEY ABSENCES\n\n- Man City: Mateo Kova\u010di\u0107 \u2014 doubtful, Unspecified injury - 75% chance of playing, 75% chance of playing [FPL, 2026-12-05 16:30 EST]\n- Chelsea: Reece James \u2014 injured, Knee injury - Unknown return date, 0% chance of playing [FPL, 2026-10-10 09:30 EDT]\n- Chelsea: Jorrel Hato \u2014 injured, Back injury - Unknown return date, 0% chance of playing [FPL, 2026-10-29 18:00 EDT]\n- Chelsea: Jo\u00e3o Pedro Junqueira de Jesus \u2014 injured, Thigh injury - Unknown return date, 0% chance of playing [FPL, 2026-10-24 12:30 EDT]\n- Chelsea: Maxence Lacroix \u2014 injured, Hamstring injury - Unknown return date, 0% chance of playing [FPL, 2026-10-28 19:00 EDT]\n- Chelsea: Aaron Anselmino \u2014 injured, Thigh injury - Unknown return date, 0% chance of playing [FPL, 2026-12-01 09:30 EST]\n\nWEATHER AT VENUE\n\nEtihad Stadium, Manchester: 3.0 \u00b0C, wind 0.8 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-05 22:22 EST]\n\nREST & TRAVEL\n\nMan City: 10 days' rest, 3 matches in previous 21 days \u00b7 Chelsea: 10 days' rest, 3 in 21 days \u00b7 away travel 260.8 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 62.2% / 20.5% / 17.3%, xG 2.26\u20131.16\n- Understat xG component (validated, in ensemble): home -2.34 pp, draw +0.19 pp, away +2.15 pp; xG +0.102 / +0.182\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.63 pp, draw -0.32 pp, away -0.30 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +1.74 pp, draw -0.38 pp, away -1.36 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Man City: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Chelsea: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nMan City 2\u20131 Chelsea is the single most probable scoreline at 10.0%: expected goals 2.26\u20131.16 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 62.2%/20.5%/17.3%.\n",
+ "refresh_id": "c5c610e1fdcd4984930e9d1f54dc9501",
+ "frozen_at": "2026-12-06T03:22:36+00:00",
+ "sha256": "82bc4a9a5734348dd32a7319e9efb65f9cf8962e7599db11813bb84a3fbd4413"
+}
