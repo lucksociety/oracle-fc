@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-04",
+ "input_fingerprint": "548474ede193f03ccf937fb6fd2edaee48baf732ac7e4b6a4dad80130ef58f89",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-07T16:58:41+00:00",
+ "fixture": {
+  "event_id": "POLY-1506257",
+  "home_name": "BV Borussia 09 Dortmund",
+  "away_name": "FC Augsburg",
+  "competition": "Bundesliga",
+  "subcategory": "bun",
+  "kickoff_utc": "2026-12-12T14:30:00+00:00",
+  "kickoff_local": "2026-12-12 09:30 EST",
+  "home_matched": "Dortmund",
+  "away_matched": "Augsburg",
+  "match_methods": {
+   "home": {
+    "source": "BV Borussia 09 Dortmund",
+    "matched": "Dortmund",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "FC Augsburg",
+    "matched": "Augsburg",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.6630833691688749,
+  "p_draw": 0.19025121421987362,
+  "p_away": 0.1466654166112516,
+  "xg_home": 2.401562577531914,
+  "xg_away": 1.0894056174109426,
+  "xg_total": 3.4909681949428566,
+  "median_total": 3,
+  "modal_score": {
+   "home": 2,
+   "away": 1,
+   "p": 0.09923440456429468
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09923440456429468
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.0875643802646023
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.08520147856947204
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.07984276316046326
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.07044954518216331
+   }
+  ],
+  "btts": 0.617908468797466,
+  "totals_over": {
+   "over_0.5": 0.9692592861481989,
+   "over_1.5": 0.8718523305890292,
+   "over_2.5": 0.6825538260465231,
+   "over_3.5": 0.46387783422725676,
+   "over_4.5": 0.26986100116504047,
+   "over_5.5": 0.13703599310689432,
+   "over_6.5": 0.060618314976785846
+  },
+  "total_buckets": {
+   "0-1": 0.1281476694109709,
+   "2": 0.1892985045425059,
+   "3": 0.2186759918192664,
+   "4": 0.19401683306221632,
+   "5+": 0.26986100116504047
+  },
+  "clean_sheet_home": 0.3290745497699295,
+  "clean_sheet_away": 0.08375769528440585,
+  "home_goal_dist": [
+   0.08375769528440585,
+   0.2170403141574998,
+   0.26757708438939104,
+   0.21413610628105811,
+   0.12630185911509462,
+   0.05874056691614033,
+   0.0224804651702948,
+   0.0099659086861154
+  ],
+  "away_goal_dist": [
+   0.3290745497699295,
+   0.37437565098115916,
+   0.20271733837012218,
+   0.07104672956740488,
+   0.01832115376041808,
+   0.0037335856383330507,
+   0.000628426156209815,
+   0.00010256575642338804
+  ],
+  "intervals": {
+   "home_goals_80": [
+    1,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    -1,
+    4
+   ]
+  },
+  "score_grid": [
+   [
+    0.030741,
+    0.028806,
+    0.016533,
+    0.005807,
+    0.001503,
+    0.000307,
+    5.2e-05
+   ],
+   [
+    0.068601,
+    0.085201,
+    0.043185,
+    0.015168,
+    0.003926,
+    0.000802,
+    0.000135
+   ],
+   [
+    0.087564,
+    0.099234,
+    0.055863,
+    0.018846,
+    0.004877,
+    0.000997,
+    0.000168
+   ],
+   [
+    0.07045,
+    0.079843,
+    0.043175,
+    0.015786,
+    0.003924,
+    0.000802,
+    0.000135
+   ],
+   [
+    0.04164,
+    0.047195,
+    0.025522,
+    0.008964,
+    0.002415,
+    0.000474,
+    8e-05
+   ],
+   [
+    0.019376,
+    0.021963,
+    0.011878,
+    0.004172,
+    0.00108,
+    0.00023,
+    3.7e-05
+   ],
+   [
+    0.007416,
+    0.008406,
+    0.004547,
+    0.001597,
+    0.000413,
+    8.4e-05,
+    1.5e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.66397,
+  "p_draw": 0.191235,
+  "p_away": 0.144795,
+  "se": [
+   0.001056205091589697,
+   0.000879386646404754,
+   0.0007868589707660452
+  ],
+  "max_abs_dev_vs_exact": 0.0018704166112515908,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.895831744465336,
+   2.949106474520706
+  ],
+  "xg_away_80": [
+   0.8179791494508276,
+   1.3805283559921298
+  ],
+  "p_home_80": [
+   0.544808065581016,
+   0.7635148260438746
+  ],
+  "p_draw_80": [
+   0.14349147548554667,
+   0.2268297420635768
+  ],
+  "p_away_80": [
+   0.0925184119267323,
+   0.22334578956581666
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.17517700000858555,
+   0.1942380989087312
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.6548889035244578,
+   "p_draw": 0.1937432826824028,
+   "p_away": 0.15136781379313946,
+   "xg_home": 2.282134662321012,
+   "xg_away": 1.0160499047490086,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.6709783884824059,
+   "p_draw": 0.18192479974146292,
+   "p_away": 0.14709681177613126,
+   "xg_home": 2.337338084105395,
+   "xg_away": 1.0046860806875637,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.6421630458322253,
+   "p_draw": 0.20641453712685143,
+   "p_away": 0.15142241704092316,
+   "xg_home": 2.152107223758338,
+   "xg_away": 0.9556900353383997,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4531266061725091,
+   "p_draw": 0.23021382012040803,
+   "p_away": 0.31665957370708264,
+   "xg_home": 1.7727772094775767,
+   "xg_away": 1.4510740653264478,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.6427884272118225,
+   "p_draw": 0.19215251194756025,
+   "p_away": 0.16505906084061728,
+   "xg_home": 2.3439689977451734,
+   "xg_away": 1.1223655274151563,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Dortmund attack vs Augsburg defence: time-weighted strength gap multiplies Dortmund's scoring rate by \u00d71.43 relative to an average pairing (from 35/29 decay-weighted matches).",
+   "effect": 0.3544
+  },
+  {
+   "text": "Independent results-only Elo: Dortmund 1811 vs Augsburg 1599 (gap +212 before home advantage).",
+   "effect": 0.3175
+  },
+  {
+   "text": "Home advantage (Germany, fitted from results): \u00d71.33 on Dortmund's scoring rate.",
+   "effect": 0.283
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.6630833691688749,
+  "p_draw": 0.19025121421987362,
+  "p_away": 0.1466654166112516,
+  "xg_home": 2.401562577531914,
+  "xg_away": 1.0894056174109426
+ },
+ "context": {
+  "fetched_at": "2026-12-07T16:58:41+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Gregor Kobel",
+      "pos": "G"
+     },
+     {
+      "name": "Daniel Svensson",
+      "pos": "M"
+     },
+     {
+      "name": "Nico Schlotterbeck",
+      "pos": "D"
+     },
+     {
+      "name": "Waldemar Anton",
+      "pos": "D"
+     },
+     {
+      "name": "Felix Nmecha",
+      "pos": "M"
+     },
+     {
+      "name": "Jobe Bellingham",
+      "pos": "M"
+     },
+     {
+      "name": "Maximilian Beier",
+      "pos": "M"
+     },
+     {
+      "name": "Serhou Guirassy",
+      "pos": "F"
+     },
+     {
+      "name": "Julian Ryerson",
+      "pos": "M"
+     },
+     {
+      "name": "Joey Veerman",
+      "pos": "M"
+     },
+     {
+      "name": "F\u00e1bio Silva",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.041,
+    "mean_continuity": -0.547,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Finn Dahmen",
+      "pos": "G"
+     },
+     {
+      "name": "Fabian Rieder",
+      "pos": "M"
+     },
+     {
+      "name": "Hennes Behrens",
+      "pos": "M"
+     },
+     {
+      "name": "Robin Fellhauer",
+      "pos": "M"
+     },
+     {
+      "name": "Anton Kade",
+      "pos": "M"
+     },
+     {
+      "name": "Chrislain Matsima",
+      "pos": "D"
+     },
+     {
+      "name": "Han-Noah Massengo",
+      "pos": "M"
+     },
+     {
+      "name": "Michael Gregoritsch",
+      "pos": "F"
+     },
+     {
+      "name": "Marius Wolf",
+      "pos": "M"
+     },
+     {
+      "name": "Yannik Keitel",
+      "pos": "D"
+     },
+     {
+      "name": "Arijon Ibrahimovi\u0107",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.047,
+    "mean_continuity": -0.669,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 13,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "away": {
+    "rest_days": 13,
+    "n21": 2,
+    "last_match": "2026-11-29"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 429.6
+  },
+  "venue": {
+   "name": "SIGNAL IDUNA PARK",
+   "city": "Dortmund",
+   "lat": 51.492606578,
+   "lon": 7.451777458
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 3.245,
+   "temp_c": 4.1,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=51.493&longitude=7.452",
+   "fetched_at": "2026-12-07T16:58:41+00:00",
+   "lat": 51.492606578,
+   "lon": 7.451777458
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -1.75,
+    "d_p_draw_pp": 0.67,
+    "d_p_away_pp": 1.08,
+    "d_xg_home": 0.007,
+    "d_xg_away": 0.075
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0241,
+    "away_rate_mult": 1.008,
+    "d_p_home_pp": 0.82,
+    "d_p_draw_pp": -0.44,
+    "d_p_away_pp": -0.38,
+    "d_xg_home": 0.055,
+    "d_xg_away": 0.009,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0094,
+    "away_rate_mult": 1.0063,
+    "d_p_home_pp": 0.22,
+    "d_p_draw_pp": -0.17,
+    "d_p_away_pp": -0.05,
+    "d_xg_home": 0.023,
+    "d_xg_away": 0.007,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 13.0,
+   "rest_a": 13.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 429.6481366087858,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 3.245,
+   "temp_c": 4.1
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.0047,
+  "away_rate_mult": 1.0031,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.664274891527318,
+  "p_draw": 0.1894152614078652,
+  "p_away": 0.1463098470648166,
+  "xg_home": 2.4127323313310134,
+  "xg_away": 1.092930521787041,
+  "xg_total": 3.5056628531180545,
+  "btts": 0.6194855723194098,
+  "totals_over": {
+   "over_0.5": 0.9697033231786513,
+   "over_1.5": 0.8733226550971626,
+   "over_2.5": 0.6852592254424993,
+   "over_3.5": 0.4670930525310103,
+   "over_4.5": 0.2726943147351587,
+   "over_5.5": 0.13901348469228322,
+   "over_6.5": 0.061753145783619116
+  },
+  "modal_score": {
+   "home": 2,
+   "away": 1,
+   "p": 0.09895631054868982
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09895631054868982
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08706178901980437
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.08459134251222304
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.07999775313601064
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.07039250172991655
+   }
+  ],
+  "score_grid": [
+   [
+    0.030297,
+    0.028485,
+    0.01641,
+    0.005788,
+    0.001505,
+    0.000309,
+    5.2e-05
+   ],
+   [
+    0.067895,
+    0.084591,
+    0.043029,
+    0.015173,
+    0.003945,
+    0.00081,
+    0.000137
+   ],
+   [
+    0.087062,
+    0.098956,
+    0.055895,
+    0.018928,
+    0.004919,
+    0.00101,
+    0.000171
+   ],
+   [
+    0.070393,
+    0.079998,
+    0.043396,
+    0.015924,
+    0.003974,
+    0.000816,
+    0.000138
+   ],
+   [
+    0.041828,
+    0.047529,
+    0.025779,
+    0.009085,
+    0.002457,
+    0.000484,
+    8.2e-05
+   ],
+   [
+    0.019574,
+    0.022239,
+    0.012061,
+    0.00425,
+    0.001104,
+    0.000236,
+    3.8e-05
+   ],
+   [
+    0.007537,
+    0.008562,
+    0.004643,
+    0.001636,
+    0.000425,
+    8.7e-05,
+    1.5e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "HIGH",
+  "p_max": 0.6630833691688749,
+  "entropy_nats": 0.8696747022763319,
+  "text": "Most likely result has P = 66.3%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.1% \u00b1 0.7% (n=4061, mean forecast 64.2%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.4% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: HIGH (entropy 0.870 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Dortmund: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Augsburg: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Dortmund 2\u20131 Augsburg is the single most probable scoreline at 9.9%: expected goals 2.40\u20131.09 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 66.3%/19.0%/14.7%.",
+ "resolved": {
+  "home_key": "Germany:Dortmund",
+  "away_key": "Germany:Augsburg",
+  "div": "D1",
+  "home_div": "D1",
+  "away_div": "D1",
+  "country": "Germany"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: FC Augsburg at BV Borussia 09 Dortmund\nCompetition: Bundesliga\nDate: 2026-12-12 09:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-04\n\nPRIMARY FINAL SCORE PREDICTION\n\nBV Borussia 09 Dortmund 2 \u2013 1 FC Augsburg\n(modal exact score, probability 9.9%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 2.40\nAway: 1.09\nExpected Total: 3.49\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 66.3%\nDraw: 19.0%\nAway Win: 14.7%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 2\u20131: 9.9%\n2. 2\u20130: 8.8%\n3. 1\u20131: 8.5%\n4. 3\u20131: 8.0%\n5. 3\u20130: 7.0%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 12.8%\nTotal 2 goals: 18.9%\nTotal 3 goals: 21.9%\nTotal 4 goals: 19.4%\nTotal 5+ goals: 27.0%\n\nBoth Teams Score: 61.8%\nClean sheet BV Borussia 09 Dortmund: 32.9% \u00b7 Clean sheet FC Augsburg: 8.4%\n\nMATCH INTELLIGENCE\n\n1. Dortmund attack vs Augsburg defence: time-weighted strength gap multiplies Dortmund's scoring rate by \u00d71.43 relative to an average pairing (from 35/29 decay-weighted matches).\n2. Independent results-only Elo: Dortmund 1811 vs Augsburg 1599 (gap +212 before home advantage).\n3. Home advantage (Germany, fitted from results): \u00d71.33 on Dortmund's scoring rate.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 66.3%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.1% \u00b1 0.7% (n=4061, mean forecast 64.2%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.4% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: HIGH (entropy 0.870 nats of max 1.099).\nParameter-uncertainty 80% bands: xG BV Borussia 09 Dortmund 1.90\u20132.95, xG FC Augsburg 0.82\u20131.38; P(home win) 54.5%\u201376.4%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0019 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nDortmund: INFERRED\n  Gregor Kobel (G), Daniel Svensson (M), Nico Schlotterbeck (D), Waldemar Anton (D), Felix Nmecha (M), Jobe Bellingham (M), Maximilian Beier (M), Serhou Guirassy (F), Julian Ryerson (M), Joey Veerman (M), F\u00e1bio Silva (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.041 (log) \u00b7 continuity -0.55 \u00b7 P(backup GK) 0%\nAugsburg: INFERRED\n  Finn Dahmen (G), Fabian Rieder (M), Hennes Behrens (M), Robin Fellhauer (M), Anton Kade (M), Chrislain Matsima (D), Han-Noah Massengo (M), Michael Gregoritsch (F), Marius Wolf (M), Yannik Keitel (D), Arijon Ibrahimovi\u0107 (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.047 (log) \u00b7 continuity -0.67 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nSIGNAL IDUNA PARK, Dortmund: 4.1 \u00b0C, wind 3.2 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-07 11:58 EST]\n\nREST & TRAVEL\n\nDortmund: 13 days' rest, 2 matches in previous 21 days \u00b7 Augsburg: 13 days' rest, 2 in 21 days \u00b7 away travel 429.6 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 66.3% / 19.0% / 14.7%, xG 2.40\u20131.09\n- Understat xG component (validated, in ensemble): home -1.75 pp, draw +0.67 pp, away +1.08 pp; xG +0.007 / +0.075\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.82 pp, draw -0.44 pp, away -0.38 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +0.22 pp, draw -0.17 pp, away -0.05 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Dortmund: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Augsburg: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nDortmund 2\u20131 Augsburg is the single most probable scoreline at 9.9%: expected goals 2.40\u20131.09 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 66.3%/19.0%/14.7%.\n",
+ "refresh_id": "585de4fa558b40e2afdbbbb88a9247ad",
+ "frozen_at": "2026-12-07T16:58:41+00:00",
+ "sha256": "c5fa6dc42c47292e25057cbd95b7538008c27a28701256a6529d47ff693f587f"
+}
