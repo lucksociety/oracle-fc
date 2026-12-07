@@ -1,6 +1,6 @@
 # Context-feature backtest (lineups, players, rest, travel, weather, xG)
 
-Experiment `1e726b9f1f85` · data cutoff 2026-11-29 · test window 2023-07-01 → 2026-11-29 · feature coefficients trained from 2022-07-01 with nested (season-ahead) refits.
+Experiment `dc0dbe4a1614` · data cutoff 2026-12-04 · test window 2023-07-01 → 2026-12-04 · feature coefficients trained from 2022-07-01 with nested (season-ahead) refits.
 
 Differences are **challenger − base** on the matches where the feature exists (negative = better). 95% CIs: block bootstrap over refit weeks.
 
@@ -8,31 +8,31 @@ Keep rule (pre-registered): ΔRPS < 0 **and** Δlog-loss < 0, with at least one 
 
 | Feature family | Matches | ΔRPS [95% CI] | Δ1X2 log loss [95% CI] | Δexact-score log score | Kept |
 |---|---|---|---|---|---|
-| xg_component_top5 | 5,849 | -0.00057 [-0.00084, -0.00029] | -0.00148 [-0.00237, -0.00061] | -0.00393 | **yes** |
-| xg_component_all | 41,813 | -0.00037 [-0.00044, -0.00030] | -0.00104 [-0.00126, -0.00082] | -0.00240 | **yes** |
-| rest | 41,712 | -0.00003 [-0.00006, +0.00001] | -0.00005 [-0.00016, +0.00005] | -0.00001 | no |
-| travel | 38,457 | -0.00002 [-0.00009, +0.00004] | -0.00006 [-0.00025, +0.00012] | -0.00015 | no |
-| weather | 39,568 | -0.00001 [-0.00002, +0.00000] | +0.00001 [-0.00006, +0.00007] | -0.00035 | no |
-| lineup | 5,526 | -0.00028 [-0.00071, +0.00021] | -0.00062 [-0.00195, +0.00084] | -0.00138 | no |
+| xg_component_top5 | 5,864 | -0.00055 [-0.00083, -0.00029] | -0.00143 [-0.00230, -0.00056] | -0.00384 | **yes** |
+| xg_component_all | 41,964 | -0.00037 [-0.00044, -0.00029] | -0.00104 [-0.00127, -0.00081] | -0.00238 | **yes** |
+| rest | 41,863 | -0.00003 [-0.00006, +0.00001] | -0.00004 [-0.00014, +0.00005] | -0.00000 | no |
+| travel | 38,595 | -0.00003 [-0.00009, +0.00003] | -0.00006 [-0.00026, +0.00012] | -0.00014 | no |
+| weather | 39,867 | -0.00001 [-0.00002, +0.00000] | +0.00001 [-0.00006, +0.00007] | -0.00037 | no |
+| lineup | 5,529 | -0.00028 [-0.00071, +0.00021] | -0.00062 [-0.00196, +0.00084] | -0.00139 | no |
 
 ## Production coefficients (log expected-goals multipliers per unit of feature)
 
 | Family | Parameter | β | s.e. | Kept |
 |---|---|---|---|---|
-| rest | short_rest_own | +0.0498 | 0.1877 | no (not applied) |
-| rest | short_rest_opp | -0.0211 | 0.1934 | no (not applied) |
-| rest | congestion_own | -0.0867 | 0.6868 | no (not applied) |
-| rest | congestion_opp | +0.0978 | 0.7484 | no (not applied) |
-| travel | travel_home_boost | +0.0143 | 0.2044 | no (not applied) |
-| travel | travel_away_penalty | +0.0048 | 0.1818 | no (not applied) |
-| weather | rain | +0.2269 | 0.6983 | no (not applied) |
-| weather | wind | -0.0503 | 0.2310 | no (not applied) |
-| weather | heat | +0.0428 | 0.1172 | no (not applied) |
-| weather | cold | -0.0464 | 0.5424 | no (not applied) |
-| lineup | xi_attack_own | +0.2920 | 0.4397 | no (not applied) |
-| lineup | xi_continuity_own | +0.0246 | 0.0857 | no (not applied) |
-| lineup | xi_continuity_opp | -0.0164 | 0.1010 | no (not applied) |
-| lineup | backup_gk_opp | +0.0369 | 0.0530 | no (not applied) |
+| rest | short_rest_own | +0.0478 | 0.1712 | no (not applied) |
+| rest | short_rest_opp | -0.0197 | 0.1820 | no (not applied) |
+| rest | congestion_own | -0.0855 | 0.7444 | no (not applied) |
+| rest | congestion_opp | +0.0974 | 0.7544 | no (not applied) |
+| travel | travel_home_boost | +0.0142 | 0.2173 | no (not applied) |
+| travel | travel_away_penalty | +0.0046 | 0.1965 | no (not applied) |
+| weather | rain | +0.2293 | 0.6899 | no (not applied) |
+| weather | wind | -0.0523 | 0.2476 | no (not applied) |
+| weather | heat | +0.0433 | 0.1170 | no (not applied) |
+| weather | cold | -0.0478 | 0.4390 | no (not applied) |
+| lineup | xi_attack_own | +0.2929 | 0.5445 | no (not applied) |
+| lineup | xi_continuity_own | +0.0245 | 0.0988 | no (not applied) |
+| lineup | xi_continuity_opp | -0.0165 | 0.1033 | no (not applied) |
+| lineup | backup_gk_opp | +0.0367 | 0.0479 | no (not applied) |
 
 ## Feature definitions
 
