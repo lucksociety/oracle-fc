@@ -1,0 +1,785 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-04",
+ "input_fingerprint": "548474ede193f03ccf937fb6fd2edaee48baf732ac7e4b6a4dad80130ef58f89",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-07T06:40:59+00:00",
+ "fixture": {
+  "event_id": "POLY-1511729",
+  "home_name": "Brighton & Hove Albion FC",
+  "away_name": "Everton FC",
+  "competition": "Premier League",
+  "subcategory": "epl",
+  "kickoff_utc": "2026-12-13T14:00:00+00:00",
+  "kickoff_local": "2026-12-13 09:00 EST",
+  "home_matched": "Brighton",
+  "away_matched": "Everton",
+  "match_methods": {
+   "home": {
+    "source": "Brighton & Hove Albion FC",
+    "matched": "Brighton",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "Everton FC",
+    "matched": "Everton",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.5433145003852135,
+  "p_draw": 0.2469579757670035,
+  "p_away": 0.20972752384778315,
+  "xg_home": 1.7871112552562987,
+  "xg_away": 1.0452029374368128,
+  "xg_total": 2.8323141926931115,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.1192721469181049
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.1192721469181049
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10189994218194574
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.10023535433438098
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.09371503284561648
+   },
+   {
+    "home": 0,
+    "away": 0,
+    "p": 0.06029034993416241
+   }
+  ],
+  "btts": 0.5560780746876433,
+  "totals_over": {
+   "over_0.5": 0.9397096500658377,
+   "over_1.5": 0.7837219064595872,
+   "over_2.5": 0.540517668497701,
+   "over_3.5": 0.31518047722587483,
+   "over_4.5": 0.1538491493520995,
+   "over_5.5": 0.06501569492198522,
+   "over_6.5": 0.023684471295595498
+  },
+  "total_buckets": {
+   "0-1": 0.21627809354041305,
+   "2": 0.24320423796188606,
+   "3": 0.22533719127182625,
+   "4": 0.16133132787377524,
+   "5+": 0.1538491493520995
+  },
+  "clean_sheet_home": 0.34464833443720794,
+  "clean_sheet_away": 0.1595639408093113,
+  "home_goal_dist": [
+   0.1595639408093113,
+   0.3030462324883994,
+   0.2740845230710753,
+   0.16102862402319987,
+   0.06974997758807683,
+   0.023828273708947578,
+   0.006700315367656738,
+   0.0019981129433331497
+  ],
+  "away_goal_dist": [
+   0.34464833443720794,
+   0.3754102445569816,
+   0.19453510912225036,
+   0.06538654043743071,
+   0.016228689168079753,
+   0.0031907152725813522,
+   0.0005188280234614317,
+   8.153898200706282e-05
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -1,
+    3
+   ]
+  },
+  "score_grid": [
+   [
+    0.06029,
+    0.055752,
+    0.030217,
+    0.010182,
+    0.002531,
+    0.000498,
+    8.1e-05
+   ],
+   [
+    0.100235,
+    0.119272,
+    0.057975,
+    0.019557,
+    0.004868,
+    0.000958,
+    0.000156
+   ],
+   [
+    0.093715,
+    0.1019,
+    0.055098,
+    0.017875,
+    0.004454,
+    0.000878,
+    0.000143
+   ],
+   [
+    0.055281,
+    0.060181,
+    0.031293,
+    0.011016,
+    0.00264,
+    0.000521,
+    8.5e-05
+   ],
+   [
+    0.023964,
+    0.026119,
+    0.013598,
+    0.004603,
+    0.001197,
+    0.000227,
+    3.7e-05
+   ],
+   [
+    0.008181,
+    0.008927,
+    0.004653,
+    0.001577,
+    0.000394,
+    8.1e-05,
+    1.3e-05
+   ],
+   [
+    0.002298,
+    0.00251,
+    0.00131,
+    0.000444,
+    0.000111,
+    2.2e-05,
+    4e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.54071,
+  "p_draw": 0.24923,
+  "p_away": 0.21006000000000002,
+  "se": [
+   0.0011143219819693048,
+   0.0009672497275781471,
+   0.000910864414718239
+  ],
+  "max_abs_dev_vs_exact": 0.0026045003852134263,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.3794663767305508,
+   2.2315770772381662
+  ],
+  "xg_away_80": [
+   0.768966462363089,
+   1.343716204009648
+  ],
+  "p_home_80": [
+   0.42867020723549537,
+   0.6589443381338226
+  ],
+  "p_draw_80": [
+   0.19878680058389564,
+   0.27893042266331225
+  ],
+  "p_away_80": [
+   0.13844741596578258,
+   0.3034895871171922
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.19070553241842336,
+   0.20713903892781288
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.5398316162131409,
+   "p_draw": 0.2594382119226345,
+   "p_away": 0.20073017186422448,
+   "xg_home": 1.5992729356297632,
+   "xg_away": 0.8746197217496294,
+   "weight": 0.0075
+  },
+  "elo": {
+   "p_home": 0.5307672670490823,
+   "p_draw": 0.23215606176373219,
+   "p_away": 0.2370766711871855,
+   "xg_home": 1.7913981741812939,
+   "xg_away": 1.1206415462399877,
+   "weight": 0.3716
+  },
+  "standard_dc": {
+   "p_home": 0.5448201710342014,
+   "p_draw": 0.27124487688566423,
+   "p_away": 0.18393495208013433,
+   "xg_home": 1.5301178413882852,
+   "xg_away": 0.7793655558067849,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.42419786185372793,
+   "p_draw": 0.25085247538504146,
+   "p_away": 0.32494966276123044,
+   "xg_home": 1.5119623496669923,
+   "xg_away": 1.2925519185111438,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.5443500196143578,
+   "p_draw": 0.24512351338184263,
+   "p_away": 0.21052646700379957,
+   "xg_home": 1.734360039109715,
+   "xg_away": 0.9903493455581274,
+   "weight": 0.6171
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Everton attack vs Brighton defence: rate multiplier \u00d70.72 for the away side.",
+   "effect": 0.3218
+  },
+  {
+   "text": "Home advantage (England, fitted from results): \u00d71.23 on Brighton's scoring rate.",
+   "effect": 0.2057
+  },
+  {
+   "text": "Independent results-only Elo: Brighton 1764 vs Everton 1665 (gap +99 before home advantage).",
+   "effect": 0.1488
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.5433145003852135,
+  "p_draw": 0.2469579757670035,
+  "p_away": 0.20972752384778315,
+  "xg_home": 1.7871112552562987,
+  "xg_away": 1.0452029374368128
+ },
+ "context": {
+  "fetched_at": "2026-12-07T06:40:59+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [
+   {
+    "name": "Fantasy Premier League availability",
+    "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+    "fetched_at": "2026-12-07T06:40:59+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Bart Verbruggen",
+      "pos": "G"
+     },
+     {
+      "name": "Pascal Gro\u00df",
+      "pos": "M"
+     },
+     {
+      "name": "Maxim De Cuyper",
+      "pos": "F"
+     },
+     {
+      "name": "Diego G\u00f3mez",
+      "pos": "F"
+     },
+     {
+      "name": "Luka Vu\u0161kovi\u0107",
+      "pos": "D"
+     },
+     {
+      "name": "Yasin Ayari",
+      "pos": "M"
+     },
+     {
+      "name": "Olivier Boscagli",
+      "pos": "D"
+     },
+     {
+      "name": "Chema Andr\u00e9s",
+      "pos": "M"
+     },
+     {
+      "name": "Charalampos Kostoulas",
+      "pos": "F"
+     },
+     {
+      "name": "Costinha",
+      "pos": "D"
+     },
+     {
+      "name": "Ferdi Kadioglu",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.007,
+    "mean_continuity": -1.598,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Jordan Pickford",
+      "pos": "G"
+     },
+     {
+      "name": "Kiernan Dewsbury-Hall",
+      "pos": "M"
+     },
+     {
+      "name": "James Garner",
+      "pos": "M"
+     },
+     {
+      "name": "Vitaliy Mykolenko",
+      "pos": "D"
+     },
+     {
+      "name": "Thierno Barry",
+      "pos": "F"
+     },
+     {
+      "name": "Jarrad Branthwaite",
+      "pos": "D"
+     },
+     {
+      "name": "Harrison Armstrong",
+      "pos": "M"
+     },
+     {
+      "name": "James Tarkowski",
+      "pos": "D"
+     },
+     {
+      "name": "Merlin R\u00f6hl",
+      "pos": "D"
+     },
+     {
+      "name": "Tyrique George",
+      "pos": "F"
+     },
+     {
+      "name": "Jake O'Brien",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.138,
+    "mean_continuity": -0.976,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Lewis Dunk",
+     "type": "injured",
+     "expected_return": "Unspecified injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-29T14:30:05.705898Z"
+    },
+    {
+     "player": "Mitoma Kaoru",
+     "type": "injured",
+     "expected_return": "Hamstring injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-24T18:30:10.661894Z"
+    },
+    {
+     "player": "Matt O'Riley",
+     "type": "injured",
+     "expected_return": "Ankle injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-27T16:00:05.751888Z"
+    },
+    {
+     "player": "Zadok Yohanna",
+     "type": "injured",
+     "expected_return": "Unspecified injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-09-10T13:00:08.617941Z"
+    },
+    {
+     "player": "Stefanos Tzimas",
+     "type": "doubtful",
+     "expected_return": "Lack of match fitness - 25% chance of playing",
+     "chance_of_playing": 25,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-23T12:01:23.432796Z"
+    },
+    {
+     "player": "Evan Ferguson",
+     "type": "injured",
+     "expected_return": "Ankle injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-23T12:01:23.448357Z"
+    },
+    {
+     "player": "Malick Yalcouy\u00e9",
+     "type": "injured",
+     "expected_return": "Unspecified injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-23T14:30:06.034940Z"
+    },
+    {
+     "player": "Jos\u00e9 Mar\u00eda Andr\u00e9s Baixauli",
+     "type": "suspended",
+     "expected_return": "Suspended until 20 Dec",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-05T19:30:06.458669Z"
+    }
+   ],
+   "away": [
+    {
+     "player": "Christian N\u00f8rgaard",
+     "type": "injured",
+     "expected_return": "Achilles injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-01T14:30:05.394959Z"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 11,
+    "n21": 3,
+    "last_match": "2026-12-02"
+   },
+   "away": {
+    "rest_days": 11,
+    "n21": 3,
+    "last_match": "2026-12-02"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 347.7
+  },
+  "venue": {
+   "name": "American Express Stadium",
+   "city": "Falmer, East Sussex",
+   "lat": 50.861579551,
+   "lon": -0.083642006
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 4.335,
+   "temp_c": 11.7,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=50.862&longitude=-0.084",
+   "fetched_at": "2026-12-07T06:40:59+00:00",
+   "lat": 50.861579551,
+   "lon": -0.083642006
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 0.88,
+    "d_p_draw_pp": 0.73,
+    "d_p_away_pp": -1.61,
+    "d_xg_home": -0.034,
+    "d_xg_away": -0.08
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0216,
+    "away_rate_mult": 1.0072,
+    "d_p_home_pp": 0.7,
+    "d_p_draw_pp": -0.36,
+    "d_p_away_pp": -0.33,
+    "d_xg_home": 0.037,
+    "d_xg_away": 0.008,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9751,
+    "away_rate_mult": 0.9628,
+    "d_p_home_pp": -0.12,
+    "d_p_draw_pp": 0.38,
+    "d_p_away_pp": -0.26,
+    "d_xg_home": -0.042,
+    "d_xg_away": -0.037,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 11.0,
+   "rest_a": 11.0,
+   "n21_h": 3.0,
+   "n21_a": 3.0,
+   "travel_km": 347.6771324768188,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 4.335,
+   "temp_c": 11.7
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9875,
+  "away_rate_mult": 0.9812,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.5427450799877758,
+  "p_draw": 0.24891218313367627,
+  "p_away": 0.20834273687854776,
+  "xg_home": 1.7656036734602627,
+  "xg_away": 1.0261913624718402,
+  "xg_total": 2.791795035932103,
+  "btts": 0.5479501479356591,
+  "totals_over": {
+   "over_0.5": 0.9371319261598478,
+   "over_1.5": 0.7768815176214189,
+   "over_2.5": 0.5307505652707731,
+   "over_3.5": 0.30605336584217696,
+   "over_4.5": 0.14755279041340144,
+   "over_5.5": 0.06155126874563197,
+   "over_6.5": 0.02212323124268672
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.12048434943144569
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.12048434943144569
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.1031975708644376
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10163966414206134
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.09528912486415404
+   },
+   {
+    "home": 0,
+    "away": 0,
+    "p": 0.06286807384015206
+   }
+  ],
+  "score_grid": [
+   [
+    0.062868,
+    0.057053,
+    0.030357,
+    0.010046,
+    0.002454,
+    0.000474,
+    7.6e-05
+   ],
+   [
+    0.103198,
+    0.120484,
+    0.057484,
+    0.019041,
+    0.004656,
+    0.0009,
+    0.000144
+   ],
+   [
+    0.095289,
+    0.10164,
+    0.053932,
+    0.017177,
+    0.004204,
+    0.000814,
+    0.00013
+   ],
+   [
+    0.055528,
+    0.059287,
+    0.030248,
+    0.010451,
+    0.002459,
+    0.000476,
+    7.6e-05
+   ],
+   [
+    0.023786,
+    0.025421,
+    0.012982,
+    0.004313,
+    0.001101,
+    0.000205,
+    3.3e-05
+   ],
+   [
+    0.008026,
+    0.008586,
+    0.004389,
+    0.001459,
+    0.000358,
+    7.2e-05,
+    1.1e-05
+   ],
+   [
+    0.002229,
+    0.002387,
+    0.001221,
+    0.000406,
+    0.0001,
+    1.9e-05,
+    3e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "MODERATE",
+  "p_max": 0.5433145003852135,
+  "entropy_nats": 1.0044211899764162,
+  "text": "Most likely result has P = 54.3%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9825, mean forecast 54.4%). Backtest RPS for E0: 0.2021; exact-score top-5 hit rate 46.0% (n=1260). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 1.004 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Brighton: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Everton: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Brighton 1\u20131 Everton is the single most probable scoreline at 11.9%: expected goals 1.79\u20131.05 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 54.3%/24.7%/21.0%.",
+ "resolved": {
+  "home_key": "England:Brighton",
+  "away_key": "England:Everton",
+  "div": "E0",
+  "home_div": "E0",
+  "away_div": "E0",
+  "country": "England"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Everton FC at Brighton & Hove Albion FC\nCompetition: Premier League\nDate: 2026-12-13 09:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-04\n\nPRIMARY FINAL SCORE PREDICTION\n\nBrighton & Hove Albion FC 1 \u2013 1 Everton FC\n(modal exact score, probability 11.9%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.79\nAway: 1.05\nExpected Total: 2.83\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 54.3%\nDraw: 24.7%\nAway Win: 21.0%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 11.9%\n2. 2\u20131: 10.2%\n3. 1\u20130: 10.0%\n4. 2\u20130: 9.4%\n5. 0\u20130: 6.0%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 21.6%\nTotal 2 goals: 24.3%\nTotal 3 goals: 22.5%\nTotal 4 goals: 16.1%\nTotal 5+ goals: 15.4%\n\nBoth Teams Score: 55.6%\nClean sheet Brighton & Hove Albion FC: 34.5% \u00b7 Clean sheet Everton FC: 16.0%\n\nMATCH INTELLIGENCE\n\n1. Everton attack vs Brighton defence: rate multiplier \u00d70.72 for the away side.\n2. Home advantage (England, fitted from results): \u00d71.23 on Brighton's scoring rate.\n3. Independent results-only Elo: Brighton 1764 vs Everton 1665 (gap +99 before home advantage).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 54.3%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9825, mean forecast 54.4%). Backtest RPS for E0: 0.2021; exact-score top-5 hit rate 46.0% (n=1260). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-11-29, n=41,813). Outcome-certainty tier: MODERATE (entropy 1.004 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Brighton & Hove Albion FC 1.38\u20132.23, xG Everton FC 0.77\u20131.34; P(home win) 42.9%\u201365.9%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0026 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nBrighton: INFERRED\n  Bart Verbruggen (G), Pascal Gro\u00df (M), Maxim De Cuyper (F), Diego G\u00f3mez (F), Luka Vu\u0161kovi\u0107 (D), Yasin Ayari (M), Olivier Boscagli (D), Chema Andr\u00e9s (M), Charalampos Kostoulas (F), Costinha (D), Ferdi Kadioglu (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.007 (log) \u00b7 continuity -1.60 \u00b7 P(backup GK) 0%\nEverton: INFERRED\n  Jordan Pickford (G), Kiernan Dewsbury-Hall (M), James Garner (M), Vitaliy Mykolenko (D), Thierno Barry (F), Jarrad Branthwaite (D), Harrison Armstrong (M), James Tarkowski (D), Merlin R\u00f6hl (D), Tyrique George (F), Jake O'Brien (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.138 (log) \u00b7 continuity -0.98 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- Brighton: Lewis Dunk \u2014 injured, Unspecified injury - Unknown return date, 0% chance of playing [FPL, 2026-11-29 09:30 EST]\n- Brighton: Mitoma Kaoru \u2014 injured, Hamstring injury - Unknown return date, 0% chance of playing [FPL, 2026-07-24 14:30 EDT]\n- Brighton: Matt O'Riley \u2014 injured, Ankle injury - Unknown return date, 0% chance of playing [FPL, 2026-11-27 11:00 EST]\n- Brighton: Zadok Yohanna \u2014 injured, Unspecified injury - Unknown return date, 0% chance of playing [FPL, 2026-09-10 09:00 EDT]\n- Brighton: Stefanos Tzimas \u2014 doubtful, Lack of match fitness - 25% chance of playing, 25% chance of playing [FPL, 2026-07-23 08:01 EDT]\n- Brighton: Evan Ferguson \u2014 injured, Ankle injury - Unknown return date, 0% chance of playing [FPL, 2026-07-23 08:01 EDT]\n- Brighton: Malick Yalcouy\u00e9 \u2014 injured, Unspecified injury - Unknown return date, 0% chance of playing [FPL, 2026-11-23 09:30 EST]\n- Brighton: Jos\u00e9 Mar\u00eda Andr\u00e9s Baixauli \u2014 suspended, Suspended until 20 Dec, 0% chance of playing [FPL, 2026-12-05 14:30 EST]\n- Everton: Christian N\u00f8rgaard \u2014 injured, Achilles injury - Unknown return date, 0% chance of playing [FPL, 2026-12-01 09:30 EST]\n\nWEATHER AT VENUE\n\nAmerican Express Stadium, Falmer, East Sussex: 11.7 \u00b0C, wind 4.3 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-07 01:40 EST]\n\nREST & TRAVEL\n\nBrighton: 11 days' rest, 3 matches in previous 21 days \u00b7 Everton: 11 days' rest, 3 in 21 days \u00b7 away travel 347.7 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 54.3% / 24.7% / 21.0%, xG 1.79\u20131.05\n- Understat xG component (validated, in ensemble): home +0.88 pp, draw +0.73 pp, away -1.61 pp; xG -0.034 / -0.080\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.70 pp, draw -0.36 pp, away -0.33 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -0.12 pp, draw +0.38 pp, away -0.26 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Brighton: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Everton: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nBrighton 1\u20131 Everton is the single most probable scoreline at 11.9%: expected goals 1.79\u20131.05 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 54.3%/24.7%/21.0%.\n",
+ "refresh_id": "ff39ee5d31db46f786598a22525e0219",
+ "frozen_at": "2026-12-07T06:40:59+00:00",
+ "sha256": "5968db7a785fc46f32827f2cb22618e755f0e71214b693ce6a3c6b2d3424a58e"
+}
