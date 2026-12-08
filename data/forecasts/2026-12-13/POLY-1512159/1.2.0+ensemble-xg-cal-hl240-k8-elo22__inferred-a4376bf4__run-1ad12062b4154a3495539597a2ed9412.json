@@ -1,0 +1,794 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-07",
+ "input_fingerprint": "f55b5d28876dfc7bae445bb8501d0bd51f1f15c5d38979016a58a46984c746de",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-08T13:50:46+00:00",
+ "fixture": {
+  "event_id": "POLY-1512159",
+  "home_name": "Coventry City FC",
+  "away_name": "Aston Villa FC",
+  "competition": "Premier League",
+  "subcategory": "epl",
+  "kickoff_utc": "2026-12-13T16:30:00+00:00",
+  "kickoff_local": "2026-12-13 11:30 EST",
+  "home_matched": "Coventry",
+  "away_matched": "Aston Villa",
+  "match_methods": {
+   "home": {
+    "source": "Coventry City FC",
+    "matched": "Coventry",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "Aston Villa FC",
+    "matched": "Aston Villa",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.3202591612239887,
+  "p_draw": 0.25232503353686814,
+  "p_away": 0.4274158052391433,
+  "xg_home": 1.4233371600413671,
+  "xg_away": 1.6624403561818553,
+  "xg_total": 3.0857775162232226,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11660159179082097
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11660159179082097
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.09230855112370503
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.07796497582314552
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.07173552189693977
+   },
+   {
+    "home": 2,
+    "away": 2,
+    "p": 0.06837852145774698
+   }
+  ],
+  "btts": 0.6300264868334416,
+  "totals_over": {
+   "over_0.5": 0.9527674935506504,
+   "over_1.5": 0.8219794929077541,
+   "over_2.5": 0.5984417790556327,
+   "over_3.5": 0.37289853384234845,
+   "over_4.5": 0.19614279334067647,
+   "over_5.5": 0.08986871142403464,
+   "over_6.5": 0.03559639841056187
+  },
+  "total_buckets": {
+   "0-1": 0.17802050709224604,
+   "2": 0.2235377138521214,
+   "3": 0.22554324521328417,
+   "4": 0.17675574050167198,
+   "5+": 0.19614279334067647
+  },
+  "clean_sheet_home": 0.18100978348658003,
+  "clean_sheet_away": 0.23619623612932805,
+  "home_goal_dist": [
+   0.23619623612932805,
+   0.3473222881873522,
+   0.24660127789018504,
+   0.1151820956184998,
+   0.04022019322746388,
+   0.011234919035805832,
+   0.0026149539211286236,
+   0.0006280359902366123
+  ],
+  "away_goal_dist": [
+   0.18100978348658003,
+   0.320476142606975,
+   0.2690750384007053,
+   0.1462644444087477,
+   0.058559681593460665,
+   0.018498723096827582,
+   0.0048119501797656275,
+   0.001304236226938216
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -2,
+    2
+   ]
+  },
+  "score_grid": [
+   [
+    0.047233,
+    0.071736,
+    0.062908,
+    0.034516,
+    0.013917,
+    0.004419,
+    0.001154
+   ],
+   [
+    0.059052,
+    0.116602,
+    0.092309,
+    0.0505,
+    0.020303,
+    0.006428,
+    0.001674
+   ],
+   [
+    0.044028,
+    0.077965,
+    0.068379,
+    0.035832,
+    0.014365,
+    0.004536,
+    0.001178
+   ],
+   [
+    0.020754,
+    0.03666,
+    0.030805,
+    0.017454,
+    0.006704,
+    0.002111,
+    0.000547
+   ],
+   [
+    0.0073,
+    0.012867,
+    0.010788,
+    0.005858,
+    0.002433,
+    0.000734,
+    0.00019
+   ],
+   [
+    0.002049,
+    0.003605,
+    0.003016,
+    0.001635,
+    0.000651,
+    0.000212,
+    5.3e-05
+   ],
+   [
+    0.000478,
+    0.00084,
+    0.000702,
+    0.00038,
+    0.000151,
+    4.7e-05,
+    1.3e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.319975,
+  "p_draw": 0.25266,
+  "p_away": 0.427365,
+  "se": [
+   0.0010430508122210539,
+   0.0009716556087421099,
+   0.00110617393924961
+  ],
+  "max_abs_dev_vs_exact": 0.0003349664631318583,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.1191768540326268,
+   1.7530558320963023
+  ],
+  "xg_away_80": [
+   1.2670482874642188,
+   2.0841689737885765
+  ],
+  "p_home_80": [
+   0.23862548709997597,
+   0.4317293955192402
+  ],
+  "p_draw_80": [
+   0.21675160680346314,
+   0.2700781044774244
+  ],
+  "p_away_80": [
+   0.31324296032168075,
+   0.5370698111768499
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.17792151235926965,
+   0.18469865379808828
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.3549342604517076,
+   "p_draw": 0.24446159621907523,
+   "p_away": 0.4006041433292172,
+   "xg_home": 1.5217688182331957,
+   "xg_away": 1.6279420641215703,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.26627846293704294,
+   "p_draw": 0.2417706764269142,
+   "p_away": 0.491950860636043,
+   "xg_home": 1.1677820765052735,
+   "xg_away": 1.673800851785525,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.41709516128568946,
+   "p_draw": 0.24973568051716183,
+   "p_away": 0.3331691581971487,
+   "xg_home": 1.6440154943994525,
+   "xg_away": 1.4502616166897568,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.42318689725155323,
+   "p_draw": 0.25126536733825877,
+   "p_away": 0.325547735410188,
+   "xg_home": 1.5066082110667536,
+   "xg_away": 1.2910040327499208,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.362674077050953,
+   "p_draw": 0.24432012738045486,
+   "p_away": 0.393005795568592,
+   "xg_home": 1.5390367982071642,
+   "xg_away": 1.6095235419127143,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Aston Villa attack vs Coventry defence: rate multiplier \u00d71.35 for the away side.",
+   "effect": 0.2988
+  },
+  {
+   "text": "Independent results-only Elo: Coventry 1573 vs Aston Villa 1742 (gap -169 before home advantage).",
+   "effect": 0.2542
+  },
+  {
+   "text": "Home advantage (England, fitted from results): \u00d71.23 on Coventry's scoring rate.",
+   "effect": 0.2041
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.3202591612239887,
+  "p_draw": 0.25232503353686814,
+  "p_away": 0.4274158052391433,
+  "xg_home": 1.4233371600413671,
+  "xg_away": 1.6624403561818553
+ },
+ "context": {
+  "fetched_at": "2026-12-08T13:50:46+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [
+   {
+    "name": "Fantasy Premier League availability",
+    "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+    "fetched_at": "2026-12-08T13:50:46+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Carl Rushworth",
+      "pos": "G"
+     },
+     {
+      "name": "Milan van Ewijk",
+      "pos": "D"
+     },
+     {
+      "name": "Ethan Pinnock",
+      "pos": "D"
+     },
+     {
+      "name": "Jack Rudoni",
+      "pos": "M"
+     },
+     {
+      "name": "Jay Dasilva",
+      "pos": "D"
+     },
+     {
+      "name": "Tatsuhiro Sakamoto",
+      "pos": "F"
+     },
+     {
+      "name": "Matt Grimes",
+      "pos": "M"
+     },
+     {
+      "name": "Stephen Mfuni",
+      "pos": "D"
+     },
+     {
+      "name": "Caleb Yirenkyi",
+      "pos": "M"
+     },
+     {
+      "name": "Brandon Thomas-Asante",
+      "pos": "F"
+     },
+     {
+      "name": "Bobby Thomas",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.281,
+    "mean_continuity": -0.108,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Zion Suzuki",
+      "pos": "G"
+     },
+     {
+      "name": "Boubacar Kamara",
+      "pos": "M"
+     },
+     {
+      "name": "Victor Nilsson Lindel\u00f6f",
+      "pos": "D"
+     },
+     {
+      "name": "Nicolas Jackson",
+      "pos": "F"
+     },
+     {
+      "name": "John McGinn",
+      "pos": "F"
+     },
+     {
+      "name": "Ian Maatsen",
+      "pos": "D"
+     },
+     {
+      "name": "Pau Torres",
+      "pos": "D"
+     },
+     {
+      "name": "Johan Manzambi",
+      "pos": "M"
+     },
+     {
+      "name": "Matty Cash",
+      "pos": "D"
+     },
+     {
+      "name": "Alysson Edward",
+      "pos": "F"
+     },
+     {
+      "name": "Emiliano Buend\u00eda",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.073,
+    "mean_continuity": -0.277,
+    "p_backup_gk": 0.25
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Oliver Dovin",
+     "type": "unavailable",
+     "expected_return": "not included in squad.",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-09-02T15:44:14.839336Z"
+    },
+    {
+     "player": "Luke Woolfenden",
+     "type": "injured",
+     "expected_return": "Knee injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-08-27T14:56:28.718566Z"
+    },
+    {
+     "player": "Aur\u00e8le Amenda",
+     "type": "injured",
+     "expected_return": "Calf injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-09-17T07:30:09.329041Z"
+    },
+    {
+     "player": "Josh Eccles",
+     "type": "injured",
+     "expected_return": "Ankle injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-09-10T18:30:08.877110Z"
+    },
+    {
+     "player": "Haji Wright",
+     "type": "injured",
+     "expected_return": "Lack of match fitness - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-08-14T22:00:07.214508Z"
+    },
+    {
+     "player": "Taiwo Awoniyi",
+     "type": "injured",
+     "expected_return": "Ankle injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-21T16:30:05.778377Z"
+    },
+    {
+     "player": "Caleb Yirenkyi",
+     "type": "doubtful",
+     "expected_return": "Unspecified injury - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-19T19:00:05.972580Z"
+    }
+   ],
+   "away": [
+    {
+     "player": "Tyrone Mings",
+     "type": "doubtful",
+     "expected_return": "Hamstring injury - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-06T10:00:05.141137Z"
+    },
+    {
+     "player": "Amadou Onana",
+     "type": "injured",
+     "expected_return": "Knee injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-23T12:01:23.352497Z"
+    },
+    {
+     "player": "Matteo Ruggeri",
+     "type": "injured",
+     "expected_return": "Hamstring injury - Expected back 13 Dec",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-10-10T18:00:10.750593Z"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 8,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "away": {
+    "rest_days": 8,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 27.2
+  },
+  "venue": {
+   "name": "Coventry Building Society Arena",
+   "city": "Coventry, West Midlands",
+   "lat": 52.448111389,
+   "lon": -1.495629251
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 5.85,
+   "temp_c": 8.3,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=52.448&longitude=-1.496",
+   "fetched_at": "2026-12-08T13:50:46+00:00",
+   "lat": 52.448111389,
+   "lon": -1.495629251
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 5.97,
+    "d_p_draw_pp": 0.24,
+    "d_p_away_pp": -6.21,
+    "d_xg_home": 0.231,
+    "d_xg_away": -0.037
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0034,
+    "away_rate_mult": 1.0011,
+    "d_p_home_pp": 0.08,
+    "d_p_draw_pp": -0.03,
+    "d_p_away_pp": -0.06,
+    "d_xg_home": 0.005,
+    "d_xg_away": 0.002,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9313,
+    "away_rate_mult": 1.0165,
+    "d_p_home_pp": -2.73,
+    "d_p_draw_pp": 0.04,
+    "d_p_away_pp": 2.69,
+    "d_xg_home": -0.095,
+    "d_xg_away": 0.027,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 8.0,
+   "rest_a": 8.0,
+   "n21_h": 3.0,
+   "n21_a": 3.0,
+   "travel_km": 27.217197969429055,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 5.85,
+   "temp_c": 8.3
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.965,
+  "away_rate_mult": 1.0082,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.3063373203620836,
+  "p_draw": 0.2527647448044986,
+  "p_away": 0.4408979348334179,
+  "xg_home": 1.3747903612772834,
+  "xg_away": 1.6754462427141896,
+  "xg_total": 3.050236603991473,
+  "btts": 0.6219670076513086,
+  "totals_over": {
+   "over_0.5": 0.9510345098636913,
+   "over_1.5": 0.8169879092132432,
+   "over_2.5": 0.5905974088934168,
+   "over_3.5": 0.3648295365113511,
+   "over_4.5": 0.19001608844151543,
+   "over_5.5": 0.08615000934726266,
+   "over_6.5": 0.03375038675213172
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11757826311349216
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11757826311349216
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.09384850483403051
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.07587905775163005
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.07497044542272824
+   },
+   {
+    "home": 2,
+    "away": 2,
+    "p": 0.06708832330477449
+   }
+  ],
+  "score_grid": [
+   [
+    0.048965,
+    0.07497,
+    0.066295,
+    0.036688,
+    0.014924,
+    0.004782,
+    0.001261
+   ],
+   [
+    0.059076,
+    0.117578,
+    0.093849,
+    0.051779,
+    0.020999,
+    0.006708,
+    0.001764
+   ],
+   [
+    0.042517,
+    0.075879,
+    0.067088,
+    0.03545,
+    0.014335,
+    0.004566,
+    0.001197
+   ],
+   [
+    0.019352,
+    0.034447,
+    0.029176,
+    0.016667,
+    0.006456,
+    0.002051,
+    0.000536
+   ],
+   [
+    0.006575,
+    0.011676,
+    0.009866,
+    0.0054,
+    0.002262,
+    0.000688,
+    0.00018
+   ],
+   [
+    0.001783,
+    0.00316,
+    0.002665,
+    0.001456,
+    0.000584,
+    0.000192,
+    4.8e-05
+   ],
+   [
+    0.000402,
+    0.000712,
+    0.000599,
+    0.000327,
+    0.000131,
+    4.1e-05,
+    1.1e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.4274158052391433,
+  "entropy_nats": 1.0754185222495831,
+  "text": "Most likely result has P = 42.7%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for E0: 0.2017; exact-score top-5 hit rate 46.3% (n=1270). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.075 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Coventry: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Aston Villa: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Coventry 1\u20131 Aston Villa is the single most probable scoreline at 11.7%: expected goals 1.42\u20131.66 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.040). Exact scores are inherently uncertain; the 1X2 split is 32.0%/25.2%/42.7%.",
+ "resolved": {
+  "home_key": "England:Coventry",
+  "away_key": "England:Aston Villa",
+  "div": "E0",
+  "home_div": "E0",
+  "away_div": "E0",
+  "country": "England"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Aston Villa FC at Coventry City FC\nCompetition: Premier League\nDate: 2026-12-13 11:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-07\n\nPRIMARY FINAL SCORE PREDICTION\n\nCoventry City FC 1 \u2013 1 Aston Villa FC\n(modal exact score, probability 11.7%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.42\nAway: 1.66\nExpected Total: 3.09\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 32.0%\nDraw: 25.2%\nAway Win: 42.7%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 11.7%\n2. 1\u20132: 9.2%\n3. 2\u20131: 7.8%\n4. 0\u20131: 7.2%\n5. 2\u20132: 6.8%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 17.8%\nTotal 2 goals: 22.4%\nTotal 3 goals: 22.6%\nTotal 4 goals: 17.7%\nTotal 5+ goals: 19.6%\n\nBoth Teams Score: 63.0%\nClean sheet Coventry City FC: 18.1% \u00b7 Clean sheet Aston Villa FC: 23.6%\n\nMATCH INTELLIGENCE\n\n1. Aston Villa attack vs Coventry defence: rate multiplier \u00d71.35 for the away side.\n2. Independent results-only Elo: Coventry 1573 vs Aston Villa 1742 (gap -169 before home advantage).\n3. Home advantage (England, fitted from results): \u00d71.23 on Coventry's scoring rate.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 42.7%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for E0: 0.2017; exact-score top-5 hit rate 46.3% (n=1270). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.075 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Coventry City FC 1.12\u20131.75, xG Aston Villa FC 1.27\u20132.08; P(home win) 23.9%\u201343.2%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0003 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nCoventry: INFERRED\n  Carl Rushworth (G), Milan van Ewijk (D), Ethan Pinnock (D), Jack Rudoni (M), Jay Dasilva (D), Tatsuhiro Sakamoto (F), Matt Grimes (M), Stephen Mfuni (D), Caleb Yirenkyi (M), Brandon Thomas-Asante (F), Bobby Thomas (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.281 (log) \u00b7 continuity -0.11 \u00b7 P(backup GK) 0%\nAston Villa: INFERRED\n  Zion Suzuki (G), Boubacar Kamara (M), Victor Nilsson Lindel\u00f6f (D), Nicolas Jackson (F), John McGinn (F), Ian Maatsen (D), Pau Torres (D), Johan Manzambi (M), Matty Cash (D), Alysson Edward (F), Emiliano Buend\u00eda (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.073 (log) \u00b7 continuity -0.28 \u00b7 P(backup GK) 25%\n\nKEY ABSENCES\n\n- Coventry: Oliver Dovin \u2014 unavailable, not included in squad., 0% chance of playing [FPL, 2026-09-02 11:44 EDT]\n- Coventry: Luke Woolfenden \u2014 injured, Knee injury - Unknown return date, 0% chance of playing [FPL, 2026-08-27 10:56 EDT]\n- Coventry: Aur\u00e8le Amenda \u2014 injured, Calf injury - Unknown return date, 0% chance of playing [FPL, 2026-09-17 03:30 EDT]\n- Coventry: Josh Eccles \u2014 injured, Ankle injury - Unknown return date, 0% chance of playing [FPL, 2026-09-10 14:30 EDT]\n- Coventry: Haji Wright \u2014 injured, Lack of match fitness - Unknown return date, 0% chance of playing [FPL, 2026-08-14 18:00 EDT]\n- Coventry: Taiwo Awoniyi \u2014 injured, Ankle injury - Unknown return date, 0% chance of playing [FPL, 2026-11-21 11:30 EST]\n- Coventry: Caleb Yirenkyi \u2014 doubtful, Unspecified injury - 75% chance of playing, 75% chance of playing [FPL, 2026-11-19 14:00 EST]\n- Aston Villa: Tyrone Mings \u2014 doubtful, Hamstring injury - 75% chance of playing, 75% chance of playing [FPL, 2026-12-06 05:00 EST]\n- Aston Villa: Amadou Onana \u2014 injured, Knee injury - Unknown return date, 0% chance of playing [FPL, 2026-07-23 08:01 EDT]\n- Aston Villa: Matteo Ruggeri \u2014 injured, Hamstring injury - Expected back 13 Dec, 0% chance of playing [FPL, 2026-10-10 14:00 EDT]\n\nWEATHER AT VENUE\n\nCoventry Building Society Arena, Coventry, West Midlands: 8.3 \u00b0C, wind 5.8 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-08 08:50 EST]\n\nREST & TRAVEL\n\nCoventry: 8 days' rest, 3 matches in previous 21 days \u00b7 Aston Villa: 8 days' rest, 3 in 21 days \u00b7 away travel 27.2 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 32.0% / 25.2% / 42.7%, xG 1.42\u20131.66\n- Understat xG component (validated, in ensemble): home +5.97 pp, draw +0.24 pp, away -6.21 pp; xG +0.231 / -0.037\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.08 pp, draw -0.03 pp, away -0.06 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -2.73 pp, draw +0.04 pp, away +2.69 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Coventry: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Aston Villa: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nCoventry 1\u20131 Aston Villa is the single most probable scoreline at 11.7%: expected goals 1.42\u20131.66 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.040). Exact scores are inherently uncertain; the 1X2 split is 32.0%/25.2%/42.7%.\n",
+ "refresh_id": "1ad12062b4154a3495539597a2ed9412",
+ "frozen_at": "2026-12-08T13:50:46+00:00",
+ "sha256": "2050d84e32dc75b14e5598a4b5a7c3c0aa1bff810611739238a27b3f90e97d28"
+}
