@@ -1,0 +1,812 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-07",
+ "input_fingerprint": "f55b5d28876dfc7bae445bb8501d0bd51f1f15c5d38979016a58a46984c746de",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-08T04:17:06+00:00",
+ "fixture": {
+  "event_id": "POLY-1506627",
+  "home_name": "Liverpool FC",
+  "away_name": "Leeds United FC",
+  "competition": "Premier League",
+  "subcategory": "epl",
+  "kickoff_utc": "2026-12-12T15:00:00+00:00",
+  "kickoff_local": "2026-12-12 10:00 EST",
+  "home_matched": "Liverpool",
+  "away_matched": "Leeds",
+  "match_methods": {
+   "home": {
+    "source": "Liverpool FC",
+    "matched": "Liverpool",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "Leeds United FC",
+    "matched": "Leeds",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.48852419445112444,
+  "p_draw": 0.25823165586244273,
+  "p_away": 0.25324414968643294,
+  "xg_home": 1.6744905064870812,
+  "xg_away": 1.1569883966788421,
+  "xg_total": 2.831478903165923,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.12440920678857431
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.12440920678857431
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09911735617230787
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.0931199382201979
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08162509301367968
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.06723286517474691
+   }
+  ],
+  "btts": 0.5749084227737336,
+  "totals_over": {
+   "over_0.5": 0.9395569115920926,
+   "over_1.5": 0.7840527602750816,
+   "over_2.5": 0.540427942338586,
+   "over_3.5": 0.3150361226921326,
+   "over_4.5": 0.15353860568627561,
+   "over_5.5": 0.06480313179709604,
+   "over_6.5": 0.023534876463676732
+  },
+  "total_buckets": {
+   "0-1": 0.21594723972491842,
+   "2": 0.24362481793649565,
+   "3": 0.22539181964645344,
+   "4": 0.16149751700585696,
+   "5+": 0.15353860568627561
+  },
+  "clean_sheet_home": 0.3062108531080059,
+  "clean_sheet_away": 0.1793238125261681,
+  "home_goal_dist": [
+   0.1793238125261681,
+   0.31859915001601946,
+   0.2691714588714015,
+   0.14766094539625402,
+   0.059752765281311265,
+   0.01908724007576836,
+   0.005022735586522496,
+   0.001381892246554885
+  ],
+  "away_goal_dist": [
+   0.3062108531080059,
+   0.3722197984848733,
+   0.21430773183614238,
+   0.07973875465986154,
+   0.02182654815551384,
+   0.004713166561665742,
+   0.0008381108861460035,
+   0.00014503630779132777
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -1,
+    3
+   ]
+  },
+  "score_grid": [
+   [
+    0.060443,
+    0.062384,
+    0.037591,
+    0.014044,
+    0.003855,
+    0.000833,
+    0.000148
+   ],
+   [
+    0.09312,
+    0.124409,
+    0.067233,
+    0.025131,
+    0.006902,
+    0.001492,
+    0.000265
+   ],
+   [
+    0.081625,
+    0.099117,
+    0.0596,
+    0.021409,
+    0.005882,
+    0.001273,
+    0.000226
+   ],
+   [
+    0.044998,
+    0.054669,
+    0.03159,
+    0.012306,
+    0.003249,
+    0.000703,
+    0.000125
+   ],
+   [
+    0.018242,
+    0.022174,
+    0.012819,
+    0.004798,
+    0.001374,
+    0.000286,
+    5.1e-05
+   ],
+   [
+    0.005828,
+    0.007088,
+    0.004099,
+    0.001535,
+    0.000422,
+    9.5e-05,
+    1.6e-05
+   ],
+   [
+    0.001533,
+    0.001865,
+    0.001079,
+    0.000404,
+    0.000111,
+    2.4e-05,
+    4e-06
+   ]
+  ],
+  "mass_check": 1.0000000000000002
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.491025,
+  "p_draw": 0.25701999999999997,
+  "p_away": 0.25195500000000004,
+  "se": [
+   0.0011178538575659163,
+   0.0009771405211124959,
+   0.0009707566069180267
+  ],
+  "max_abs_dev_vs_exact": 0.002500805548875551,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.2981143359308933,
+   2.0843128409387313
+  ],
+  "xg_away_80": [
+   0.8795769941547578,
+   1.4531587076092003
+  ],
+  "p_home_80": [
+   0.3814238680949243,
+   0.6034444390390088
+  ],
+  "p_draw_80": [
+   0.2156553918838993,
+   0.2824769174084467
+  ],
+  "p_away_80": [
+   0.17609185167091587,
+   0.34823293361193736
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.18773786356087727,
+   0.18632177748448403
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.47183210060943037,
+   "p_draw": 0.2673406763885906,
+   "p_away": 0.2608272230019791,
+   "xg_home": 1.5111937202951844,
+   "xg_away": 1.0591874185518912,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.5021673178360108,
+   "p_draw": 0.2387072887383769,
+   "p_away": 0.25912539342561214,
+   "xg_home": 1.711827794939136,
+   "xg_away": 1.16308856353182,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.4389451121423008,
+   "p_draw": 0.2973848593883197,
+   "p_away": 0.26367002846937937,
+   "xg_home": 1.293865502801114,
+   "xg_away": 0.9413237917446557,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.42318689725155323,
+   "p_draw": 0.25126536733825877,
+   "p_away": 0.325547735410188,
+   "xg_home": 1.5066082110667536,
+   "xg_away": 1.2910040327499208,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.4784539897129857,
+   "p_draw": 0.25651762960007507,
+   "p_away": 0.26502838068693935,
+   "xg_home": 1.6082543896445471,
+   "xg_away": 1.1374667647577092,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Home advantage (England, fitted from results): \u00d71.23 on Liverpool's scoring rate.",
+   "effect": 0.2041
+  },
+  {
+   "text": "Leeds attack vs Liverpool defence: rate multiplier \u00d70.88 for the away side.",
+   "effect": 0.131
+  },
+  {
+   "text": "Independent results-only Elo: Liverpool 1805 vs Leeds 1731 (gap +73 before home advantage).",
+   "effect": 0.1096
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.4885241944511243,
+  "p_draw": 0.2582316558624427,
+  "p_away": 0.2532441496864329,
+  "xg_home": 1.6744905064870812,
+  "xg_away": 1.1569883966788421
+ },
+ "context": {
+  "fetched_at": "2026-12-08T04:17:06+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [
+   {
+    "name": "Fantasy Premier League availability",
+    "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+    "fetched_at": "2026-12-08T04:17:07+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Alisson",
+      "pos": "G"
+     },
+     {
+      "name": "Virgil van Dijk",
+      "pos": "D"
+     },
+     {
+      "name": "Milo\u0161 Kerkez",
+      "pos": "D"
+     },
+     {
+      "name": "J\u00e9r\u00e9my Jacquet",
+      "pos": "D"
+     },
+     {
+      "name": "Florian Wirtz",
+      "pos": "M"
+     },
+     {
+      "name": "Alexander Isak",
+      "pos": "F"
+     },
+     {
+      "name": "Dominik Szoboszlai",
+      "pos": "M"
+     },
+     {
+      "name": "Ronald Araujo",
+      "pos": "D"
+     },
+     {
+      "name": "Rio Ngumoha",
+      "pos": "F"
+     },
+     {
+      "name": "V\u00edctor Mu\u00f1oz",
+      "pos": "F"
+     },
+     {
+      "name": "Trey Nyoni",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.074,
+    "mean_continuity": -1.951,
+    "p_backup_gk": 0.295
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "James Trafford",
+      "pos": "G"
+     },
+     {
+      "name": "Ethan Ampadu",
+      "pos": "M"
+     },
+     {
+      "name": "James Justin",
+      "pos": "D"
+     },
+     {
+      "name": "Dominic Calvert-Lewin",
+      "pos": "F"
+     },
+     {
+      "name": "Jayden Bogle",
+      "pos": "M"
+     },
+     {
+      "name": "Tarik Muharemovi\u0107",
+      "pos": "D"
+     },
+     {
+      "name": "Gabriel Gudmundsson",
+      "pos": "M"
+     },
+     {
+      "name": "Ao Tanaka",
+      "pos": "M"
+     },
+     {
+      "name": "Nico Elvedi",
+      "pos": "D"
+     },
+     {
+      "name": "Noah Okafor",
+      "pos": "M"
+     },
+     {
+      "name": "Anton Stach",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.02,
+    "mean_continuity": -1.342,
+    "p_backup_gk": 0.29
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Vitezslav Jaros",
+     "type": "injured",
+     "expected_return": "Knee injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-29T18:00:10.351066Z"
+    },
+    {
+     "player": "Jeremie Frimpong",
+     "type": "doubtful",
+     "expected_return": "Illness - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-05T12:30:05.588486Z"
+    },
+    {
+     "player": "Conor Bradley",
+     "type": "injured",
+     "expected_return": "Knee injury - Expected back 12 Dec",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-23T12:01:23.565711Z"
+    },
+    {
+     "player": "Giovanni Leoni",
+     "type": "injured",
+     "expected_return": "Knee injury - Expected back 12 Dec",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-23T12:01:23.596909Z"
+    },
+    {
+     "player": "Cody Gakpo",
+     "type": "injured",
+     "expected_return": "Calf injury - Expected back 12 Dec",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-22T16:30:05.520808Z"
+    },
+    {
+     "player": "Ryan Gravenberch",
+     "type": "injured",
+     "expected_return": "Foot injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-03T17:00:09.626695Z"
+    },
+    {
+     "player": "Alexis Mac Allister",
+     "type": "suspended",
+     "expected_return": "Suspended until 19 Dec",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-05T14:00:06.577452Z"
+    },
+    {
+     "player": "Hugo Ekitik\u00e9",
+     "type": "injured",
+     "expected_return": "Achilles injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-23T12:01:23.643771Z"
+    },
+    {
+     "player": "Bradley Barcola",
+     "type": "suspended",
+     "expected_return": "Suspended until 19 Dec",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-05T14:00:06.817305Z"
+    }
+   ],
+   "away": [
+    {
+     "player": "Noah Okafor",
+     "type": "doubtful",
+     "expected_return": "Knock - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-05T19:00:05.944794Z"
+    },
+    {
+     "player": "Daniel James",
+     "type": "injured",
+     "expected_return": "Hamstring injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-03T17:00:06.309217Z"
+    },
+    {
+     "player": "Mateo Joseph Fern\u00e1ndez-Regatillo",
+     "type": "injured",
+     "expected_return": "Knee injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-29T18:00:10.338170Z"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 7,
+    "n21": 4,
+    "last_match": "2026-12-05"
+   },
+   "away": {
+    "rest_days": 7,
+    "n21": 4,
+    "last_match": "2026-12-05"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 99.4
+  },
+  "venue": {
+   "name": "Anfield",
+   "city": "Liverpool",
+   "lat": 53.430827885,
+   "lon": -2.960852981
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 3.3,
+   "temp_c": 7.1,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=53.431&longitude=-2.961",
+   "fetched_at": "2026-12-08T04:17:07+00:00",
+   "lat": 53.430827885,
+   "lon": -2.960852981
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -1.46,
+    "d_p_draw_pp": 1.1,
+    "d_p_away_pp": 0.37,
+    "d_xg_home": -0.062,
+    "d_xg_away": -0.015
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0099,
+    "away_rate_mult": 1.0032,
+    "d_p_home_pp": 0.31,
+    "d_p_draw_pp": -0.15,
+    "d_p_away_pp": -0.16,
+    "d_xg_home": 0.016,
+    "d_xg_away": 0.004,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.964,
+    "away_rate_mult": 1.0044,
+    "d_p_home_pp": -1.55,
+    "d_p_draw_pp": 0.46,
+    "d_p_away_pp": 1.09,
+    "d_xg_home": -0.056,
+    "d_xg_away": 0.006,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 7.0,
+   "rest_a": 7.0,
+   "n21_h": 4.0,
+   "n21_a": 4.0,
+   "travel_km": 99.40756977712843,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 3.3,
+   "temp_c": 7.1
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9818,
+  "away_rate_mult": 1.0022,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.4807172570353721,
+  "p_draw": 0.2607172893221271,
+  "p_away": 0.2585654536425007,
+  "xg_home": 1.6456999841551028,
+  "xg_away": 1.159475523837985,
+  "xg_total": 2.805175507993088,
+  "btts": 0.5716521416997739,
+  "totals_over": {
+   "over_0.5": 0.9378631734212936,
+   "over_1.5": 0.779610185548141,
+   "over_2.5": 0.5340652509357992,
+   "over_3.5": 0.30911623958405376,
+   "over_4.5": 0.14945813938626673,
+   "over_5.5": 0.06256850177125331,
+   "over_6.5": 0.022530313312350392
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.125799249759651
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.125799249759651
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09840238764876087
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.09397198599679177
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08089958441728319
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.06816072229203433
+   }
+  ],
+  "score_grid": [
+   [
+    0.062137,
+    0.064281,
+    0.038846,
+    0.014564,
+    0.004014,
+    0.000872,
+    0.000156
+   ],
+   [
+    0.093972,
+    0.125799,
+    0.068161,
+    0.025559,
+    0.007046,
+    0.00153,
+    0.000274
+   ],
+   [
+    0.0809,
+    0.098402,
+    0.059305,
+    0.021364,
+    0.00589,
+    0.001279,
+    0.000229
+   ],
+   [
+    0.043822,
+    0.053314,
+    0.030868,
+    0.012055,
+    0.003193,
+    0.000694,
+    0.000124
+   ],
+   [
+    0.017465,
+    0.021252,
+    0.012306,
+    0.004617,
+    0.001326,
+    0.000277,
+    4.9e-05
+   ],
+   [
+    0.005488,
+    0.006679,
+    0.003868,
+    0.001452,
+    0.0004,
+    9.1e-05,
+    1.6e-05
+   ],
+   [
+    0.001421,
+    0.001729,
+    0.001002,
+    0.000376,
+    0.000104,
+    2.3e-05,
+    4e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.48852419445112444,
+  "entropy_nats": 1.0473874642588676,
+  "text": "Most likely result has P = 48.9%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for E0: 0.2017; exact-score top-5 hit rate 46.3% (n=1270). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.047 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Liverpool: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Leeds: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Liverpool 1\u20131 Leeds is the single most probable scoreline at 12.4%: expected goals 1.67\u20131.16 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.040). Exact scores are inherently uncertain; the 1X2 split is 48.9%/25.8%/25.3%.",
+ "resolved": {
+  "home_key": "England:Liverpool",
+  "away_key": "England:Leeds",
+  "div": "E0",
+  "home_div": "E0",
+  "away_div": "E0",
+  "country": "England"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Leeds United FC at Liverpool FC\nCompetition: Premier League\nDate: 2026-12-12 10:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-07\n\nPRIMARY FINAL SCORE PREDICTION\n\nLiverpool FC 1 \u2013 1 Leeds United FC\n(modal exact score, probability 12.4%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.67\nAway: 1.16\nExpected Total: 2.83\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 48.9%\nDraw: 25.8%\nAway Win: 25.3%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 12.4%\n2. 2\u20131: 9.9%\n3. 1\u20130: 9.3%\n4. 2\u20130: 8.2%\n5. 1\u20132: 6.7%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 21.6%\nTotal 2 goals: 24.4%\nTotal 3 goals: 22.5%\nTotal 4 goals: 16.1%\nTotal 5+ goals: 15.4%\n\nBoth Teams Score: 57.5%\nClean sheet Liverpool FC: 30.6% \u00b7 Clean sheet Leeds United FC: 17.9%\n\nMATCH INTELLIGENCE\n\n1. Home advantage (England, fitted from results): \u00d71.23 on Liverpool's scoring rate.\n2. Leeds attack vs Liverpool defence: rate multiplier \u00d70.88 for the away side.\n3. Independent results-only Elo: Liverpool 1805 vs Leeds 1731 (gap +73 before home advantage).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 48.9%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for E0: 0.2017; exact-score top-5 hit rate 46.3% (n=1270). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.047 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Liverpool FC 1.30\u20132.08, xG Leeds United FC 0.88\u20131.45; P(home win) 38.1%\u201360.3%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0025 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nLiverpool: INFERRED\n  Alisson (G), Virgil van Dijk (D), Milo\u0161 Kerkez (D), J\u00e9r\u00e9my Jacquet (D), Florian Wirtz (M), Alexander Isak (F), Dominik Szoboszlai (M), Ronald Araujo (D), Rio Ngumoha (F), V\u00edctor Mu\u00f1oz (F), Trey Nyoni (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.074 (log) \u00b7 continuity -1.95 \u00b7 P(backup GK) 30%\nLeeds: INFERRED\n  James Trafford (G), Ethan Ampadu (M), James Justin (D), Dominic Calvert-Lewin (F), Jayden Bogle (M), Tarik Muharemovi\u0107 (D), Gabriel Gudmundsson (M), Ao Tanaka (M), Nico Elvedi (D), Noah Okafor (M), Anton Stach (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.020 (log) \u00b7 continuity -1.34 \u00b7 P(backup GK) 29%\n\nKEY ABSENCES\n\n- Liverpool: Vitezslav Jaros \u2014 injured, Knee injury - Unknown return date, 0% chance of playing [FPL, 2026-07-29 14:00 EDT]\n- Liverpool: Jeremie Frimpong \u2014 doubtful, Illness - 75% chance of playing, 75% chance of playing [FPL, 2026-12-05 07:30 EST]\n- Liverpool: Conor Bradley \u2014 injured, Knee injury - Expected back 12 Dec, 0% chance of playing [FPL, 2026-07-23 08:01 EDT]\n- Liverpool: Giovanni Leoni \u2014 injured, Knee injury - Expected back 12 Dec, 0% chance of playing [FPL, 2026-07-23 08:01 EDT]\n- Liverpool: Cody Gakpo \u2014 injured, Calf injury - Expected back 12 Dec, 0% chance of playing [FPL, 2026-11-22 11:30 EST]\n- Liverpool: Ryan Gravenberch \u2014 injured, Foot injury - Unknown return date, 0% chance of playing [FPL, 2026-11-03 12:00 EST]\n- Liverpool: Alexis Mac Allister \u2014 suspended, Suspended until 19 Dec, 0% chance of playing [FPL, 2026-12-05 09:00 EST]\n- Liverpool: Hugo Ekitik\u00e9 \u2014 injured, Achilles injury - Unknown return date, 0% chance of playing [FPL, 2026-07-23 08:01 EDT]\n- Liverpool: Bradley Barcola \u2014 suspended, Suspended until 19 Dec, 0% chance of playing [FPL, 2026-12-05 09:00 EST]\n- Leeds: Noah Okafor \u2014 doubtful, Knock - 75% chance of playing, 75% chance of playing [FPL, 2026-12-05 14:00 EST]\n- Leeds: Daniel James \u2014 injured, Hamstring injury - Unknown return date, 0% chance of playing [FPL, 2026-12-03 12:00 EST]\n- Leeds: Mateo Joseph Fern\u00e1ndez-Regatillo \u2014 injured, Knee injury - Unknown return date, 0% chance of playing [FPL, 2026-07-29 14:00 EDT]\n\nWEATHER AT VENUE\n\nAnfield, Liverpool: 7.1 \u00b0C, wind 3.3 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-07 23:17 EST]\n\nREST & TRAVEL\n\nLiverpool: 7 days' rest, 4 matches in previous 21 days \u00b7 Leeds: 7 days' rest, 4 in 21 days \u00b7 away travel 99.4 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 48.9% / 25.8% / 25.3%, xG 1.67\u20131.16\n- Understat xG component (validated, in ensemble): home -1.46 pp, draw +1.10 pp, away +0.37 pp; xG -0.062 / -0.015\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.31 pp, draw -0.15 pp, away -0.16 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -1.55 pp, draw +0.46 pp, away +1.09 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Liverpool: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Leeds: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nLiverpool 1\u20131 Leeds is the single most probable scoreline at 12.4%: expected goals 1.67\u20131.16 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.040). Exact scores are inherently uncertain; the 1X2 split is 48.9%/25.8%/25.3%.\n",
+ "refresh_id": "8f3d3663519f4ecd9877dece5860fc56",
+ "frozen_at": "2026-12-08T04:17:07+00:00",
+ "sha256": "e9323b4511fc00dde7f1f9d20010fb428c50be00a8f50a97081c7d1cc866bcb5"
+}
