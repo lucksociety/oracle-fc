@@ -1,0 +1,830 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-07",
+ "input_fingerprint": "f55b5d28876dfc7bae445bb8501d0bd51f1f15c5d38979016a58a46984c746de",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-08T04:37:37+00:00",
+ "fixture": {
+  "event_id": "POLY-1513101",
+  "home_name": "Crystal Palace FC",
+  "away_name": "Manchester United FC",
+  "competition": "Premier League",
+  "subcategory": "epl",
+  "kickoff_utc": "2026-12-13T19:00:00+00:00",
+  "kickoff_local": "2026-12-13 14:00 EST",
+  "home_matched": "Crystal Palace",
+  "away_matched": "Man United",
+  "match_methods": {
+   "home": {
+    "source": "Crystal Palace FC",
+    "matched": "Crystal Palace",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "Manchester United FC",
+    "matched": "Man United",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.35659090325101195,
+  "p_draw": 0.2457202185351379,
+  "p_away": 0.3976888782138501,
+  "xg_home": 1.615898654708146,
+  "xg_away": 1.7061554378100012,
+  "xg_total": 3.3220540925181474,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.10710857339235266
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.10710857339235266
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.08628921726911735
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.08065061019897996
+   },
+   {
+    "home": 2,
+    "away": 2,
+    "p": 0.07286567520378777
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.05903161950214713
+   }
+  ],
+  "btts": 0.6696522087012498,
+  "totals_over": {
+   "over_0.5": 0.9608737511503447,
+   "over_1.5": 0.8479251536894672,
+   "over_2.5": 0.644513783942579,
+   "over_3.5": 0.4255489704985085,
+   "over_4.5": 0.24064672116002347,
+   "over_5.5": 0.11978846918419582,
+   "over_6.5": 0.052073447343395675
+  },
+  "total_buckets": {
+   "0-1": 0.15207484631053264,
+   "2": 0.20341136974688825,
+   "3": 0.21896481344407054,
+   "4": 0.18490224933848506,
+   "5+": 0.24064672116002347
+  },
+  "clean_sheet_home": 0.1740338160401763,
+  "clean_sheet_away": 0.19544022410822898,
+  "home_goal_dist": [
+   0.19544022410822898,
+   0.32416280707860856,
+   0.26127752122366243,
+   0.13927849778012175,
+   0.05574456981464031,
+   0.017910844327615517,
+   0.004808287197225061,
+   0.0013772484698973359
+  ],
+  "away_goal_dist": [
+   0.1740338160401763,
+   0.3141838200630595,
+   0.2703637827067405,
+   0.1512169528110031,
+   0.06254186323753116,
+   0.02050245409544527,
+   0.00556044908173595,
+   0.0015968619643081166
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    -2,
+    2
+   ]
+  },
+  "score_grid": [
+   [
+    0.039126,
+    0.059032,
+    0.051873,
+    0.028647,
+    0.01169,
+    0.003777,
+    0.00101
+   ],
+   [
+    0.053917,
+    0.107109,
+    0.086289,
+    0.048205,
+    0.019891,
+    0.006496,
+    0.001754
+   ],
+   [
+    0.04443,
+    0.080651,
+    0.072866,
+    0.03952,
+    0.016474,
+    0.005431,
+    0.001479
+   ],
+   [
+    0.023378,
+    0.042896,
+    0.037606,
+    0.022322,
+    0.009017,
+    0.002997,
+    0.000822
+   ],
+   [
+    0.009245,
+    0.017126,
+    0.015149,
+    0.008708,
+    0.003841,
+    0.001235,
+    0.000341
+   ],
+   [
+    0.002936,
+    0.005484,
+    0.004888,
+    0.002829,
+    0.001206,
+    0.000422,
+    0.000113
+   ],
+   [
+    0.00078,
+    0.001467,
+    0.001315,
+    0.000765,
+    0.000328,
+    0.000111,
+    3.2e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.35616000000000003,
+  "p_draw": 0.24696,
+  "p_away": 0.39688000000000007,
+  "se": [
+   0.0010707708774523148,
+   0.0009642892678029762,
+   0.0010939978647145523
+  ],
+  "max_abs_dev_vs_exact": 0.0012397814648621164,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.2481134530249545,
+   2.016823875210759
+  ],
+  "xg_away_80": [
+   1.3113062095201569,
+   2.1259835599126937
+  ],
+  "p_home_80": [
+   0.2648142418088509,
+   0.4784557461022547
+  ],
+  "p_draw_80": [
+   0.2083947010335665,
+   0.2600891264009906
+  ],
+  "p_away_80": [
+   0.2903666393049434,
+   0.5099742911287363
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.19026107535379344,
+   0.17932878622854612
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.3654777715438764,
+   "p_draw": 0.2390443852743963,
+   "p_away": 0.3954778431817273,
+   "xg_home": 1.6030953124534064,
+   "xg_away": 1.6740830494487768,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.3217589277657754,
+   "p_draw": 0.2501781581755362,
+   "p_away": 0.4280629140586885,
+   "xg_home": 1.28865181039676,
+   "xg_away": 1.5240319468490078,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.21870604713505515,
+   "p_draw": 0.2089578046430606,
+   "p_away": 0.5723361482218842,
+   "xg_home": 1.3469825020102122,
+   "xg_away": 2.243501555081346,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.42318689725155323,
+   "p_draw": 0.25126536733825877,
+   "p_away": 0.325547735410188,
+   "xg_home": 1.5066082110667536,
+   "xg_away": 1.2910040327499208,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.38622477090758983,
+   "p_draw": 0.22886951474697328,
+   "p_away": 0.38490571434543674,
+   "xg_home": 1.7638992107743665,
+   "xg_away": 1.760673583304448,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Man United attack vs Crystal Palace defence: rate multiplier \u00d71.39 for the away side.",
+   "effect": 0.3268
+  },
+  {
+   "text": "Home advantage (England, fitted from results): \u00d71.23 on Crystal Palace's scoring rate.",
+   "effect": 0.2042
+  },
+  {
+   "text": "Independent results-only Elo: Crystal Palace 1576 vs Man United 1683 (gap -107 before home advantage).",
+   "effect": 0.1605
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.35659090325101195,
+  "p_draw": 0.2457202185351379,
+  "p_away": 0.3976888782138501,
+  "xg_home": 1.615898654708146,
+  "xg_away": 1.7061554378100012
+ },
+ "context": {
+  "fetched_at": "2026-12-08T04:37:37+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [
+   {
+    "name": "Fantasy Premier League availability",
+    "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+    "fetched_at": "2026-12-08T04:37:37+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Dean Henderson",
+      "pos": "G"
+     },
+     {
+      "name": "Tyrick Mitchell",
+      "pos": "M"
+     },
+     {
+      "name": "Chris Richards",
+      "pos": "D"
+     },
+     {
+      "name": "Adam Wharton",
+      "pos": "M"
+     },
+     {
+      "name": "Daichi Kamada",
+      "pos": "M"
+     },
+     {
+      "name": "Y\u00e9remi Pino",
+      "pos": "M"
+     },
+     {
+      "name": "J\u00f8rgen Strand Larsen",
+      "pos": "F"
+     },
+     {
+      "name": "Axel Disasi",
+      "pos": "D"
+     },
+     {
+      "name": "Anan Khalaili",
+      "pos": "M"
+     },
+     {
+      "name": "Jaydee Canvot",
+      "pos": "D"
+     },
+     {
+      "name": "Quinten Timber",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.135,
+    "mean_continuity": -0.588,
+    "p_backup_gk": 0.3
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Senne Lammens",
+      "pos": "G"
+     },
+     {
+      "name": "Bruno Fernandes",
+      "pos": "M"
+     },
+     {
+      "name": "Harry Maguire",
+      "pos": "D"
+     },
+     {
+      "name": "Diogo Dalot",
+      "pos": "D"
+     },
+     {
+      "name": "Bryan Mbeumo",
+      "pos": "F"
+     },
+     {
+      "name": "Kobbie Mainoo",
+      "pos": "M"
+     },
+     {
+      "name": "Youri Tielemans",
+      "pos": "M"
+     },
+     {
+      "name": "Matheus Cunha",
+      "pos": "F"
+     },
+     {
+      "name": "Lisandro Mart\u00ednez",
+      "pos": "D"
+     },
+     {
+      "name": "Amad Diallo",
+      "pos": "F"
+     },
+     {
+      "name": "Luke Shaw",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.015,
+    "mean_continuity": -0.584,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Tyrick Mitchell",
+     "type": "doubtful",
+     "expected_return": "Unspecified injury - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-03T17:00:06.221627Z"
+    },
+    {
+     "player": "Chadi Riad Dnanou",
+     "type": "injured",
+     "expected_return": "Knee injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-08-22T18:00:07.352049Z"
+    },
+    {
+     "player": "Isma\u00efla Sarr",
+     "type": "injured",
+     "expected_return": "Groin injury - Expected back 13 Dec",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-10-27T10:30:09.385934Z"
+    },
+    {
+     "player": "Christantus Uche",
+     "type": "unavailable",
+     "expected_return": "has returned to Getafe CF",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-23T12:18:56.275922Z"
+    },
+    {
+     "player": "Takehiro Tomiyasu",
+     "type": "doubtful",
+     "expected_return": "Calf injury - 50% chance of playing",
+     "chance_of_playing": 50,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-09-21T13:30:09.030724Z"
+    }
+   ],
+   "away": [
+    {
+     "player": "Carlos Baleba",
+     "type": "injured",
+     "expected_return": "Hamstring injury - Expected back 1 Feb",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-03T22:00:07.995956Z"
+    },
+    {
+     "player": "Harry Maguire",
+     "type": "doubtful",
+     "expected_return": "Unspecified injury - 50% chance of playing",
+     "chance_of_playing": 50,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-05T19:00:06.023910Z"
+    },
+    {
+     "player": "Lisandro Mart\u00ednez",
+     "type": "doubtful",
+     "expected_return": "Unspecified injury - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-07T15:00:06.115927Z"
+    },
+    {
+     "player": "Leny Yoro",
+     "type": "injured",
+     "expected_return": "Hamstring injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-05T17:00:06.700257Z"
+    },
+    {
+     "player": "Luke Shaw",
+     "type": "doubtful",
+     "expected_return": "Unspecified injury - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-05T22:30:06.051830Z"
+    },
+    {
+     "player": "Marcus Rashford",
+     "type": "doubtful",
+     "expected_return": "Hip injury - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-10-20T20:00:09.925594Z"
+    },
+    {
+     "player": "Kobbie Mainoo",
+     "type": "doubtful",
+     "expected_return": "Illness - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-06T21:00:06.667965Z"
+    },
+    {
+     "player": "Manuel Ugarte Ribeiro",
+     "type": "injured",
+     "expected_return": "Knee injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-23T12:01:23.706702Z"
+    },
+    {
+     "player": "Benjamin Sesko",
+     "type": "injured",
+     "expected_return": "Shin injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-09-20T19:30:08.505755Z"
+    }
+   ]
+  },
+  "rest": {
+   "home": {
+    "rest_days": 8,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "away": {
+    "rest_days": 8,
+    "n21": 4,
+    "last_match": "2026-12-05"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 274.0
+  },
+  "venue": {
+   "name": "Selhurst Park",
+   "city": "London",
+   "lat": 51.398278578,
+   "lon": -0.085503459
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 4.55,
+   "temp_c": 10.1,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=51.398&longitude=-0.086",
+   "fetched_at": "2026-12-08T04:37:37+00:00",
+   "lat": 51.398278578,
+   "lon": -0.085503459
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 4.13,
+    "d_p_draw_pp": -1.31,
+    "d_p_away_pp": -2.82,
+    "d_xg_home": 0.302,
+    "d_xg_away": 0.15
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.019,
+    "away_rate_mult": 1.0061,
+    "d_p_home_pp": 0.51,
+    "d_p_draw_pp": -0.16,
+    "d_p_away_pp": -0.35,
+    "d_xg_home": 0.031,
+    "d_xg_away": 0.011,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9567,
+    "away_rate_mult": 1.0022,
+    "d_p_home_pp": -1.64,
+    "d_p_draw_pp": 0.19,
+    "d_p_away_pp": 1.45,
+    "d_xg_home": -0.068,
+    "d_xg_away": 0.003,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 8.0,
+   "rest_a": 8.0,
+   "n21_h": 3.0,
+   "n21_a": 4.0,
+   "travel_km": 273.979112680208,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 4.55,
+   "temp_c": 10.1
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9781,
+  "away_rate_mult": 1.0011,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.3482854653042717,
+  "p_draw": 0.2468112390252314,
+  "p_away": 0.4049032956704969,
+  "xg_home": 1.5811604121510903,
+  "xg_away": 1.707416217889103,
+  "xg_total": 3.2885766300401933,
+  "btts": 0.6639760754248427,
+  "totals_over": {
+   "over_0.5": 0.9595391015177159,
+   "over_1.5": 0.8439120668193634,
+   "over_2.5": 0.6377939461900651,
+   "over_3.5": 0.4181511355914753,
+   "over_4.5": 0.23455699088546156,
+   "over_5.5": 0.11576040339700322,
+   "over_6.5": 0.04987175365047335
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.10840275665883511
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.10840275665883511
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.08742505680528655
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.07984561997027964
+   },
+   {
+    "home": 2,
+    "away": 2,
+    "p": 0.07220408629621218
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.06109031227535799
+   }
+  ],
+  "score_grid": [
+   [
+    0.040461,
+    0.06109,
+    0.053748,
+    0.029733,
+    0.012159,
+    0.00394,
+    0.001057
+   ],
+   [
+    0.054537,
+    0.108403,
+    0.087425,
+    0.048916,
+    0.020225,
+    0.006622,
+    0.001793
+   ],
+   [
+    0.043967,
+    0.079846,
+    0.072204,
+    0.039216,
+    0.016378,
+    0.005412,
+    0.001478
+   ],
+   [
+    0.022639,
+    0.041552,
+    0.036455,
+    0.021665,
+    0.008767,
+    0.00292,
+    0.000804
+   ],
+   [
+    0.008763,
+    0.016235,
+    0.014369,
+    0.008268,
+    0.003653,
+    0.001177,
+    0.000326
+   ],
+   [
+    0.002725,
+    0.005089,
+    0.004537,
+    0.002628,
+    0.001122,
+    0.000394,
+    0.000105
+   ],
+   [
+    0.000709,
+    0.001333,
+    0.001195,
+    0.000696,
+    0.000299,
+    0.000101,
+    2.9e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.3976888782138501,
+  "entropy_nats": 1.0792910016217012,
+  "text": "Most likely result has P = 39.8%. In the out-of-sample backtest, favourites priced 0.33\u20130.40 won 38.1% \u00b1 0.5% (n=8660, mean forecast 37.8%). Backtest RPS for E0: 0.2017; exact-score top-5 hit rate 46.3% (n=1270). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.079 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Crystal Palace: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Man United: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Crystal Palace 1\u20131 Man United is the single most probable scoreline at 10.7%: expected goals 1.62\u20131.71 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.040). Exact scores are inherently uncertain; the 1X2 split is 35.7%/24.6%/39.8%.",
+ "resolved": {
+  "home_key": "England:Crystal Palace",
+  "away_key": "England:Man United",
+  "div": "E0",
+  "home_div": "E0",
+  "away_div": "E0",
+  "country": "England"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Manchester United FC at Crystal Palace FC\nCompetition: Premier League\nDate: 2026-12-13 14:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-07\n\nPRIMARY FINAL SCORE PREDICTION\n\nCrystal Palace FC 1 \u2013 1 Manchester United FC\n(modal exact score, probability 10.7%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.62\nAway: 1.71\nExpected Total: 3.32\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 35.7%\nDraw: 24.6%\nAway Win: 39.8%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 10.7%\n2. 1\u20132: 8.6%\n3. 2\u20131: 8.1%\n4. 2\u20132: 7.3%\n5. 0\u20131: 5.9%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 15.2%\nTotal 2 goals: 20.3%\nTotal 3 goals: 21.9%\nTotal 4 goals: 18.5%\nTotal 5+ goals: 24.1%\n\nBoth Teams Score: 67.0%\nClean sheet Crystal Palace FC: 17.4% \u00b7 Clean sheet Manchester United FC: 19.5%\n\nMATCH INTELLIGENCE\n\n1. Man United attack vs Crystal Palace defence: rate multiplier \u00d71.39 for the away side.\n2. Home advantage (England, fitted from results): \u00d71.23 on Crystal Palace's scoring rate.\n3. Independent results-only Elo: Crystal Palace 1576 vs Man United 1683 (gap -107 before home advantage).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 39.8%. In the out-of-sample backtest, favourites priced 0.33\u20130.40 won 38.1% \u00b1 0.5% (n=8660, mean forecast 37.8%). Backtest RPS for E0: 0.2017; exact-score top-5 hit rate 46.3% (n=1270). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.079 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Crystal Palace FC 1.25\u20132.02, xG Manchester United FC 1.31\u20132.13; P(home win) 26.5%\u201347.8%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0012 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nCrystal Palace: INFERRED\n  Dean Henderson (G), Tyrick Mitchell (M), Chris Richards (D), Adam Wharton (M), Daichi Kamada (M), Y\u00e9remi Pino (M), J\u00f8rgen Strand Larsen (F), Axel Disasi (D), Anan Khalaili (M), Jaydee Canvot (D), Quinten Timber (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.135 (log) \u00b7 continuity -0.59 \u00b7 P(backup GK) 30%\nMan United: INFERRED\n  Senne Lammens (G), Bruno Fernandes (M), Harry Maguire (D), Diogo Dalot (D), Bryan Mbeumo (F), Kobbie Mainoo (M), Youri Tielemans (M), Matheus Cunha (F), Lisandro Mart\u00ednez (D), Amad Diallo (F), Luke Shaw (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.015 (log) \u00b7 continuity -0.58 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- Crystal Palace: Tyrick Mitchell \u2014 doubtful, Unspecified injury - 75% chance of playing, 75% chance of playing [FPL, 2026-12-03 12:00 EST]\n- Crystal Palace: Chadi Riad Dnanou \u2014 injured, Knee injury - Unknown return date, 0% chance of playing [FPL, 2026-08-22 14:00 EDT]\n- Crystal Palace: Isma\u00efla Sarr \u2014 injured, Groin injury - Expected back 13 Dec, 0% chance of playing [FPL, 2026-10-27 06:30 EDT]\n- Crystal Palace: Christantus Uche \u2014 unavailable, has returned to Getafe CF, 0% chance of playing [FPL, 2026-07-23 08:18 EDT]\n- Crystal Palace: Takehiro Tomiyasu \u2014 doubtful, Calf injury - 50% chance of playing, 50% chance of playing [FPL, 2026-09-21 09:30 EDT]\n- Man United: Carlos Baleba \u2014 injured, Hamstring injury - Expected back 1 Feb, 0% chance of playing [FPL, 2026-11-03 17:00 EST]\n- Man United: Harry Maguire \u2014 doubtful, Unspecified injury - 50% chance of playing, 50% chance of playing [FPL, 2026-12-05 14:00 EST]\n- Man United: Lisandro Mart\u00ednez \u2014 doubtful, Unspecified injury - 75% chance of playing, 75% chance of playing [FPL, 2026-12-07 10:00 EST]\n- Man United: Leny Yoro \u2014 injured, Hamstring injury - Unknown return date, 0% chance of playing [FPL, 2026-12-05 12:00 EST]\n- Man United: Luke Shaw \u2014 doubtful, Unspecified injury - 75% chance of playing, 75% chance of playing [FPL, 2026-12-05 17:30 EST]\n- Man United: Marcus Rashford \u2014 doubtful, Hip injury - 75% chance of playing, 75% chance of playing [FPL, 2026-10-20 16:00 EDT]\n- Man United: Kobbie Mainoo \u2014 doubtful, Illness - 75% chance of playing, 75% chance of playing [FPL, 2026-12-06 16:00 EST]\n- Man United: Manuel Ugarte Ribeiro \u2014 injured, Knee injury - Unknown return date, 0% chance of playing [FPL, 2026-07-23 08:01 EDT]\n- Man United: Benjamin Sesko \u2014 injured, Shin injury - Unknown return date, 0% chance of playing [FPL, 2026-09-20 15:30 EDT]\n\nWEATHER AT VENUE\n\nSelhurst Park, London: 10.1 \u00b0C, wind 4.5 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-07 23:37 EST]\n\nREST & TRAVEL\n\nCrystal Palace: 8 days' rest, 3 matches in previous 21 days \u00b7 Man United: 8 days' rest, 4 in 21 days \u00b7 away travel 274.0 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 35.7% / 24.6% / 39.8%, xG 1.62\u20131.71\n- Understat xG component (validated, in ensemble): home +4.13 pp, draw -1.31 pp, away -2.82 pp; xG +0.302 / +0.150\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.51 pp, draw -0.16 pp, away -0.35 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -1.64 pp, draw +0.19 pp, away +1.45 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Crystal Palace: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Man United: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nCrystal Palace 1\u20131 Man United is the single most probable scoreline at 10.7%: expected goals 1.62\u20131.71 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.040). Exact scores are inherently uncertain; the 1X2 split is 35.7%/24.6%/39.8%.\n",
+ "refresh_id": "6701c508a4d94cfaaed9d8612c4be7c0",
+ "frozen_at": "2026-12-08T04:37:37+00:00",
+ "sha256": "e07074d0848f368a728eca9c4ed968d332160e7cbb0e6a1b571748e82d5473be"
+}
