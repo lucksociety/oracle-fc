@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-07",
+ "input_fingerprint": "735f75436d4361da58e179fde6150cd0c78e996c3d7312a952acb07f7d146639",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-09T12:10:18+00:00",
+ "fixture": {
+  "event_id": "POLY-1507925",
+  "home_name": "Stade Brestois 29",
+  "away_name": "ES Troyes AC",
+  "competition": "Ligue 1",
+  "subcategory": "fl1",
+  "kickoff_utc": "2026-12-12T19:45:00+00:00",
+  "kickoff_local": "2026-12-12 14:45 EST",
+  "home_matched": "Brest",
+  "away_matched": "Troyes",
+  "match_methods": {
+   "home": {
+    "source": "Stade Brestois 29",
+    "matched": "Brest",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "ES Troyes AC",
+    "matched": "Troyes",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.5412093761074013,
+  "p_draw": 0.24017085056227225,
+  "p_away": 0.21861977333032656,
+  "xg_home": 1.8597590897970788,
+  "xg_away": 1.1231169365000933,
+  "xg_total": 2.982876026297172,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11449755113286197
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11449755113286197
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10171369597559744
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.08880766924308775
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08708187797584883
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.06264473939715846
+   }
+  ],
+  "btts": 0.5850762037822117,
+  "totals_over": {
+   "over_0.5": 0.9483635641558001,
+   "over_1.5": 0.8081639825360832,
+   "over_2.5": 0.5762216836918824,
+   "over_3.5": 0.34934083630855645,
+   "over_4.5": 0.17797098988531307,
+   "over_5.5": 0.07858937925913294,
+   "over_6.5": 0.029938191323215874
+  },
+  "total_buckets": {
+   "0-1": 0.19183601746391662,
+   "2": 0.23194229884420103,
+   "3": 0.22688084738332592,
+   "4": 0.17136984642324338,
+   "5+": 0.17797098988531307
+  },
+  "clean_sheet_home": 0.31824025174513837,
+  "clean_sheet_away": 0.14831998031684984,
+  "home_goal_dist": [
+   0.14831998031684984,
+   0.2929102174705925,
+   0.2756483837114786,
+   0.16877620048472733,
+   0.07637258041346295,
+   0.027330461399457023,
+   0.00807209991268139,
+   0.0025700762907504096
+  ],
+  "away_goal_dist": [
+   0.31824025174513837,
+   0.37282306652216296,
+   0.2081116262234054,
+   0.0754381328056797,
+   0.020210496639270686,
+   0.004292499759308267,
+   0.0007543876980452092,
+   0.00012953860698941859
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -1,
+    3
+   ]
+  },
+  "score_grid": [
+   [
+    0.051636,
+    0.051392,
+    0.030363,
+    0.011134,
+    0.003015,
+    0.000646,
+    0.000114
+   ],
+   [
+    0.088808,
+    0.114498,
+    0.060165,
+    0.021981,
+    0.005931,
+    0.001266,
+    0.000223
+   ],
+   [
+    0.087082,
+    0.101714,
+    0.059179,
+    0.020686,
+    0.005561,
+    0.001183,
+    0.000208
+   ],
+   [
+    0.053867,
+    0.062645,
+    0.034861,
+    0.013155,
+    0.003384,
+    0.000717,
+    0.000126
+   ],
+   [
+    0.02455,
+    0.028424,
+    0.015749,
+    0.005685,
+    0.001579,
+    0.00032,
+    5.6e-05
+   ],
+   [
+    0.008834,
+    0.010183,
+    0.005617,
+    0.002019,
+    0.000536,
+    0.000117,
+    2e-05
+   ],
+   [
+    0.002623,
+    0.003009,
+    0.001653,
+    0.000591,
+    0.000156,
+    3.3e-05,
+    6e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.5423399999999999,
+  "p_draw": 0.2389,
+  "p_away": 0.21875999999999998,
+  "se": [
+   0.0011140182323463113,
+   0.0009534851598215884,
+   0.0009244026784902779
+  ],
+  "max_abs_dev_vs_exact": 0.0012708505622722466,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.413907201198582,
+   2.3481722218290995
+  ],
+  "xg_away_80": [
+   0.8406629767448388,
+   1.426417832916258
+  ],
+  "p_home_80": [
+   0.41834981539018384,
+   0.6597248207568371
+  ],
+  "p_draw_80": [
+   0.19202473735619002,
+   0.272844972196687
+  ],
+  "p_away_80": [
+   0.14320171807527343,
+   0.3121063881141055
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.20112014150884902,
+   0.19622210371968274
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.5265401998383632,
+   "p_draw": 0.24408099156198904,
+   "p_away": 0.22937880859964777,
+   "xg_home": 1.7533333882776614,
+   "xg_away": 1.0824029553858754,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.5928469233008067,
+   "p_draw": 0.21678915859787853,
+   "p_away": 0.19036391810131484,
+   "xg_home": 1.946887617280879,
+   "xg_away": 1.0062230243539945,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.5200410731922924,
+   "p_draw": 0.24378587383464054,
+   "p_away": 0.23617305297306704,
+   "xg_home": 1.7956837185090122,
+   "xg_away": 1.1452594138193024,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.43938411952789114,
+   "p_draw": 0.2452116656804545,
+   "p_away": 0.3154042147916544,
+   "xg_home": 1.5881292593143779,
+   "xg_away": 1.3097184873447687,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.5035877357709493,
+   "p_draw": 0.2437772968669593,
+   "p_away": 0.25263496736209134,
+   "xg_home": 1.7487012553342554,
+   "xg_away": 1.177155366443931,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Independent results-only Elo: Brest 1621 vs Troyes 1458 (gap +163 before home advantage).",
+   "effect": 0.2443
+  },
+  {
+   "text": "Brest attack vs Troyes defence: time-weighted strength gap multiplies Brest's scoring rate by \u00d71.26 relative to an average pairing (from 31/30 decay-weighted matches).",
+   "effect": 0.2277
+  },
+  {
+   "text": "Context \u2014 Understat xG component (validated, in ensemble): home win -5.6 pp, draw +1.8 pp, away win +3.8 pp (xG -0.12 / +0.11).",
+   "effect": 0.1692
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.5412093761074013,
+  "p_draw": 0.24017085056227225,
+  "p_away": 0.21861977333032656,
+  "xg_home": 1.8597590897970788,
+  "xg_away": 1.1231169365000933
+ },
+ "context": {
+  "fetched_at": "2026-12-09T12:10:18+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Egil Selvik",
+      "pos": "G"
+     },
+     {
+      "name": "Ludovic Ajorque",
+      "pos": "F"
+     },
+     {
+      "name": "Joris Chotard",
+      "pos": "M"
+     },
+     {
+      "name": "Bradley Locko",
+      "pos": "D"
+     },
+     {
+      "name": "Hugo Magnetti",
+      "pos": "M"
+     },
+     {
+      "name": "Gautier Lloris",
+      "pos": "D"
+     },
+     {
+      "name": "Lucas Tousart",
+      "pos": "D"
+     },
+     {
+      "name": "Path\u00e9 Mboup",
+      "pos": "F"
+     },
+     {
+      "name": "Kamory Doumbia",
+      "pos": "M"
+     },
+     {
+      "name": "Kenny Lala",
+      "pos": "D"
+     },
+     {
+      "name": "Mama Bald\u00e9",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.033,
+    "mean_continuity": -1.341,
+    "p_backup_gk": 0.3
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Hillel Konat\u00e9",
+      "pos": "G"
+     },
+     {
+      "name": "Adrien Monfray",
+      "pos": "D"
+     },
+     {
+      "name": "Antoine Mille",
+      "pos": "M"
+     },
+     {
+      "name": "Mouhamed Diop",
+      "pos": "M"
+     },
+     {
+      "name": "Dermane Karim",
+      "pos": "M"
+     },
+     {
+      "name": "Lucas Maronnier",
+      "pos": "D"
+     },
+     {
+      "name": "Merwan Ifnaou",
+      "pos": "F"
+     },
+     {
+      "name": "Michel Diaz",
+      "pos": "D"
+     },
+     {
+      "name": "Kandet Diawara",
+      "pos": "F"
+     },
+     {
+      "name": "Renaud Ripart",
+      "pos": "F"
+     },
+     {
+      "name": "Anis Ouzenadji",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.042,
+    "mean_continuity": -0.651,
+    "p_backup_gk": 0.265
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 6,
+    "n21": 3,
+    "last_match": "2026-12-06"
+   },
+   "away": {
+    "rest_days": 6,
+    "n21": 2,
+    "last_match": "2026-12-06"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 632.3
+  },
+  "venue": {
+   "name": "Stade Francis-Le Bl\u00e9",
+   "city": "Brest",
+   "lat": 48.402881677,
+   "lon": -4.461457729
+  },
+  "weather": {
+   "precip_mm_2h": 0.1,
+   "wind_ms": 5.869999999999999,
+   "temp_c": 11.6,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=48.403&longitude=-4.461",
+   "fetched_at": "2026-12-09T12:10:19+00:00",
+   "lat": 48.402881677,
+   "lon": -4.461457729
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -5.64,
+    "d_p_draw_pp": 1.82,
+    "d_p_away_pp": 3.82,
+    "d_xg_home": -0.123,
+    "d_xg_away": 0.107
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0288,
+    "away_rate_mult": 1.0092,
+    "d_p_home_pp": 0.95,
+    "d_p_draw_pp": -0.47,
+    "d_p_away_pp": -0.48,
+    "d_xg_home": 0.051,
+    "d_xg_away": 0.01,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0023,
+    "away_rate_mult": 1.0023,
+    "d_p_home_pp": 0.04,
+    "d_p_draw_pp": -0.04,
+    "d_p_away_pp": -0.0,
+    "d_xg_home": 0.004,
+    "d_xg_away": 0.003,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9781,
+    "away_rate_mult": 1.03,
+    "d_p_home_pp": -1.68,
+    "d_p_draw_pp": 0.34,
+    "d_p_away_pp": 1.34,
+    "d_xg_home": -0.038,
+    "d_xg_away": 0.034,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 6.0,
+   "rest_a": 6.0,
+   "n21_h": 3.0,
+   "n21_a": 2.0,
+   "travel_km": 632.2557745518989,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.1,
+   "wind_ms": 5.869999999999999,
+   "temp_c": 11.6
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.989,
+  "away_rate_mult": 1.0149,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.5328200550642539,
+  "p_draw": 0.2420232263281118,
+  "p_away": 0.22515671860763425,
+  "xg_home": 1.8404928805247402,
+  "xg_away": 1.1395173075083773,
+  "xg_total": 2.9800101880331176,
+  "btts": 0.5874548822655628,
+  "totals_over": {
+   "over_0.5": 0.9481821506426796,
+   "over_1.5": 0.8077094831869341,
+   "over_2.5": 0.5755261929447391,
+   "over_3.5": 0.3486990255594345,
+   "over_4.5": 0.17751020923420677,
+   "over_5.5": 0.07833908831894627,
+   "over_6.5": 0.02982131973919611
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11529868722619735
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11529868722619735
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10128970774106007
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.0881206039727204
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08547281314799106
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.061715852502818996
+   }
+  ],
+  "score_grid": [
+   [
+    0.051818,
+    0.052352,
+    0.031412,
+    0.011704,
+    0.003221,
+    0.000701,
+    0.000126
+   ],
+   [
+    0.088121,
+    0.115299,
+    0.061514,
+    0.022828,
+    0.006259,
+    0.001358,
+    0.000244
+   ],
+   [
+    0.085473,
+    0.10129,
+    0.059819,
+    0.021233,
+    0.005799,
+    0.001254,
+    0.000224
+   ],
+   [
+    0.05232,
+    0.061716,
+    0.034851,
+    0.013352,
+    0.003488,
+    0.000751,
+    0.000134
+   ],
+   [
+    0.023605,
+    0.027714,
+    0.015578,
+    0.005707,
+    0.001609,
+    0.000332,
+    5.9e-05
+   ],
+   [
+    0.008412,
+    0.00983,
+    0.0055,
+    0.002006,
+    0.000541,
+    0.00012,
+    2e-05
+   ],
+   [
+    0.002474,
+    0.002877,
+    0.001602,
+    0.000582,
+    0.000156,
+    3.3e-05,
+    6e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "MODERATE",
+  "p_max": 0.5412093761074013,
+  "entropy_nats": 1.0072499740445546,
+  "text": "Most likely result has P = 54.1%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9861, mean forecast 54.4%). Backtest RPS for F1: 0.2074; exact-score top-5 hit rate 45.3% (n=1026). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: MODERATE (entropy 1.007 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Brest: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Troyes: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Brest 1\u20131 Troyes is the single most probable scoreline at 11.4%: expected goals 1.86\u20131.12 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 54.1%/24.0%/21.9%.",
+ "resolved": {
+  "home_key": "France:Brest",
+  "away_key": "France:Troyes",
+  "div": "F1",
+  "home_div": "F1",
+  "away_div": "F1",
+  "country": "France"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: ES Troyes AC at Stade Brestois 29\nCompetition: Ligue 1\nDate: 2026-12-12 14:45 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-07\n\nPRIMARY FINAL SCORE PREDICTION\n\nStade Brestois 29 1 \u2013 1 ES Troyes AC\n(modal exact score, probability 11.4%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.86\nAway: 1.12\nExpected Total: 2.98\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 54.1%\nDraw: 24.0%\nAway Win: 21.9%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 11.4%\n2. 2\u20131: 10.2%\n3. 1\u20130: 8.9%\n4. 2\u20130: 8.7%\n5. 3\u20131: 6.3%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 19.2%\nTotal 2 goals: 23.2%\nTotal 3 goals: 22.7%\nTotal 4 goals: 17.1%\nTotal 5+ goals: 17.8%\n\nBoth Teams Score: 58.5%\nClean sheet Stade Brestois 29: 31.8% \u00b7 Clean sheet ES Troyes AC: 14.8%\n\nMATCH INTELLIGENCE\n\n1. Independent results-only Elo: Brest 1621 vs Troyes 1458 (gap +163 before home advantage).\n2. Brest attack vs Troyes defence: time-weighted strength gap multiplies Brest's scoring rate by \u00d71.26 relative to an average pairing (from 31/30 decay-weighted matches).\n3. Context \u2014 Understat xG component (validated, in ensemble): home win -5.6 pp, draw +1.8 pp, away win +3.8 pp (xG -0.12 / +0.11).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 54.1%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9861, mean forecast 54.4%). Backtest RPS for F1: 0.2074; exact-score top-5 hit rate 45.3% (n=1026). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: MODERATE (entropy 1.007 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Stade Brestois 29 1.41\u20132.35, xG ES Troyes AC 0.84\u20131.43; P(home win) 41.8%\u201366.0%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0013 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nBrest: INFERRED\n  Egil Selvik (G), Ludovic Ajorque (F), Joris Chotard (M), Bradley Locko (D), Hugo Magnetti (M), Gautier Lloris (D), Lucas Tousart (D), Path\u00e9 Mboup (F), Kamory Doumbia (M), Kenny Lala (D), Mama Bald\u00e9 (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.033 (log) \u00b7 continuity -1.34 \u00b7 P(backup GK) 30%\nTroyes: INFERRED\n  Hillel Konat\u00e9 (G), Adrien Monfray (D), Antoine Mille (M), Mouhamed Diop (M), Dermane Karim (M), Lucas Maronnier (D), Merwan Ifnaou (F), Michel Diaz (D), Kandet Diawara (F), Renaud Ripart (F), Anis Ouzenadji (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.042 (log) \u00b7 continuity -0.65 \u00b7 P(backup GK) 26%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nStade Francis-Le Bl\u00e9, Brest: 11.6 \u00b0C, wind 5.9 m/s, precipitation 0.1 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-09 07:10 EST]\n\nREST & TRAVEL\n\nBrest: 6 days' rest, 3 matches in previous 21 days \u00b7 Troyes: 6 days' rest, 2 in 21 days \u00b7 away travel 632.3 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 54.1% / 24.0% / 21.9%, xG 1.86\u20131.12\n- Understat xG component (validated, in ensemble): home -5.64 pp, draw +1.82 pp, away +3.82 pp; xG -0.123 / +0.107\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.95 pp, draw -0.47 pp, away -0.48 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.04 pp, draw -0.04 pp, away -0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -1.68 pp, draw +0.34 pp, away +1.34 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Brest: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Troyes: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nBrest 1\u20131 Troyes is the single most probable scoreline at 11.4%: expected goals 1.86\u20131.12 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 54.1%/24.0%/21.9%.\n",
+ "refresh_id": "79da92ebce51498592d3e821bf7d75f6",
+ "frozen_at": "2026-12-09T12:10:19+00:00",
+ "sha256": "3c26f7638f6a7dd539f682b63c54d08bb8727eff43d6cc0b4270f0954dfd1ad4"
+}

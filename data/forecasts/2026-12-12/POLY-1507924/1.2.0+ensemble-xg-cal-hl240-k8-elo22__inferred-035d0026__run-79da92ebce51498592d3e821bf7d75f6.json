@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-07",
+ "input_fingerprint": "735f75436d4361da58e179fde6150cd0c78e996c3d7312a952acb07f7d146639",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-09T12:10:17+00:00",
+ "fixture": {
+  "event_id": "POLY-1507924",
+  "home_name": "Angers SCO",
+  "away_name": "RC Strasbourg Alsace",
+  "competition": "Ligue 1",
+  "subcategory": "fl1",
+  "kickoff_utc": "2026-12-12T19:45:00+00:00",
+  "kickoff_local": "2026-12-12 14:45 EST",
+  "home_matched": "Angers",
+  "away_matched": "Strasbourg",
+  "match_methods": {
+   "home": {
+    "source": "Angers SCO",
+    "matched": "Angers",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "RC Strasbourg Alsace",
+    "matched": "Strasbourg",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.24824671302377466,
+  "p_draw": 0.24896463785793083,
+  "p_away": 0.5027886491182946,
+  "xg_home": 1.2004506568920519,
+  "xg_away": 1.7739941273531792,
+  "xg_total": 2.974444784245231,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11811602334982153
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11811602334982153
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.10001648664549158
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.08537543397851155
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.07933170770714197
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.06638494100878567
+   }
+  ],
+  "btts": 0.5978166746012553,
+  "totals_over": {
+   "over_0.5": 0.9477233096421602,
+   "over_1.5": 0.8063760866702265,
+   "over_2.5": 0.5739253879976747,
+   "over_3.5": 0.3475046115608165,
+   "over_4.5": 0.17682112816592543,
+   "over_5.5": 0.07809426719882705,
+   "over_6.5": 0.02975489538543596
+  },
+  "total_buckets": {
+   "0-1": 0.19362391332977358,
+   "2": 0.232450698672552,
+   "3": 0.22642077643685807,
+   "4": 0.1706834833948911,
+   "5+": 0.17682112816592543
+  },
+  "clean_sheet_home": 0.16176544011758273,
+  "clean_sheet_away": 0.292694575639002,
+  "home_goal_dist": [
+   0.292694575639002,
+   0.36964371055026984,
+   0.22118944853633837,
+   0.08550965017315489,
+   0.02431541197951383,
+   0.005455945060226481,
+   0.0010086200334152933,
+   0.00018263802807954322
+  ],
+  "away_goal_dist": [
+   0.16176544011758273,
+   0.3050136844745971,
+   0.2735718424933763,
+   0.15937167626672213,
+   0.06853280004072038,
+   0.023282965183407656,
+   0.0065215255336779215,
+   0.0019400658899158447
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    4
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -3,
+    1
+   ]
+  },
+  "score_grid": [
+   [
+    0.052277,
+    0.085375,
+    0.079332,
+    0.046438,
+    0.020006,
+    0.006798,
+    0.001903
+   ],
+   [
+    0.055972,
+    0.118116,
+    0.100016,
+    0.058582,
+    0.025252,
+    0.008585,
+    0.002405
+   ],
+   [
+    0.035003,
+    0.066385,
+    0.062451,
+    0.035155,
+    0.015162,
+    0.005157,
+    0.001445
+   ],
+   [
+    0.013581,
+    0.025771,
+    0.023299,
+    0.014225,
+    0.005896,
+    0.002007,
+    0.000563
+   ],
+   [
+    0.003873,
+    0.007353,
+    0.006651,
+    0.003902,
+    0.001754,
+    0.000574,
+    0.000161
+   ],
+   [
+    0.00087,
+    0.001652,
+    0.001495,
+    0.000878,
+    0.000379,
+    0.000134,
+    3.6e-05
+   ],
+   [
+    0.000161,
+    0.000306,
+    0.000277,
+    0.000162,
+    7e-05,
+    2.4e-05,
+    7e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.24916,
+  "p_draw": 0.24889,
+  "p_away": 0.50195,
+  "se": [
+   0.0009671589693530221,
+   0.0009668085847260563,
+   0.0011180254860690788
+  ],
+  "max_abs_dev_vs_exact": 0.0009132869762253359,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   0.8997725362981053,
+   1.5312681804278698
+  ],
+  "xg_away_80": [
+   1.351625910320612,
+   2.2245511471046635
+  ],
+  "p_home_80": [
+   0.1733165814946801,
+   0.3564045944266097
+  ],
+  "p_draw_80": [
+   0.20390177746250412,
+   0.27414575011960884
+  ],
+  "p_away_80": [
+   0.37947820060337123,
+   0.6168505407377265
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.21080554216690853,
+   0.18490897742227072
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.23393895182227445,
+   "p_draw": 0.2371130280836289,
+   "p_away": 0.5289480200940964,
+   "xg_home": 1.1505783351053638,
+   "xg_away": 1.831742000562147,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.26774898956148385,
+   "p_draw": 0.24374287686354235,
+   "p_away": 0.4885081335749739,
+   "xg_home": 1.1587971570778859,
+   "xg_away": 1.6511088940631526,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.17075100187653183,
+   "p_draw": 0.206986306538707,
+   "p_away": 0.6222626915847613,
+   "xg_home": 1.0742695886577127,
+   "xg_away": 2.1902540266464507,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.43938411952789114,
+   "p_draw": 0.2452116656804545,
+   "p_away": 0.3154042147916544,
+   "xg_home": 1.5881292593143779,
+   "xg_away": 1.3097184873447687,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.251883918943387,
+   "p_draw": 0.23987765073987052,
+   "p_away": 0.5082384303167425,
+   "xg_home": 1.2030080702450103,
+   "xg_away": 1.7934977904778335,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Strasbourg attack vs Angers defence: rate multiplier \u00d71.52 for the away side.",
+   "effect": 0.4166
+  },
+  {
+   "text": "Independent results-only Elo: Angers 1441 vs Strasbourg 1608 (gap -166 before home advantage).",
+   "effect": 0.2496
+  },
+  {
+   "text": "Angers attack vs Strasbourg defence: time-weighted strength gap multiplies Angers's scoring rate by \u00d70.82 relative to an average pairing (from 30/30 decay-weighted matches).",
+   "effect": 0.1936
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.24824671302377466,
+  "p_draw": 0.24896463785793083,
+  "p_away": 0.5027886491182946,
+  "xg_home": 1.2004506568920519,
+  "xg_away": 1.7739941273531792
+ },
+ "context": {
+  "fetched_at": "2026-12-09T12:10:17+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Anthony Lopes",
+      "pos": "G"
+     },
+     {
+      "name": "Branco van den Boomen",
+      "pos": "M"
+     },
+     {
+      "name": "Yassin Belkhdim",
+      "pos": "M"
+     },
+     {
+      "name": "Ousmane Camara",
+      "pos": "D"
+     },
+     {
+      "name": "Amine Sba\u00ef",
+      "pos": "F"
+     },
+     {
+      "name": "Joseph Kalulu",
+      "pos": "D"
+     },
+     {
+      "name": "Jordan Lefort",
+      "pos": "D"
+     },
+     {
+      "name": "Haris Belkebla",
+      "pos": "M"
+     },
+     {
+      "name": "Carlens Arcus",
+      "pos": "D"
+     },
+     {
+      "name": "Lilian Rao-Lisoa",
+      "pos": "D"
+     },
+     {
+      "name": "Prosper Peter",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.113,
+    "mean_continuity": -0.722,
+    "p_backup_gk": 0.25
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Filip J\u00f6rgensen",
+      "pos": "G"
+     },
+     {
+      "name": "Gessime Yassine",
+      "pos": "F"
+     },
+     {
+      "name": "Karim Coulibaly",
+      "pos": "D"
+     },
+     {
+      "name": "Samir El Mourabet",
+      "pos": "M"
+     },
+     {
+      "name": "Lucas H\u00f8gsberg",
+      "pos": "D"
+     },
+     {
+      "name": "Pape Demba Diop",
+      "pos": "M"
+     },
+     {
+      "name": "Oso",
+      "pos": "D"
+     },
+     {
+      "name": "Genesis Antwi",
+      "pos": "D"
+     },
+     {
+      "name": "Isma\u00ebl Doukour\u00e9",
+      "pos": "D"
+     },
+     {
+      "name": "Conrad Harder",
+      "pos": "F"
+     },
+     {
+      "name": "Giovanni Reyna",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.116,
+    "mean_continuity": -0.075,
+    "p_backup_gk": 0.295
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 7,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "away": {
+    "rest_days": 7,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 628.1
+  },
+  "venue": {
+   "name": "Stade Raymond Kopa",
+   "city": "Angers",
+   "lat": 47.460412695,
+   "lon": -0.530776978
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.5499999999999998,
+   "temp_c": 10.3,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=47.46&longitude=-0.531",
+   "fetched_at": "2026-12-09T12:10:18+00:00",
+   "lat": 47.460412695,
+   "lon": -0.530776978
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -0.96,
+    "d_p_draw_pp": -0.24,
+    "d_p_away_pp": 1.19,
+    "d_xg_home": 0.029,
+    "d_xg_away": 0.087
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0287,
+    "away_rate_mult": 1.0092,
+    "d_p_home_pp": 0.53,
+    "d_p_draw_pp": -0.15,
+    "d_p_away_pp": -0.38,
+    "d_xg_home": 0.033,
+    "d_xg_away": 0.016,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.962,
+    "away_rate_mult": 0.9854,
+    "d_p_home_pp": -0.63,
+    "d_p_draw_pp": 0.21,
+    "d_p_away_pp": 0.42,
+    "d_xg_home": -0.043,
+    "d_xg_away": -0.024,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 7.0,
+   "rest_a": 7.0,
+   "n21_h": 3.0,
+   "n21_a": 3.0,
+   "travel_km": 628.0600370934429,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.5499999999999998,
+   "temp_c": 10.3
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9808,
+  "away_rate_mult": 0.9927,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.24501471945951378,
+  "p_draw": 0.2500850648272014,
+  "p_away": 0.5049002157132848,
+  "xg_home": 1.1783741446229241,
+  "xg_away": 1.7616052811376437,
+  "xg_total": 2.939979425760568,
+  "btts": 0.5905651675454603,
+  "totals_over": {
+   "over_0.5": 0.9458054142948037,
+   "over_1.5": 0.8010604308838127,
+   "over_2.5": 0.5659472626597819,
+   "over_3.5": 0.3396763474832162,
+   "over_4.5": 0.17115422781383954,
+   "over_5.5": 0.07482116103640132,
+   "over_6.5": 0.02820876471492493
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.1191685184458078
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.1191685184458078
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.1001619959348922
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.08783088050091148
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.08102228315474919
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.06570614778801889
+   }
+  ],
+  "score_grid": [
+   [
+    0.054195,
+    0.087831,
+    0.081022,
+    0.047103,
+    0.020162,
+    0.006809,
+    0.001896
+   ],
+   [
+    0.056914,
+    0.119169,
+    0.100162,
+    0.058257,
+    0.024947,
+    0.008429,
+    0.002347
+   ],
+   [
+    0.034922,
+    0.065706,
+    0.061347,
+    0.034287,
+    0.014688,
+    0.004965,
+    0.001383
+   ],
+   [
+    0.013299,
+    0.025032,
+    0.022458,
+    0.013611,
+    0.005603,
+    0.001894,
+    0.000528
+   ],
+   [
+    0.003724,
+    0.007011,
+    0.006292,
+    0.003664,
+    0.001636,
+    0.000531,
+    0.000148
+   ],
+   [
+    0.000822,
+    0.001547,
+    0.001389,
+    0.000809,
+    0.000347,
+    0.000122,
+    3.3e-05
+   ],
+   [
+    0.000149,
+    0.000281,
+    0.000252,
+    0.000147,
+    6.3e-05,
+    2.1e-05,
+    6e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "MODERATE",
+  "p_max": 0.5027886491182946,
+  "entropy_nats": 1.0377717550505576,
+  "text": "Most likely result has P = 50.3%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9861, mean forecast 54.4%). Backtest RPS for F1: 0.2074; exact-score top-5 hit rate 45.3% (n=1026). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: MODERATE (entropy 1.038 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Angers: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Strasbourg: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Angers 1\u20131 Strasbourg is the single most probable scoreline at 11.8%: expected goals 1.20\u20131.77 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 24.8%/24.9%/50.3%.",
+ "resolved": {
+  "home_key": "France:Angers",
+  "away_key": "France:Strasbourg",
+  "div": "F1",
+  "home_div": "F1",
+  "away_div": "F1",
+  "country": "France"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: RC Strasbourg Alsace at Angers SCO\nCompetition: Ligue 1\nDate: 2026-12-12 14:45 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-07\n\nPRIMARY FINAL SCORE PREDICTION\n\nAngers SCO 1 \u2013 1 RC Strasbourg Alsace\n(modal exact score, probability 11.8%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.20\nAway: 1.77\nExpected Total: 2.97\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 24.8%\nDraw: 24.9%\nAway Win: 50.3%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 11.8%\n2. 1\u20132: 10.0%\n3. 0\u20131: 8.5%\n4. 0\u20132: 7.9%\n5. 2\u20131: 6.6%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 19.4%\nTotal 2 goals: 23.2%\nTotal 3 goals: 22.6%\nTotal 4 goals: 17.1%\nTotal 5+ goals: 17.7%\n\nBoth Teams Score: 59.8%\nClean sheet Angers SCO: 16.2% \u00b7 Clean sheet RC Strasbourg Alsace: 29.3%\n\nMATCH INTELLIGENCE\n\n1. Strasbourg attack vs Angers defence: rate multiplier \u00d71.52 for the away side.\n2. Independent results-only Elo: Angers 1441 vs Strasbourg 1608 (gap -166 before home advantage).\n3. Angers attack vs Strasbourg defence: time-weighted strength gap multiplies Angers's scoring rate by \u00d70.82 relative to an average pairing (from 30/30 decay-weighted matches).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 50.3%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9861, mean forecast 54.4%). Backtest RPS for F1: 0.2074; exact-score top-5 hit rate 45.3% (n=1026). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: MODERATE (entropy 1.038 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Angers SCO 0.90\u20131.53, xG RC Strasbourg Alsace 1.35\u20132.22; P(home win) 17.3%\u201335.6%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0009 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nAngers: INFERRED\n  Anthony Lopes (G), Branco van den Boomen (M), Yassin Belkhdim (M), Ousmane Camara (D), Amine Sba\u00ef (F), Joseph Kalulu (D), Jordan Lefort (D), Haris Belkebla (M), Carlens Arcus (D), Lilian Rao-Lisoa (D), Prosper Peter (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.113 (log) \u00b7 continuity -0.72 \u00b7 P(backup GK) 25%\nStrasbourg: INFERRED\n  Filip J\u00f6rgensen (G), Gessime Yassine (F), Karim Coulibaly (D), Samir El Mourabet (M), Lucas H\u00f8gsberg (D), Pape Demba Diop (M), Oso (D), Genesis Antwi (D), Isma\u00ebl Doukour\u00e9 (D), Conrad Harder (F), Giovanni Reyna (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.116 (log) \u00b7 continuity -0.07 \u00b7 P(backup GK) 30%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nStade Raymond Kopa, Angers: 10.3 \u00b0C, wind 1.5 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-09 07:10 EST]\n\nREST & TRAVEL\n\nAngers: 7 days' rest, 3 matches in previous 21 days \u00b7 Strasbourg: 7 days' rest, 3 in 21 days \u00b7 away travel 628.1 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 24.8% / 24.9% / 50.3%, xG 1.20\u20131.77\n- Understat xG component (validated, in ensemble): home -0.96 pp, draw -0.24 pp, away +1.19 pp; xG +0.029 / +0.087\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.53 pp, draw -0.15 pp, away -0.38 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -0.63 pp, draw +0.21 pp, away +0.42 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Angers: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Strasbourg: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nAngers 1\u20131 Strasbourg is the single most probable scoreline at 11.8%: expected goals 1.20\u20131.77 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 24.8%/24.9%/50.3%.\n",
+ "refresh_id": "79da92ebce51498592d3e821bf7d75f6",
+ "frozen_at": "2026-12-09T12:10:18+00:00",
+ "sha256": "a49e6fba510afb8e592afe3fa46898e160102c94bb7bf315dbd6dcde6da38a2f"
+}
