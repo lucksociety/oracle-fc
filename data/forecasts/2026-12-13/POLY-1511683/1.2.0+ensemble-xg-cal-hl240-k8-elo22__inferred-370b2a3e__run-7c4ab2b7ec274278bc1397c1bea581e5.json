@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-07",
+ "input_fingerprint": "735f75436d4361da58e179fde6150cd0c78e996c3d7312a952acb07f7d146639",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-09T01:01:31+00:00",
+ "fixture": {
+  "event_id": "POLY-1511683",
+  "home_name": "FC Internazionale Milano",
+  "away_name": "Torino FC",
+  "competition": "Serie A",
+  "subcategory": "sea",
+  "kickoff_utc": "2026-12-13T14:00:00+00:00",
+  "kickoff_local": "2026-12-13 09:00 EST",
+  "home_matched": "Inter",
+  "away_matched": "Torino",
+  "match_methods": {
+   "home": {
+    "source": "FC Internazionale Milano",
+    "matched": "Inter",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "Torino FC",
+    "matched": "Torino",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.7551993546815995,
+  "p_draw": 0.1564191116845561,
+  "p_away": 0.08838153363384477,
+  "xg_home": 2.6239972626076473,
+  "xg_away": 0.8415945960382046,
+  "xg_total": 3.465591858645852,
+  "median_total": 3,
+  "modal_score": {
+   "home": 2,
+   "away": 0,
+   "p": 0.10827298572118799
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.10827298572118799
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.0941944914438138
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09212863611211523
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.08121538859166577
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.07986518414135252
+   }
+  ],
+  "btts": 0.5367447310774205,
+  "totals_over": {
+   "over_0.5": 0.9670505705079041,
+   "over_1.5": 0.8642354634101043,
+   "over_2.5": 0.6734413547779362,
+   "over_3.5": 0.45669419241101905,
+   "over_4.5": 0.26714684264359545,
+   "over_5.5": 0.137109187910709,
+   "over_6.5": 0.06188103866961099
+  },
+  "total_buckets": {
+   "0-1": 0.13576453658989607,
+   "2": 0.19079410863216806,
+   "3": 0.21674716236691713,
+   "4": 0.1895473497674236,
+   "5+": 0.26714684264359545
+  },
+  "clean_sheet_home": 0.42730780511012384,
+  "clean_sheet_away": 0.06889689330455237,
+  "home_goal_dist": [
+   0.06889689330455237,
+   0.18968476631240563,
+   0.2527886782670995,
+   0.2212936149851433,
+   0.1440498091158232,
+   0.07452671379290667,
+   0.03197189175893728,
+   0.01678763246313234
+  ],
+  "away_goal_dist": [
+   0.42730780511012384,
+   0.36767624413754285,
+   0.1530666854383022,
+   0.04184224065072518,
+   0.00851424381083741,
+   0.0013820311616588399,
+   0.00018674418284976604,
+   2.4005507960215565e-05
+  ],
+  "intervals": {
+   "home_goals_80": [
+    1,
+    5
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    0,
+    4
+   ]
+  },
+  "score_grid": [
+   [
+    0.032949,
+    0.02295,
+    0.009785,
+    0.0026,
+    0.000517,
+    8.2e-05,
+    1.1e-05
+   ],
+   [
+    0.079865,
+    0.072736,
+    0.027824,
+    0.007479,
+    0.001503,
+    0.000242,
+    3.2e-05
+   ],
+   [
+    0.108273,
+    0.092129,
+    0.039567,
+    0.010332,
+    0.002097,
+    0.00034,
+    4.6e-05
+   ],
+   [
+    0.094194,
+    0.081215,
+    0.033912,
+    0.009703,
+    0.001909,
+    0.000312,
+    4.2e-05
+   ],
+   [
+    0.060769,
+    0.053065,
+    0.022413,
+    0.006222,
+    0.001338,
+    0.000211,
+    2.9e-05
+   ],
+   [
+    0.031143,
+    0.027523,
+    0.011749,
+    0.003291,
+    0.000685,
+    0.000118,
+    1.6e-05
+   ],
+   [
+    0.01324,
+    0.011832,
+    0.0051,
+    0.00144,
+    0.000302,
+    5e-05,
+    7e-06
+   ]
+  ],
+  "mass_check": 1.0000000000000002
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.756715,
+  "p_draw": 0.15661499999999998,
+  "p_away": 0.08667,
+  "se": [
+   0.0009594201602400275,
+   0.0008126707259862385,
+   0.0006291196670745558
+  ],
+  "max_abs_dev_vs_exact": 0.0017115336338447695,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   2.0970227772064294,
+   3.1923200172698163
+  ],
+  "xg_away_80": [
+   0.6293181808741264,
+   1.0696218084679592
+  ],
+  "p_home_80": [
+   0.6519259246167675,
+   0.833907567827338
+  ],
+  "p_draw_80": [
+   0.11158933590087242,
+   0.202564933263961
+  ],
+  "p_away_80": [
+   0.05465014545394436,
+   0.1438607234815083
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.16660725211872693,
+   0.19685029867388884
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.7633428755188689,
+   "p_draw": 0.14412771985569467,
+   "p_away": 0.09252940462543638,
+   "xg_home": 2.813150362300979,
+   "xg_away": 0.9191644630757251,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.7276526184071865,
+   "p_draw": 0.17265616275730808,
+   "p_away": 0.0996912188355053,
+   "xg_home": 2.258250485862761,
+   "xg_away": 0.6997317876052825,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.8225699631967287,
+   "p_draw": 0.10949578376195496,
+   "p_away": 0.06793425304131631,
+   "xg_home": 3.412171087884226,
+   "xg_away": 0.996040940693963,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4015753893713032,
+   "p_draw": 0.26530452210798455,
+   "p_away": 0.3331200885207123,
+   "xg_home": 1.3540270663766474,
+   "xg_away": 1.2087179641306698,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.7501258157436975,
+   "p_draw": 0.15097647010652313,
+   "p_away": 0.0988977141497792,
+   "xg_home": 2.7248867213850683,
+   "xg_away": 0.9219181943530687,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Inter attack vs Torino defence: time-weighted strength gap multiplies Inter's scoring rate by \u00d71.89 relative to an average pairing (from 39/34 decay-weighted matches).",
+   "effect": 0.6373
+  },
+  {
+   "text": "Independent results-only Elo: Inter 1886 vs Torino 1548 (gap +338 before home advantage).",
+   "effect": 0.5069
+  },
+  {
+   "text": "Torino attack vs Inter defence: rate multiplier \u00d70.76 for the away side.",
+   "effect": 0.273
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.7551993546815994,
+  "p_draw": 0.15641911168455608,
+  "p_away": 0.08838153363384474,
+  "xg_home": 2.623997262607647,
+  "xg_away": 0.8415945960382045
+ },
+ "context": {
+  "fetched_at": "2026-12-09T01:01:31+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Josep Mart\u00ednez",
+      "pos": "G"
+     },
+     {
+      "name": "Marcus Thuram",
+      "pos": "F"
+     },
+     {
+      "name": "Nicol\u00f2 Barella",
+      "pos": "M"
+     },
+     {
+      "name": "Manuel Akanji",
+      "pos": "D"
+     },
+     {
+      "name": "Carlos Augusto",
+      "pos": "D"
+     },
+     {
+      "name": "Alessandro Bastoni",
+      "pos": "D"
+     },
+     {
+      "name": "Federico Dimarco",
+      "pos": "M"
+     },
+     {
+      "name": "Yann Aurel Bisseck",
+      "pos": "D"
+     },
+     {
+      "name": "Petar Su\u010di\u0107",
+      "pos": "M"
+     },
+     {
+      "name": "Andy Diouf",
+      "pos": "M"
+     },
+     {
+      "name": "Francesco Pio Esposito",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.012,
+    "mean_continuity": 0.115,
+    "p_backup_gk": 0.3
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Lucas Perri",
+      "pos": "G"
+     },
+     {
+      "name": "Sa\u00fal Coco",
+      "pos": "D"
+     },
+     {
+      "name": "Pietro Comuzzo",
+      "pos": "D"
+     },
+     {
+      "name": "Giovanni Simeone",
+      "pos": "F"
+     },
+     {
+      "name": "Nikola Vla\u0161i\u0107",
+      "pos": "M"
+     },
+     {
+      "name": "Ch\u00e9 Adams",
+      "pos": "F"
+     },
+     {
+      "name": "Alessio Cacciamani",
+      "pos": "M"
+     },
+     {
+      "name": "Ardian Ismajli",
+      "pos": "D"
+     },
+     {
+      "name": "Gvidas Gineitis",
+      "pos": "M"
+     },
+     {
+      "name": "Rafik Belghali",
+      "pos": "M"
+     },
+     {
+      "name": "Daniel Bragan\u00e7a",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.039,
+    "mean_continuity": -0.994,
+    "p_backup_gk": 0.325
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 8,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "away": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-12-06"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 125.2
+  },
+  "venue": {
+   "name": "Stadio Giuseppe Meazza",
+   "city": "Milano",
+   "lat": 45.478083998,
+   "lon": 9.123979211
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.1,
+   "temp_c": 4.3,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=45.478&longitude=9.124",
+   "fetched_at": "2026-12-09T01:01:31+00:00",
+   "lat": 45.478083998,
+   "lon": 9.123979211
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 1.4,
+    "d_p_draw_pp": -1.32,
+    "d_p_away_pp": -0.08,
+    "d_xg_home": 0.292,
+    "d_xg_away": 0.138
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0116,
+    "away_rate_mult": 1.0037,
+    "d_p_home_pp": 0.38,
+    "d_p_draw_pp": -0.24,
+    "d_p_away_pp": -0.14,
+    "d_xg_home": 0.03,
+    "d_xg_away": 0.003,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0282,
+    "away_rate_mult": 0.9736,
+    "d_p_home_pp": 1.47,
+    "d_p_draw_pp": -0.77,
+    "d_p_away_pp": -0.7,
+    "d_xg_home": 0.073,
+    "d_xg_away": -0.021,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 8.0,
+   "rest_a": 7.0,
+   "n21_h": 3.0,
+   "n21_a": 2.0,
+   "travel_km": 125.15053687263153,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.1,
+   "temp_c": 4.3
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.014,
+  "away_rate_mult": 0.9867,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.7626971374075416,
+  "p_draw": 0.1525787077967361,
+  "p_away": 0.08472415479572235,
+  "xg_home": 2.6597306310543174,
+  "xg_away": 0.831125165391187,
+  "xg_total": 3.4908557964455045,
+  "btts": 0.5336758517485349,
+  "totals_over": {
+   "over_0.5": 0.9678701826256566,
+   "over_1.5": 0.866856887411177,
+   "over_2.5": 0.6781519461985657,
+   "over_3.5": 0.46215874928606904,
+   "over_4.5": 0.27193753188434094,
+   "over_5.5": 0.1404435749198672,
+   "over_6.5": 0.06381929064544696
+  },
+  "modal_score": {
+   "home": 2,
+   "away": 0,
+   "p": 0.10846441723533923
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.10846441723533923
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.09569197970492724
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09106878140974926
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.08139613263864613
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.07892140395593886
+   }
+  ],
+  "score_grid": [
+   [
+    0.03213,
+    0.022092,
+    0.009301,
+    0.002441,
+    0.00048,
+    7.6e-05,
+    1e-05
+   ],
+   [
+    0.078921,
+    0.070939,
+    0.026791,
+    0.007112,
+    0.001412,
+    0.000224,
+    3e-05
+   ],
+   [
+    0.108464,
+    0.091069,
+    0.038606,
+    0.009954,
+    0.001995,
+    0.000319,
+    4.3e-05
+   ],
+   [
+    0.095692,
+    0.081396,
+    0.033541,
+    0.009474,
+    0.00184,
+    0.000297,
+    4e-05
+   ],
+   [
+    0.062628,
+    0.05394,
+    0.022479,
+    0.006158,
+    0.001308,
+    0.000204,
+    2.7e-05
+   ],
+   [
+    0.032572,
+    0.028385,
+    0.011953,
+    0.003304,
+    0.000679,
+    0.000115,
+    1.5e-05
+   ],
+   [
+    0.014057,
+    0.012385,
+    0.005265,
+    0.001467,
+    0.000303,
+    5e-05,
+    7e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "HIGH",
+  "p_max": 0.7551993546815995,
+  "entropy_nats": 0.7166530113376365,
+  "text": "Most likely result has P = 75.5%. In the out-of-sample backtest, favourites priced 0.70\u20130.80 won 76.2% \u00b1 1.1% (n=1427, mean forecast 74.2%). Backtest RPS for I1: 0.1932; exact-score top-5 hit rate 53.9% (n=1270). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: HIGH (entropy 0.717 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Inter: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Torino: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Inter 2\u20130 Torino is the single most probable scoreline at 10.8%: expected goals 2.62\u20130.84 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 75.5%/15.6%/8.8%.",
+ "resolved": {
+  "home_key": "Italy:Inter",
+  "away_key": "Italy:Torino",
+  "div": "I1",
+  "home_div": "I1",
+  "away_div": "I1",
+  "country": "Italy"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Torino FC at FC Internazionale Milano\nCompetition: Serie A\nDate: 2026-12-13 09:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-07\n\nPRIMARY FINAL SCORE PREDICTION\n\nFC Internazionale Milano 2 \u2013 0 Torino FC\n(modal exact score, probability 10.8%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 2.62\nAway: 0.84\nExpected Total: 3.47\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 75.5%\nDraw: 15.6%\nAway Win: 8.8%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 2\u20130: 10.8%\n2. 3\u20130: 9.4%\n3. 2\u20131: 9.2%\n4. 3\u20131: 8.1%\n5. 1\u20130: 8.0%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 13.6%\nTotal 2 goals: 19.1%\nTotal 3 goals: 21.7%\nTotal 4 goals: 19.0%\nTotal 5+ goals: 26.7%\n\nBoth Teams Score: 53.7%\nClean sheet FC Internazionale Milano: 42.7% \u00b7 Clean sheet Torino FC: 6.9%\n\nMATCH INTELLIGENCE\n\n1. Inter attack vs Torino defence: time-weighted strength gap multiplies Inter's scoring rate by \u00d71.89 relative to an average pairing (from 39/34 decay-weighted matches).\n2. Independent results-only Elo: Inter 1886 vs Torino 1548 (gap +338 before home advantage).\n3. Torino attack vs Inter defence: rate multiplier \u00d70.76 for the away side.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 75.5%. In the out-of-sample backtest, favourites priced 0.70\u20130.80 won 76.2% \u00b1 1.1% (n=1427, mean forecast 74.2%). Backtest RPS for I1: 0.1932; exact-score top-5 hit rate 53.9% (n=1270). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: HIGH (entropy 0.717 nats of max 1.099).\nParameter-uncertainty 80% bands: xG FC Internazionale Milano 2.10\u20133.19, xG Torino FC 0.63\u20131.07; P(home win) 65.2%\u201383.4%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0017 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nInter: INFERRED\n  Josep Mart\u00ednez (G), Marcus Thuram (F), Nicol\u00f2 Barella (M), Manuel Akanji (D), Carlos Augusto (D), Alessandro Bastoni (D), Federico Dimarco (M), Yann Aurel Bisseck (D), Petar Su\u010di\u0107 (M), Andy Diouf (M), Francesco Pio Esposito (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.012 (log) \u00b7 continuity +0.12 \u00b7 P(backup GK) 30%\nTorino: INFERRED\n  Lucas Perri (G), Sa\u00fal Coco (D), Pietro Comuzzo (D), Giovanni Simeone (F), Nikola Vla\u0161i\u0107 (M), Ch\u00e9 Adams (F), Alessio Cacciamani (M), Ardian Ismajli (D), Gvidas Gineitis (M), Rafik Belghali (M), Daniel Bragan\u00e7a (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.039 (log) \u00b7 continuity -0.99 \u00b7 P(backup GK) 32%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nStadio Giuseppe Meazza, Milano: 4.3 \u00b0C, wind 1.1 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-08 20:01 EST]\n\nREST & TRAVEL\n\nInter: 8 days' rest, 3 matches in previous 21 days \u00b7 Torino: 7 days' rest, 2 in 21 days \u00b7 away travel 125.2 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 75.5% / 15.6% / 8.8%, xG 2.62\u20130.84\n- Understat xG component (validated, in ensemble): home +1.40 pp, draw -1.32 pp, away -0.08 pp; xG +0.292 / +0.138\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.38 pp, draw -0.24 pp, away -0.14 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +1.47 pp, draw -0.77 pp, away -0.70 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Inter: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Torino: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nInter 2\u20130 Torino is the single most probable scoreline at 10.8%: expected goals 2.62\u20130.84 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 75.5%/15.6%/8.8%.\n",
+ "refresh_id": "7c4ab2b7ec274278bc1397c1bea581e5",
+ "frozen_at": "2026-12-09T01:01:31+00:00",
+ "sha256": "6132f6db20301bc40a16abebd600b20175efa485e69f27dbaa1b39439693c655"
+}
