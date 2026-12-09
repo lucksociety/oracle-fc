@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-07",
+ "input_fingerprint": "735f75436d4361da58e179fde6150cd0c78e996c3d7312a952acb07f7d146639",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-09T21:23:19+00:00",
+ "fixture": {
+  "event_id": "POLY-1502256",
+  "home_name": "Hamburger SV",
+  "away_name": "FC Schalke 04",
+  "competition": "Bundesliga",
+  "subcategory": "bun",
+  "kickoff_utc": "2026-12-11T19:30:00+00:00",
+  "kickoff_local": "2026-12-11 14:30 EST",
+  "home_matched": "Hamburg",
+  "away_matched": "Schalke 04",
+  "match_methods": {
+   "home": {
+    "source": "Hamburger SV",
+    "matched": "Hamburg",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "FC Schalke 04",
+    "matched": "Schalke 04",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.5151817794139126,
+  "p_draw": 0.24689095099970673,
+  "p_away": 0.23792726958638055,
+  "xg_home": 1.804802326983552,
+  "xg_away": 1.176018414156225,
+  "xg_total": 2.980820741139777,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11704537188649
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11704537188649
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.1003766456027603
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.0863108325093424
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08137299198658392
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.06418223167209908
+   }
+  ],
+  "btts": 0.5945349121175514,
+  "totals_over": {
+   "over_0.5": 0.9473838257292089,
+   "over_1.5": 0.8064958634412381,
+   "over_2.5": 0.5746432604517719,
+   "over_3.5": 0.3489658703098677,
+   "over_4.5": 0.17849213505563213,
+   "over_5.5": 0.07940010018181382,
+   "over_6.5": 0.030551864531796598
+  },
+  "total_buckets": {
+   "0-1": 0.19350413655876195,
+   "2": 0.2318526029894662,
+   "3": 0.22567739014190424,
+   "4": 0.1704737352542355,
+   "5+": 0.17849213505563213
+  },
+  "clean_sheet_home": 0.30032116245166895,
+  "clean_sheet_away": 0.1577600997015708,
+  "home_goal_dist": [
+   0.1577600997015708,
+   0.3005184184435514,
+   0.27347375998797224,
+   0.16236116104554543,
+   0.07146223448356068,
+   0.02495766209124599,
+   0.007217588523531118,
+   0.002249075723022309
+  ],
+  "away_goal_dist": [
+   0.30032116245166895,
+   0.3710487904679765,
+   0.21732366261844288,
+   0.08227597174417019,
+   0.022917507888896512,
+   0.005038469434840406,
+   0.0009128780053054574,
+   0.00016155738869902045
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -1,
+    3
+   ]
+  },
+  "score_grid": [
+   [
+    0.052616,
+    0.054577,
+    0.033434,
+    0.012666,
+    0.003528,
+    0.000774,
+    0.00014
+   ],
+   [
+    0.086311,
+    0.117045,
+    0.064182,
+    0.024365,
+    0.006801,
+    0.001495,
+    0.000271
+   ],
+   [
+    0.081373,
+    0.100377,
+    0.061357,
+    0.02242,
+    0.006271,
+    0.001382,
+    0.000251
+   ],
+   [
+    0.048453,
+    0.0599,
+    0.035244,
+    0.013989,
+    0.003766,
+    0.000832,
+    0.000151
+   ],
+   [
+    0.021324,
+    0.026419,
+    0.015578,
+    0.005952,
+    0.00174,
+    0.00037,
+    6.7e-05
+   ],
+   [
+    0.007434,
+    0.00923,
+    0.005454,
+    0.002088,
+    0.000588,
+    0.000136,
+    2.4e-05
+   ],
+   [
+    0.002145,
+    0.002669,
+    0.00158,
+    0.000606,
+    0.000171,
+    3.8e-05,
+    7e-06
+   ]
+  ],
+  "mass_check": 0.9999999999999999
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.51726,
+  "p_draw": 0.2467,
+  "p_away": 0.23603999999999997,
+  "se": [
+   0.0011173676485382955,
+   0.0009639478979695946,
+   0.0009495396737367007
+  ],
+  "max_abs_dev_vs_exact": 0.0020782205860874203,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.3682190729182724,
+   2.283481264449215
+  ],
+  "xg_away_80": [
+   0.8742587897027109,
+   1.500869356750256
+  ],
+  "p_home_80": [
+   0.39550305646572903,
+   0.6395758432883675
+  ],
+  "p_draw_80": [
+   0.19947052393199013,
+   0.2739352949690489
+  ],
+  "p_away_80": [
+   0.15645772422455662,
+   0.339086253927435
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.20306715003081466,
+   0.20056146275911002
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.4958521473232949,
+   "p_draw": 0.26612068364912467,
+   "p_away": 0.23802716902758056,
+   "xg_home": 1.5343824310818233,
+   "xg_away": 0.9845350648557072,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.5465262614920742,
+   "p_draw": 0.22010717507757088,
+   "p_away": 0.2333665634303549,
+   "xg_home": 1.9421979139317358,
+   "xg_away": 1.2000152593207627,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.4520552637087746,
+   "p_draw": 0.2960717054812252,
+   "p_away": 0.2518730308100001,
+   "xg_home": 1.3130691226437972,
+   "xg_away": 0.9105988194131972,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4543064905054288,
+   "p_draw": 0.23026718684523942,
+   "p_away": 0.3154263226493316,
+   "xg_home": 1.7735281754511945,
+   "xg_away": 1.4462772341857497,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.4921936519801819,
+   "p_draw": 0.2508439219805373,
+   "p_away": 0.25696242603928066,
+   "xg_home": 1.6699452182559131,
+   "xg_away": 1.1442860614600847,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Home advantage (Germany, fitted from results): \u00d71.32 on Hamburg's scoring rate.",
+   "effect": 0.2742
+  },
+  {
+   "text": "Schalke 04 attack vs Hamburg defence: rate multiplier \u00d70.82 for the away side.",
+   "effect": 0.2044
+  },
+  {
+   "text": "Independent results-only Elo: Hamburg 1532 vs Schalke 04 1438 (gap +95 before home advantage).",
+   "effect": 0.142
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.5151817794139126,
+  "p_draw": 0.24689095099970665,
+  "p_away": 0.2379272695863805,
+  "xg_home": 1.8048023269835514,
+  "xg_away": 1.1760184141562249
+ },
+ "context": {
+  "fetched_at": "2026-12-09T21:23:19+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Daniel Heuer Fernandes",
+      "pos": "G"
+     },
+     {
+      "name": "David M\u00f8ller Wolfe",
+      "pos": "D"
+     },
+     {
+      "name": "Warmed Omari",
+      "pos": "D"
+     },
+     {
+      "name": "Martin Adeline",
+      "pos": "M"
+     },
+     {
+      "name": "Sebastiaan Bornauw",
+      "pos": "D"
+     },
+     {
+      "name": "Albert Gr\u00f8nb\u00e6k",
+      "pos": "F"
+     },
+     {
+      "name": "Zakaria El Ouahdi",
+      "pos": "D"
+     },
+     {
+      "name": "Nicol\u00e1s Capaldo",
+      "pos": "D"
+     },
+     {
+      "name": "Patson Daka",
+      "pos": "F"
+     },
+     {
+      "name": "Miro Muheim",
+      "pos": "M"
+     },
+     {
+      "name": "Albert Sambi Lokonga",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.043,
+    "mean_continuity": 0.271,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Loris Karius",
+      "pos": "G"
+     },
+     {
+      "name": "Hasan Kuru\u00e7ay",
+      "pos": "D"
+     },
+     {
+      "name": "Nikola Kati\u0107",
+      "pos": "D"
+     },
+     {
+      "name": "Adil Aouchiche",
+      "pos": "M"
+     },
+     {
+      "name": "Soufian El-Faouzi",
+      "pos": "M"
+     },
+     {
+      "name": "Kenan Karaman",
+      "pos": "M"
+     },
+     {
+      "name": "Satoshi Tanaka",
+      "pos": "M"
+     },
+     {
+      "name": "Vitalie Becker",
+      "pos": "D"
+     },
+     {
+      "name": "Dejan Ljubi\u010di\u0107",
+      "pos": "M"
+     },
+     {
+      "name": "Hwang Hee-Chan",
+      "pos": "M"
+     },
+     {
+      "name": "Junior Dina Ebimbe",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.151,
+    "mean_continuity": -0.705,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 6,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "away": {
+    "rest_days": 5,
+    "n21": 3,
+    "last_match": "2026-12-06"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 296.1
+  },
+  "venue": {
+   "name": "Volksparkstadion",
+   "city": "Hamburg",
+   "lat": 53.587134005,
+   "lon": 9.898579717
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 2.91,
+   "temp_c": 2.1,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=53.587&longitude=9.899",
+   "fetched_at": "2026-12-09T21:23:19+00:00",
+   "lat": 53.587134005,
+   "lon": 9.898579717
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -3.4,
+    "d_p_draw_pp": 1.92,
+    "d_p_away_pp": 1.48,
+    "d_xg_home": -0.168,
+    "d_xg_away": -0.033
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0198,
+    "away_rate_mult": 1.0064,
+    "d_p_home_pp": 0.64,
+    "d_p_draw_pp": -0.31,
+    "d_p_away_pp": -0.34,
+    "d_xg_home": 0.035,
+    "d_xg_away": 0.008,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0056,
+    "away_rate_mult": 0.9362,
+    "d_p_home_pp": 1.9,
+    "d_p_draw_pp": -0.13,
+    "d_p_away_pp": -1.77,
+    "d_xg_home": 0.009,
+    "d_xg_away": -0.072,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 6.0,
+   "rest_a": 5.0,
+   "n21_h": 3.0,
+   "n21_a": 3.0,
+   "travel_km": 296.0782490887818,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 2.91,
+   "temp_c": 2.1
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.0028,
+  "away_rate_mult": 0.9676,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.5247916513768838,
+  "p_draw": 0.24636760364489685,
+  "p_away": 0.22884074497821935,
+  "xg_home": 1.8092870074297076,
+  "xg_away": 1.1395170154326284,
+  "xg_total": 2.948804022862336,
+  "btts": 0.5851711502024654,
+  "totals_over": {
+   "over_0.5": 0.9456160609730111,
+   "over_1.5": 0.8015844819475104,
+   "over_2.5": 0.5672908216088639,
+   "over_3.5": 0.3417080208112829,
+   "over_4.5": 0.17321790440934728,
+   "over_5.5": 0.07632351626072773,
+   "over_6.5": 0.029085933949032854
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11735531495961647
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11735531495961647
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.10091971724184848
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.08945018440164437
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08457483787011015
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.062279352134753836
+   }
+  ],
+  "score_grid": [
+   [
+    0.054384,
+    0.054581,
+    0.032364,
+    0.011871,
+    0.003202,
+    0.000681,
+    0.000119
+   ],
+   [
+    0.08945,
+    0.117355,
+    0.062279,
+    0.022889,
+    0.006187,
+    0.001318,
+    0.000231
+   ],
+   [
+    0.084575,
+    0.10092,
+    0.059695,
+    0.021115,
+    0.005719,
+    0.001221,
+    0.000215
+   ],
+   [
+    0.050513,
+    0.060401,
+    0.034386,
+    0.01321,
+    0.003443,
+    0.000736,
+    0.00013
+   ],
+   [
+    0.022302,
+    0.026724,
+    0.015245,
+    0.005637,
+    0.001596,
+    0.000328,
+    5.8e-05
+   ],
+   [
+    0.007802,
+    0.009367,
+    0.005355,
+    0.001984,
+    0.00054,
+    0.000121,
+    2.1e-05
+   ],
+   [
+    0.002259,
+    0.002718,
+    0.001557,
+    0.000578,
+    0.000158,
+    3.4e-05,
+    6e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "MODERATE",
+  "p_max": 0.5151817794139126,
+  "entropy_nats": 1.0286536511923903,
+  "text": "Most likely result has P = 51.5%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9861, mean forecast 54.4%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.3% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: MODERATE (entropy 1.029 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Hamburg: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Schalke 04: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Hamburg 1\u20131 Schalke 04 is the single most probable scoreline at 11.7%: expected goals 1.80\u20131.18 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 51.5%/24.7%/23.8%.",
+ "resolved": {
+  "home_key": "Germany:Hamburg",
+  "away_key": "Germany:Schalke 04",
+  "div": "D1",
+  "home_div": "D1",
+  "away_div": "D1",
+  "country": "Germany"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: FC Schalke 04 at Hamburger SV\nCompetition: Bundesliga\nDate: 2026-12-11 14:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-07\n\nPRIMARY FINAL SCORE PREDICTION\n\nHamburger SV 1 \u2013 1 FC Schalke 04\n(modal exact score, probability 11.7%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.80\nAway: 1.18\nExpected Total: 2.98\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 51.5%\nDraw: 24.7%\nAway Win: 23.8%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 11.7%\n2. 2\u20131: 10.0%\n3. 1\u20130: 8.6%\n4. 2\u20130: 8.1%\n5. 1\u20132: 6.4%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 19.4%\nTotal 2 goals: 23.2%\nTotal 3 goals: 22.6%\nTotal 4 goals: 17.0%\nTotal 5+ goals: 17.8%\n\nBoth Teams Score: 59.5%\nClean sheet Hamburger SV: 30.0% \u00b7 Clean sheet FC Schalke 04: 15.8%\n\nMATCH INTELLIGENCE\n\n1. Home advantage (Germany, fitted from results): \u00d71.32 on Hamburg's scoring rate.\n2. Schalke 04 attack vs Hamburg defence: rate multiplier \u00d70.82 for the away side.\n3. Independent results-only Elo: Hamburg 1532 vs Schalke 04 1438 (gap +95 before home advantage).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 51.5%. In the out-of-sample backtest, favourites priced 0.50\u20130.60 won 54.6% \u00b1 0.5% (n=9861, mean forecast 54.4%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.3% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: MODERATE (entropy 1.029 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Hamburger SV 1.37\u20132.28, xG FC Schalke 04 0.87\u20131.50; P(home win) 39.6%\u201364.0%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0021 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nHamburg: INFERRED\n  Daniel Heuer Fernandes (G), David M\u00f8ller Wolfe (D), Warmed Omari (D), Martin Adeline (M), Sebastiaan Bornauw (D), Albert Gr\u00f8nb\u00e6k (F), Zakaria El Ouahdi (D), Nicol\u00e1s Capaldo (D), Patson Daka (F), Miro Muheim (M), Albert Sambi Lokonga (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.043 (log) \u00b7 continuity +0.27 \u00b7 P(backup GK) 0%\nSchalke 04: INFERRED\n  Loris Karius (G), Hasan Kuru\u00e7ay (D), Nikola Kati\u0107 (D), Adil Aouchiche (M), Soufian El-Faouzi (M), Kenan Karaman (M), Satoshi Tanaka (M), Vitalie Becker (D), Dejan Ljubi\u010di\u0107 (M), Hwang Hee-Chan (M), Junior Dina Ebimbe (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.151 (log) \u00b7 continuity -0.70 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nVolksparkstadion, Hamburg: 2.1 \u00b0C, wind 2.9 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-09 16:23 EST]\n\nREST & TRAVEL\n\nHamburg: 6 days' rest, 3 matches in previous 21 days \u00b7 Schalke 04: 5 days' rest, 3 in 21 days \u00b7 away travel 296.1 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 51.5% / 24.7% / 23.8%, xG 1.80\u20131.18\n- Understat xG component (validated, in ensemble): home -3.40 pp, draw +1.92 pp, away +1.48 pp; xG -0.168 / -0.033\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.64 pp, draw -0.31 pp, away -0.34 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +1.90 pp, draw -0.13 pp, away -1.77 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Hamburg: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Schalke 04: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nHamburg 1\u20131 Schalke 04 is the single most probable scoreline at 11.7%: expected goals 1.80\u20131.18 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.039). Exact scores are inherently uncertain; the 1X2 split is 51.5%/24.7%/23.8%.\n",
+ "refresh_id": "2c0be29a435747d693c8921cac68a074",
+ "frozen_at": "2026-12-09T21:23:19+00:00",
+ "sha256": "18db80b910528f1d92feb7087265566d2fb92daf7242c3262e2ca2d9746e3d5b"
+}
