@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-09",
+ "input_fingerprint": "0dd0c2fb5c4537d6496e8bf055d250b9f055438724ef30a5846b7e72b5f6b235",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-10T22:10:54+00:00",
+ "fixture": {
+  "event_id": "POLY-1506259",
+  "home_name": "VfB Stuttgart",
+  "away_name": "1. FC Union Berlin",
+  "competition": "Bundesliga",
+  "subcategory": "bun",
+  "kickoff_utc": "2026-12-12T14:30:00+00:00",
+  "kickoff_local": "2026-12-12 09:30 EST",
+  "home_matched": "Stuttgart",
+  "away_matched": "Union Berlin",
+  "match_methods": {
+   "home": {
+    "source": "VfB Stuttgart",
+    "matched": "Stuttgart",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "1. FC Union Berlin",
+    "matched": "Union Berlin",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.6686348614703158,
+  "p_draw": 0.18693279590973497,
+  "p_away": 0.1444323426199492,
+  "xg_home": 2.4479823129901903,
+  "xg_away": 1.102567221213974,
+  "xg_total": 3.5505495342041646,
+  "median_total": 3,
+  "modal_score": {
+   "home": 2,
+   "away": 1,
+   "p": 0.09823407188803536
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09823407188803536
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08556005473323156
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.08272752908243619
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.08058774658783123
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.07009016614654216
+   }
+  ],
+  "btts": 0.6245806646125381,
+  "totals_over": {
+   "over_0.5": 0.9709585063925386,
+   "over_1.5": 0.8773882370184517,
+   "over_2.5": 0.6931601172116542,
+   "over_3.5": 0.47677626162720516,
+   "over_4.5": 0.28148581716864957,
+   "over_5.5": 0.14533181734363315,
+   "over_6.5": 0.06548410328183484
+  },
+  "total_buckets": {
+   "0-1": 0.12261176298154843,
+   "2": 0.1842281198067974,
+   "3": 0.21638385558444906,
+   "4": 0.19529044445855565,
+   "5+": 0.28148581716864957
+  },
+  "clean_sheet_home": 0.3244165507310089,
+  "clean_sheet_away": 0.0800442782639145,
+  "home_goal_dist": [
+   0.0800442782639145,
+   0.2110566325485254,
+   0.265049122729027,
+   0.21629492968231934,
+   0.13025016980595602,
+   0.06192583915998284,
+   0.024257893556501223,
+   0.011121134253773788
+  ],
+  "away_goal_dist": [
+   0.3244165507310089,
+   0.3741120777578104,
+   0.20513435607649605,
+   0.07272259493737578,
+   0.01894742834383519,
+   0.0038968480782583014,
+   0.00066131733159496,
+   0.00010882674362058365
+  ],
+  "intervals": {
+   "home_goals_80": [
+    1,
+    4
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    6
+   ],
+   "goal_diff_80": [
+    -1,
+    4
+   ]
+  },
+  "score_grid": [
+   [
+    0.029041,
+    0.027586,
+    0.015941,
+    0.005643,
+    0.001471,
+    0.000303,
+    5.1e-05
+   ],
+   [
+    0.065985,
+    0.082728,
+    0.042416,
+    0.015037,
+    0.003924,
+    0.000808,
+    0.000137
+   ],
+   [
+    0.08556,
+    0.098234,
+    0.055959,
+    0.019079,
+    0.004985,
+    0.001028,
+    0.000175
+   ],
+   [
+    0.07009,
+    0.080588,
+    0.044155,
+    0.016341,
+    0.004106,
+    0.000847,
+    0.000144
+   ],
+   [
+    0.042236,
+    0.04863,
+    0.026681,
+    0.009497,
+    0.00259,
+    0.000514,
+    8.8e-05
+   ],
+   [
+    0.020063,
+    0.023132,
+    0.012709,
+    0.004529,
+    0.001188,
+    0.000256,
+    4.2e-05
+   ],
+   [
+    0.007849,
+    0.009061,
+    0.004985,
+    0.001779,
+    0.000467,
+    9.7e-05,
+    1.7e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.667825,
+  "p_draw": 0.18819999999999998,
+  "p_away": 0.143975,
+  "se": [
+   0.0010531732273823713,
+   0.0008740159037454639,
+   0.0007850038196563123
+  ],
+  "max_abs_dev_vs_exact": 0.0012672040902650117,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.9289966195966284,
+   3.010197046845268
+  ],
+  "xg_away_80": [
+   0.8172236187427098,
+   1.41008200711699
+  ],
+  "p_home_80": [
+   0.549996153253278,
+   0.771353552575528
+  ],
+  "p_draw_80": [
+   0.13962531129964603,
+   0.22371597190052758
+  ],
+  "p_away_80": [
+   0.08918106057026845,
+   0.22356840716344212
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.17643022670126488,
+   0.20244193003384864
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.6827910293296953,
+   "p_draw": 0.1814992609596275,
+   "p_away": 0.13570970971067733,
+   "xg_home": 2.4102805446539524,
+   "xg_away": 0.9966419125296252,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.6535863885125033,
+   "p_draw": 0.18821012155130226,
+   "p_away": 0.15820348993619437,
+   "xg_home": 2.276768453640847,
+   "xg_away": 1.0318837877882256,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.7644017399234719,
+   "p_draw": 0.14661130680313816,
+   "p_away": 0.08898695327339012,
+   "xg_home": 2.779320423707904,
+   "xg_away": 0.8853538945465381,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4541374160397409,
+   "p_draw": 0.230446414528375,
+   "p_away": 0.3154161694318843,
+   "xg_home": 1.7711190534839896,
+   "xg_away": 1.4444407322377175,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.6607832963284884,
+   "p_draw": 0.18375341456157815,
+   "p_away": 0.1554632891099335,
+   "xg_home": 2.4477882190724642,
+   "xg_away": 1.1275460024534207,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Stuttgart attack vs Union Berlin defence: time-weighted strength gap multiplies Stuttgart's scoring rate by \u00d71.52 relative to an average pairing (from 30/29 decay-weighted matches).",
+   "effect": 0.416
+  },
+  {
+   "text": "Independent results-only Elo: Stuttgart 1670 vs Union Berlin 1474 (gap +196 before home advantage).",
+   "effect": 0.2934
+  },
+  {
+   "text": "Home advantage (Germany, fitted from results): \u00d71.32 on Stuttgart's scoring rate.",
+   "effect": 0.2743
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.6686348614703158,
+  "p_draw": 0.1869327959097349,
+  "p_away": 0.1444323426199492,
+  "xg_home": 2.44798231299019,
+  "xg_away": 1.1025672212139737
+ },
+ "context": {
+  "fetched_at": "2026-12-10T22:10:54+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Dennis Seimen",
+      "pos": "G"
+     },
+     {
+      "name": "Jeff Chabot",
+      "pos": "D"
+     },
+     {
+      "name": "Ramon Hendriks",
+      "pos": "D"
+     },
+     {
+      "name": "Maximilian Mittelst\u00e4dt",
+      "pos": "M"
+     },
+     {
+      "name": "Deniz Undav",
+      "pos": "F"
+     },
+     {
+      "name": "Grischa Pr\u00f6mel",
+      "pos": "M"
+     },
+     {
+      "name": "Ermedin Demirovi\u0107",
+      "pos": "F"
+     },
+     {
+      "name": "Chris F\u00fchrich",
+      "pos": "F"
+     },
+     {
+      "name": "Jamie Leweling",
+      "pos": "M"
+     },
+     {
+      "name": "Finn Jeltsch",
+      "pos": "D"
+     },
+     {
+      "name": "Angelo Stiller",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.04,
+    "mean_continuity": 0.161,
+    "p_backup_gk": 0.3
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Frederik R\u00f8nnow",
+      "pos": "G"
+     },
+     {
+      "name": "Michel Aebischer",
+      "pos": "M"
+     },
+     {
+      "name": "Andr\u00e1s Sch\u00e4fer",
+      "pos": "M"
+     },
+     {
+      "name": "Rani Khedira",
+      "pos": "M"
+     },
+     {
+      "name": "Janik Haberer",
+      "pos": "D"
+     },
+     {
+      "name": "Zeno Van Den Bosch",
+      "pos": "D"
+     },
+     {
+      "name": "Jeong Woo-Yeong",
+      "pos": "M"
+     },
+     {
+      "name": "Derrick K\u00f6hn",
+      "pos": "D"
+     },
+     {
+      "name": "Marvin Friedrich",
+      "pos": "D"
+     },
+     {
+      "name": "Tom Rothe",
+      "pos": "D"
+     },
+     {
+      "name": "Kastriot Imeri",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.281,
+    "mean_continuity": -0.616,
+    "p_backup_gk": 0.29
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 6,
+    "n21": 3,
+    "last_match": "2026-12-06"
+   },
+   "away": {
+    "rest_days": 7,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 509.4
+  },
+  "venue": {
+   "name": "MHPArena",
+   "city": "Stuttgart",
+   "lat": 48.792284176,
+   "lon": 9.232023954
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.5950000000000002,
+   "temp_c": 5.1,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=48.792&longitude=9.232",
+   "fetched_at": "2026-12-10T22:10:55+00:00",
+   "lat": 48.792284176,
+   "lon": 9.232023954
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 0.41,
+    "d_p_draw_pp": -0.27,
+    "d_p_away_pp": -0.14,
+    "d_xg_home": 0.107,
+    "d_xg_away": 0.062
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0261,
+    "away_rate_mult": 1.0083,
+    "d_p_home_pp": 0.9,
+    "d_p_draw_pp": -0.48,
+    "d_p_away_pp": -0.42,
+    "d_xg_home": 0.061,
+    "d_xg_away": 0.009,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0371,
+    "away_rate_mult": 0.9149,
+    "d_p_home_pp": 3.48,
+    "d_p_draw_pp": -1.23,
+    "d_p_away_pp": -2.25,
+    "d_xg_home": 0.088,
+    "d_xg_away": -0.09,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 6.0,
+   "rest_a": 7.0,
+   "n21_h": 3.0,
+   "n21_a": 3.0,
+   "travel_km": 509.36167990478344,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.5950000000000002,
+   "temp_c": 5.1
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.0184,
+  "away_rate_mult": 0.9565,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.686399146418122,
+  "p_draw": 0.18091166115866325,
+  "p_away": 0.13268919242321472,
+  "xg_home": 2.4909131666422093,
+  "xg_away": 1.056586852363573,
+  "xg_total": 3.547500019005782,
+  "btts": 0.6120665528526701,
+  "totals_over": {
+   "over_0.5": 0.9708609689710869,
+   "over_1.5": 0.8769987488407163,
+   "over_2.5": 0.69258525197786,
+   "over_3.5": 0.47606344374274395,
+   "over_4.5": 0.2809445664676661,
+   "over_5.5": 0.14494981484256197,
+   "over_6.5": 0.06529677267685856
+  },
+  "modal_score": {
+   "home": 2,
+   "away": 1,
+   "p": 0.09767973625053163
+  },
+  "top_scores": [
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09767973625053163
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08895430427731801
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "p": 0.08160646159390335
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.08081115306706071
+   },
+   {
+    "home": 3,
+    "away": 0,
+    "p": 0.07422688247700421
+   }
+  ],
+  "score_grid": [
+   [
+    0.029139,
+    0.026483,
+    0.014648,
+    0.004965,
+    0.00124,
+    0.000244,
+    4e-05
+   ],
+   [
+    0.067379,
+    0.080811,
+    0.03965,
+    0.013455,
+    0.003363,
+    0.000663,
+    0.000108
+   ],
+   [
+    0.088954,
+    0.09768,
+    0.053236,
+    0.017372,
+    0.004346,
+    0.000858,
+    0.00014
+   ],
+   [
+    0.074227,
+    0.081606,
+    0.042769,
+    0.015145,
+    0.003643,
+    0.00072,
+    0.000117
+   ],
+   [
+    0.045581,
+    0.050172,
+    0.026325,
+    0.008964,
+    0.00234,
+    0.000444,
+    7.2e-05
+   ],
+   [
+    0.022075,
+    0.024326,
+    0.012778,
+    0.004356,
+    0.001093,
+    0.000225,
+    3.5e-05
+   ],
+   [
+    0.008808,
+    0.009717,
+    0.00511,
+    0.001744,
+    0.000438,
+    8.7e-05,
+    1.5e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "HIGH",
+  "p_max": 0.6686348614703158,
+  "entropy_nats": 0.8620929583637988,
+  "text": "Most likely result has P = 66.9%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.2% \u00b1 0.7% (n=4081, mean forecast 64.2%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.3% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: HIGH (entropy 0.862 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Stuttgart: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Union Berlin: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Stuttgart 2\u20131 Union Berlin is the single most probable scoreline at 9.8%: expected goals 2.45\u20131.10 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 66.9%/18.7%/14.4%.",
+ "resolved": {
+  "home_key": "Germany:Stuttgart",
+  "away_key": "Germany:Union Berlin",
+  "div": "D1",
+  "home_div": "D1",
+  "away_div": "D1",
+  "country": "Germany"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: 1. FC Union Berlin at VfB Stuttgart\nCompetition: Bundesliga\nDate: 2026-12-12 09:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-09\n\nPRIMARY FINAL SCORE PREDICTION\n\nVfB Stuttgart 2 \u2013 1 1. FC Union Berlin\n(modal exact score, probability 9.8%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 2.45\nAway: 1.10\nExpected Total: 3.55\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 66.9%\nDraw: 18.7%\nAway Win: 14.4%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 2\u20131: 9.8%\n2. 2\u20130: 8.6%\n3. 1\u20131: 8.3%\n4. 3\u20131: 8.1%\n5. 3\u20130: 7.0%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 12.3%\nTotal 2 goals: 18.4%\nTotal 3 goals: 21.6%\nTotal 4 goals: 19.5%\nTotal 5+ goals: 28.1%\n\nBoth Teams Score: 62.5%\nClean sheet VfB Stuttgart: 32.4% \u00b7 Clean sheet 1. FC Union Berlin: 8.0%\n\nMATCH INTELLIGENCE\n\n1. Stuttgart attack vs Union Berlin defence: time-weighted strength gap multiplies Stuttgart's scoring rate by \u00d71.52 relative to an average pairing (from 30/29 decay-weighted matches).\n2. Independent results-only Elo: Stuttgart 1670 vs Union Berlin 1474 (gap +196 before home advantage).\n3. Home advantage (Germany, fitted from results): \u00d71.32 on Stuttgart's scoring rate.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 66.9%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.2% \u00b1 0.7% (n=4081, mean forecast 64.2%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.3% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: HIGH (entropy 0.862 nats of max 1.099).\nParameter-uncertainty 80% bands: xG VfB Stuttgart 1.93\u20133.01, xG 1. FC Union Berlin 0.82\u20131.41; P(home win) 55.0%\u201377.1%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0013 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nStuttgart: INFERRED\n  Dennis Seimen (G), Jeff Chabot (D), Ramon Hendriks (D), Maximilian Mittelst\u00e4dt (M), Deniz Undav (F), Grischa Pr\u00f6mel (M), Ermedin Demirovi\u0107 (F), Chris F\u00fchrich (F), Jamie Leweling (M), Finn Jeltsch (D), Angelo Stiller (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.040 (log) \u00b7 continuity +0.16 \u00b7 P(backup GK) 30%\nUnion Berlin: INFERRED\n  Frederik R\u00f8nnow (G), Michel Aebischer (M), Andr\u00e1s Sch\u00e4fer (M), Rani Khedira (M), Janik Haberer (D), Zeno Van Den Bosch (D), Jeong Woo-Yeong (M), Derrick K\u00f6hn (D), Marvin Friedrich (D), Tom Rothe (D), Kastriot Imeri (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.281 (log) \u00b7 continuity -0.62 \u00b7 P(backup GK) 29%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nMHPArena, Stuttgart: 5.1 \u00b0C, wind 1.6 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-10 17:10 EST]\n\nREST & TRAVEL\n\nStuttgart: 6 days' rest, 3 matches in previous 21 days \u00b7 Union Berlin: 7 days' rest, 3 in 21 days \u00b7 away travel 509.4 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 66.9% / 18.7% / 14.4%, xG 2.45\u20131.10\n- Understat xG component (validated, in ensemble): home +0.41 pp, draw -0.27 pp, away -0.14 pp; xG +0.107 / +0.062\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.90 pp, draw -0.48 pp, away -0.42 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +3.48 pp, draw -1.23 pp, away -2.25 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Stuttgart: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Union Berlin: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nStuttgart 2\u20131 Union Berlin is the single most probable scoreline at 9.8%: expected goals 2.45\u20131.10 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 66.9%/18.7%/14.4%.\n",
+ "refresh_id": "aa53310afb214431b3608f83f6bd34c2",
+ "frozen_at": "2026-12-10T22:10:55+00:00",
+ "sha256": "5ba3035f2fd2b30d6f0c95d23a191d4e89db73e61b90173c2cf18563b1c980c5"
+}

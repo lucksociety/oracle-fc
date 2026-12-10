@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-09",
+ "input_fingerprint": "0dd0c2fb5c4537d6496e8bf055d250b9f055438724ef30a5846b7e72b5f6b235",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-10T22:11:50+00:00",
+ "fixture": {
+  "event_id": "POLY-1507926",
+  "home_name": "Le Havre AC",
+  "away_name": "Le Mans FC",
+  "competition": "Ligue 1",
+  "subcategory": "fl1",
+  "kickoff_utc": "2026-12-12T19:45:00+00:00",
+  "kickoff_local": "2026-12-12 14:45 EST",
+  "home_matched": "Le Havre",
+  "away_matched": "Le Mans",
+  "match_methods": {
+   "home": {
+    "source": "Le Havre AC",
+    "matched": "Le Havre",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "Le Mans FC",
+    "matched": "Le Mans",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.35168314998875105,
+  "p_draw": 0.2731115428919296,
+  "p_away": 0.37520530711931943,
+  "xg_home": 1.3463961771790005,
+  "xg_away": 1.3960292279884348,
+  "xg_total": 2.7424254051674355,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.13203587309293108
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.13203587309293108
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.08708829568021427
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.08435136224272716
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.08375459332837773
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.0807663155415075
+   }
+  ],
+  "btts": 0.574743210209052,
+  "totals_over": {
+   "over_0.5": 0.933943170779941,
+   "over_1.5": 0.7688254929957063,
+   "over_2.5": 0.5187604209353801,
+   "over_3.5": 0.29502463157351616,
+   "over_4.5": 0.1397527965026296,
+   "over_5.5": 0.05730355687763419,
+   "over_6.5": 0.0201660656357758
+  },
+  "total_buckets": {
+   "0-1": 0.23117450700429373,
+   "2": 0.2500650720603263,
+   "3": 0.2237357893618639,
+   "4": 0.15527183507088657,
+   "5+": 0.1397527965026296
+  },
+  "clean_sheet_home": 0.23901196887684134,
+  "clean_sheet_away": 0.2523016501341658,
+  "home_goal_dist": [
+   0.2523016501341658,
+   0.3572757616725503,
+   0.24050654607345656,
+   0.10510645041562254,
+   0.0339291956205601,
+   0.008665904230784983,
+   0.0018276114915356466,
+   0.0003868803613242458
+  ],
+  "away_goal_dist": [
+   0.23901196887684134,
+   0.3527061044872745,
+   0.246774388304461,
+   0.11179759201340292,
+   0.0373031314521852,
+   0.009817424240269556,
+   0.0021267367967628993,
+   0.0004626538288025802
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -2,
+    2
+   ]
+  },
+  "score_grid": [
+   [
+    0.066057,
+    0.084351,
+    0.061405,
+    0.027991,
+    0.009374,
+    0.002471,
+    0.000536
+   ],
+   [
+    0.080766,
+    0.132036,
+    0.087088,
+    0.03968,
+    0.013282,
+    0.0035,
+    0.000759
+   ],
+   [
+    0.056624,
+    0.083755,
+    0.061336,
+    0.026829,
+    0.008975,
+    0.002364,
+    0.000512
+   ],
+   [
+    0.024901,
+    0.036813,
+    0.02588,
+    0.012264,
+    0.003939,
+    0.001037,
+    0.000224
+   ],
+   [
+    0.008069,
+    0.011923,
+    0.008377,
+    0.003811,
+    0.001326,
+    0.000335,
+    7.2e-05
+   ],
+   [
+    0.002065,
+    0.003049,
+    0.002141,
+    0.000974,
+    0.000325,
+    8.9e-05,
+    1.8e-05
+   ],
+   [
+    0.000436,
+    0.000643,
+    0.000452,
+    0.000205,
+    6.8e-05,
+    1.8e-05,
+    4e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.35235,
+  "p_draw": 0.273885,
+  "p_away": 0.373765,
+  "se": [
+   0.001068174792578443,
+   0.0009971760295329004,
+   0.001081814967485198
+  ],
+  "max_abs_dev_vs_exact": 0.0014403071193194172,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   0.9839754219988276,
+   1.7481962102272124
+  ],
+  "xg_away_80": [
+   1.0371394561081675,
+   1.7824748721300072
+  ],
+  "p_home_80": [
+   0.24887627290453151,
+   0.47859761826203434
+  ],
+  "p_draw_80": [
+   0.22984289309005504,
+   0.2955701480087133
+  ],
+  "p_away_80": [
+   0.26721147577075616,
+   0.49157175124614255
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.2278652716464906,
+   0.20097452400670035
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.3241761990023576,
+   "p_draw": 0.2779869638897228,
+   "p_away": 0.3978368371079196,
+   "xg_home": 1.1788400462819295,
+   "xg_away": 1.3338858613939397,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.3866519411332956,
+   "p_draw": 0.25373115001077257,
+   "p_away": 0.3596169088559317,
+   "xg_home": 1.4196601936671576,
+   "xg_away": 1.3602335876642664,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.2858286967216339,
+   "p_draw": 0.29197600016384234,
+   "p_away": 0.4221953031145239,
+   "xg_home": 1.0275324865559419,
+   "xg_away": 1.3062693910599006,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4395849210076559,
+   "p_draw": 0.24468657459139945,
+   "p_away": 0.31572850440094463,
+   "xg_home": 1.5936887445237014,
+   "xg_away": 1.3150897053422173,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.3395487924083829,
+   "p_draw": 0.26856030903280553,
+   "p_away": 0.39189089855881165,
+   "xg_home": 1.276682185114387,
+   "xg_away": 1.389688093105947,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Le Havre attack vs Le Mans defence: time-weighted strength gap multiplies Le Havre's scoring rate by \u00d70.84 relative to an average pairing (from 30/24 decay-weighted matches).",
+   "effect": 0.1705
+  },
+  {
+   "text": "Home advantage (France, fitted from results): \u00d71.16 on Le Havre's scoring rate.",
+   "effect": 0.1455
+  },
+  {
+   "text": "Le Mans attack vs Le Havre defence: rate multiplier \u00d71.10 for the away side.",
+   "effect": 0.0985
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.35168314998875105,
+  "p_draw": 0.2731115428919296,
+  "p_away": 0.37520530711931943,
+  "xg_home": 1.3463961771790005,
+  "xg_away": 1.3960292279884348
+ },
+ "context": {
+  "fetched_at": "2026-12-10T22:11:50+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Arnaud Bodart",
+      "pos": "G"
+     },
+     {
+      "name": "Ahmed Touba",
+      "pos": "D"
+     },
+     {
+      "name": "Simon Ebonog",
+      "pos": "M"
+     },
+     {
+      "name": "Amir Richardson",
+      "pos": "M"
+     },
+     {
+      "name": "Ayumu Seko",
+      "pos": "D"
+     },
+     {
+      "name": "Junior Mwanga",
+      "pos": "M"
+     },
+     {
+      "name": "Djibril Ouziad",
+      "pos": "D"
+     },
+     {
+      "name": "Josh Maja",
+      "pos": "F"
+     },
+     {
+      "name": "Mbwana Samatta",
+      "pos": "M"
+     },
+     {
+      "name": "Rayan Fofana",
+      "pos": "F"
+     },
+     {
+      "name": "Rassoul Ndiaye",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.004,
+    "mean_continuity": -0.107,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Nicolas Kocik",
+      "pos": "G"
+     },
+     {
+      "name": "Louis Mafouta",
+      "pos": "F"
+     },
+     {
+      "name": "Lucas Bretelle",
+      "pos": "M"
+     },
+     {
+      "name": "Samuel Yohou",
+      "pos": "D"
+     },
+     {
+      "name": "Lucas Calodat",
+      "pos": "M"
+     },
+     {
+      "name": "Lucas Buad\u00e9s",
+      "pos": "M"
+     },
+     {
+      "name": "Rayan Bamba",
+      "pos": "D"
+     },
+     {
+      "name": "Harold Voyer",
+      "pos": "D"
+     },
+     {
+      "name": "Dame Gueye",
+      "pos": "F"
+     },
+     {
+      "name": "Jean Vercruysse",
+      "pos": "M"
+     },
+     {
+      "name": "Daouda Traor\u00e9",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.053,
+    "mean_continuity": -0.104,
+    "p_backup_gk": 0.27
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 7,
+    "n21": 2,
+    "last_match": "2026-12-05"
+   },
+   "away": {
+    "rest_days": 7,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 171.2
+  },
+  "venue": {
+   "name": "Stade CMA CGM Oc\u00e9ane",
+   "city": "Le Havre",
+   "lat": 49.498869432,
+   "lon": 0.169708751
+  },
+  "weather": {
+   "precip_mm_2h": 0.30000000000000004,
+   "wind_ms": 3.4299999999999997,
+   "temp_c": 10.3,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=49.499&longitude=0.17",
+   "fetched_at": "2026-12-10T22:11:51+00:00",
+   "lat": 49.498869432,
+   "lon": 0.169708751
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -2.92,
+    "d_p_draw_pp": 0.91,
+    "d_p_away_pp": 2.01,
+    "d_xg_home": -0.087,
+    "d_xg_away": 0.019
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0143,
+    "away_rate_mult": 1.0046,
+    "d_p_home_pp": 0.36,
+    "d_p_draw_pp": -0.14,
+    "d_p_away_pp": -0.22,
+    "d_xg_home": 0.019,
+    "d_xg_away": 0.006,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0069,
+    "away_rate_mult": 1.0069,
+    "d_p_home_pp": 0.05,
+    "d_p_draw_pp": -0.11,
+    "d_p_away_pp": 0.06,
+    "d_xg_home": 0.009,
+    "d_xg_away": 0.009,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0104,
+    "away_rate_mult": 0.9838,
+    "d_p_home_pp": 0.8,
+    "d_p_draw_pp": 0.02,
+    "d_p_away_pp": -0.82,
+    "d_xg_home": 0.014,
+    "d_xg_away": -0.021,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 7.0,
+   "rest_a": 7.0,
+   "n21_h": 2.0,
+   "n21_a": 3.0,
+   "travel_km": 171.24629651034732,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.30000000000000004,
+   "wind_ms": 3.4299999999999997,
+   "temp_c": 10.3
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.0052,
+  "away_rate_mult": 0.9919,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.35562342466333946,
+  "p_draw": 0.27332810300323235,
+  "p_away": 0.3710484723334283,
+  "xg_home": 1.3532296801034447,
+  "xg_away": 1.3854191924399726,
+  "xg_total": 2.7386488725434175,
+  "btts": 0.5739778431636287,
+  "totals_over": {
+   "over_0.5": 0.9336618215860697,
+   "over_1.5": 0.7681205311497113,
+   "over_2.5": 0.517810219687341,
+   "over_3.5": 0.29418753263875275,
+   "over_4.5": 0.1392098801807052,
+   "over_5.5": 0.057022861982423734,
+   "over_6.5": 0.020047714710935992
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.13216029173286103
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.13216029173286103
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.08647127110285091
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.08427715718964941
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.08401888214461085
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.08152240829174753
+   }
+  ],
+  "score_grid": [
+   [
+    0.066338,
+    0.084019,
+    0.060683,
+    0.027454,
+    0.009127,
+    0.00239,
+    0.000515
+   ],
+   [
+    0.081522,
+    0.13216,
+    0.086471,
+    0.039096,
+    0.012989,
+    0.003399,
+    0.000732
+   ],
+   [
+    0.057467,
+    0.084277,
+    0.061213,
+    0.026564,
+    0.00882,
+    0.002306,
+    0.000496
+   ],
+   [
+    0.02542,
+    0.037253,
+    0.02597,
+    0.012208,
+    0.00389,
+    0.001016,
+    0.000219
+   ],
+   [
+    0.008289,
+    0.012138,
+    0.008456,
+    0.003815,
+    0.001317,
+    0.00033,
+    7.1e-05
+   ],
+   [
+    0.002135,
+    0.003125,
+    0.002175,
+    0.000981,
+    0.000325,
+    8.8e-05,
+    1.8e-05
+   ],
+   [
+    0.000454,
+    0.000664,
+    0.000462,
+    0.000208,
+    6.9e-05,
+    1.8e-05,
+    4e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.37520530711931943,
+  "entropy_nats": 1.0897891785130875,
+  "text": "Most likely result has P = 37.5%. In the out-of-sample backtest, favourites priced 0.33\u20130.40 won 38.1% \u00b1 0.5% (n=8660, mean forecast 37.8%). Backtest RPS for F1: 0.2074; exact-score top-5 hit rate 45.3% (n=1026). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.090 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Le Havre: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Le Mans: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Le Havre 1\u20131 Le Mans is the single most probable scoreline at 13.2%: expected goals 1.35\u20131.40 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 35.2%/27.3%/37.5%.",
+ "resolved": {
+  "home_key": "France:Le Havre",
+  "away_key": "France:Le Mans",
+  "div": "F1",
+  "home_div": "F1",
+  "away_div": "F1",
+  "country": "France"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Le Mans FC at Le Havre AC\nCompetition: Ligue 1\nDate: 2026-12-12 14:45 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-09\n\nPRIMARY FINAL SCORE PREDICTION\n\nLe Havre AC 1 \u2013 1 Le Mans FC\n(modal exact score, probability 13.2%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.35\nAway: 1.40\nExpected Total: 2.74\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 35.2%\nDraw: 27.3%\nAway Win: 37.5%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 13.2%\n2. 1\u20132: 8.7%\n3. 0\u20131: 8.4%\n4. 2\u20131: 8.4%\n5. 1\u20130: 8.1%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 23.1%\nTotal 2 goals: 25.0%\nTotal 3 goals: 22.4%\nTotal 4 goals: 15.5%\nTotal 5+ goals: 14.0%\n\nBoth Teams Score: 57.5%\nClean sheet Le Havre AC: 23.9% \u00b7 Clean sheet Le Mans FC: 25.2%\n\nMATCH INTELLIGENCE\n\n1. Le Havre attack vs Le Mans defence: time-weighted strength gap multiplies Le Havre's scoring rate by \u00d70.84 relative to an average pairing (from 30/24 decay-weighted matches).\n2. Home advantage (France, fitted from results): \u00d71.16 on Le Havre's scoring rate.\n3. Le Mans attack vs Le Havre defence: rate multiplier \u00d71.10 for the away side.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 37.5%. In the out-of-sample backtest, favourites priced 0.33\u20130.40 won 38.1% \u00b1 0.5% (n=8660, mean forecast 37.8%). Backtest RPS for F1: 0.2074; exact-score top-5 hit rate 45.3% (n=1026). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.090 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Le Havre AC 0.98\u20131.75, xG Le Mans FC 1.04\u20131.78; P(home win) 24.9%\u201347.9%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0014 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nLe Havre: INFERRED\n  Arnaud Bodart (G), Ahmed Touba (D), Simon Ebonog (M), Amir Richardson (M), Ayumu Seko (D), Junior Mwanga (M), Djibril Ouziad (D), Josh Maja (F), Mbwana Samatta (M), Rayan Fofana (F), Rassoul Ndiaye (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.004 (log) \u00b7 continuity -0.11 \u00b7 P(backup GK) 0%\nLe Mans: INFERRED\n  Nicolas Kocik (G), Louis Mafouta (F), Lucas Bretelle (M), Samuel Yohou (D), Lucas Calodat (M), Lucas Buad\u00e9s (M), Rayan Bamba (D), Harold Voyer (D), Dame Gueye (F), Jean Vercruysse (M), Daouda Traor\u00e9 (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.053 (log) \u00b7 continuity -0.10 \u00b7 P(backup GK) 27%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nStade CMA CGM Oc\u00e9ane, Le Havre: 10.3 \u00b0C, wind 3.4 m/s, precipitation 0.3 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-10 17:11 EST]\n\nREST & TRAVEL\n\nLe Havre: 7 days' rest, 2 matches in previous 21 days \u00b7 Le Mans: 7 days' rest, 3 in 21 days \u00b7 away travel 171.2 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 35.2% / 27.3% / 37.5%, xG 1.35\u20131.40\n- Understat xG component (validated, in ensemble): home -2.92 pp, draw +0.91 pp, away +2.01 pp; xG -0.087 / +0.019\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.36 pp, draw -0.14 pp, away -0.22 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.05 pp, draw -0.11 pp, away +0.06 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +0.80 pp, draw +0.02 pp, away -0.82 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Le Havre: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Le Mans: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nLe Havre 1\u20131 Le Mans is the single most probable scoreline at 13.2%: expected goals 1.35\u20131.40 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 35.2%/27.3%/37.5%.\n",
+ "refresh_id": "aa53310afb214431b3608f83f6bd34c2",
+ "frozen_at": "2026-12-10T22:11:51+00:00",
+ "sha256": "2801e91a9e33283429c8204af97c7586e7a23975097afcc3dcae5c0bb2a10a90"
+}
