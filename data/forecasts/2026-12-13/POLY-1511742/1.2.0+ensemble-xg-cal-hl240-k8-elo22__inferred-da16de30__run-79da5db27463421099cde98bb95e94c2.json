@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-11",
+ "input_fingerprint": "9f340f23fad3e66d0043275b0c22f7a334d8c2cc692a826d551ba45e10ba82d9",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-11T23:48:17+00:00",
+ "fixture": {
+  "event_id": "POLY-1511742",
+  "home_name": "1. FSV Mainz 05",
+  "away_name": "SC Freiburg",
+  "competition": "Bundesliga",
+  "subcategory": "bun",
+  "kickoff_utc": "2026-12-13T14:30:00+00:00",
+  "kickoff_local": "2026-12-13 09:30 EST",
+  "home_matched": "Mainz",
+  "away_matched": "Freiburg",
+  "match_methods": {
+   "home": {
+    "source": "1. FSV Mainz 05",
+    "matched": "Mainz",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "SC Freiburg",
+    "matched": "Freiburg",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.4189118888536416,
+  "p_draw": 0.2514898319849591,
+  "p_away": 0.32959827916139933,
+  "xg_home": 1.6662358084946602,
+  "xg_away": 1.46198109845864,
+  "xg_total": 3.1282169069533,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.1155772362905537
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.1155772362905537
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.0915898113749823
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.0799508008133679
+   },
+   {
+    "home": 2,
+    "away": 2,
+    "p": 0.07012178970509426
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.06759320075517097
+   }
+  ],
+  "btts": 0.6402809659812457,
+  "totals_over": {
+   "over_0.5": 0.9552790088311958,
+   "over_1.5": 0.8288675632423322,
+   "over_2.5": 0.6086105715144368,
+   "over_3.5": 0.38260267142198495,
+   "over_4.5": 0.20292201406193466,
+   "over_5.5": 0.09362913495924517,
+   "over_6.5": 0.03728617091296374
+  },
+  "total_buckets": {
+   "0-1": 0.17113243675766776,
+   "2": 0.22025699172789556,
+   "3": 0.2260079000924517,
+   "4": 0.17968065736005034,
+   "5+": 0.20292201406193466
+  },
+  "clean_sheet_home": 0.22335858097163103,
+  "clean_sheet_away": 0.18108144421592737,
+  "home_goal_dist": [
+   0.18108144421592737,
+   0.31970796712737437,
+   0.26852328330929065,
+   0.14646851550179524,
+   0.059040045038824,
+   0.018839542562029847,
+   0.004965667567849547,
+   0.0013735346769089558
+  ],
+  "away_goal_dist": [
+   0.22335858097163103,
+   0.3453742885754866,
+   0.25350523067393704,
+   0.12050866441253293,
+   0.04224214791034739,
+   0.011708395579083881,
+   0.0026786972448583396,
+   0.0006239946321227292
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -2,
+    2
+   ]
+  },
+  "score_grid": [
+   [
+    0.044721,
+    0.058818,
+    0.045316,
+    0.021767,
+    0.007699,
+    0.002149,
+    0.000495
+   ],
+   [
+    0.067593,
+    0.115577,
+    0.079951,
+    0.038276,
+    0.013494,
+    0.003754,
+    0.000861
+   ],
+   [
+    0.059364,
+    0.09159,
+    0.070122,
+    0.03214,
+    0.011294,
+    0.003132,
+    0.000716
+   ],
+   [
+    0.032701,
+    0.050304,
+    0.036879,
+    0.018265,
+    0.006145,
+    0.001698,
+    0.000387
+   ],
+   [
+    0.01328,
+    0.020371,
+    0.014891,
+    0.007062,
+    0.002567,
+    0.000679,
+    0.000154
+   ],
+   [
+    0.00426,
+    0.006517,
+    0.004751,
+    0.002247,
+    0.000782,
+    0.000224,
+    4.9e-05
+   ],
+   [
+    0.001127,
+    0.001721,
+    0.001251,
+    0.00059,
+    0.000205,
+    5.6e-05,
+    1.3e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.42016000000000003,
+  "p_draw": 0.25146,
+  "p_away": 0.32838,
+  "se": [
+   0.0011036883038249522,
+   0.0009701233643202291,
+   0.00105011088843036
+  ],
+  "max_abs_dev_vs_exact": 0.0012481111463584216,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.2800600882435422,
+   2.0879156332591107
+  ],
+  "xg_away_80": [
+   1.1069633261980987,
+   1.841577004173842
+  ],
+  "p_home_80": [
+   0.31449535738765033,
+   0.539560983141898
+  ],
+  "p_draw_80": [
+   0.2129396193894481,
+   0.27032166307741
+  ],
+  "p_away_80": [
+   0.23299899243775732,
+   0.440459128897355
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.19397537380024973,
+   0.18890030075065106
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.43336133172713076,
+   "p_draw": 0.24736818427092927,
+   "p_away": 0.3192704840019399,
+   "xg_home": 1.6507348733899632,
+   "xg_away": 1.3891145063651904,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.3744046510105793,
+   "p_draw": 0.24135956513884985,
+   "p_away": 0.38423578385057083,
+   "xg_home": 1.5065340228104287,
+   "xg_away": 1.529004322632367,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.46275584970543315,
+   "p_draw": 0.2472509074333679,
+   "p_away": 0.289993242861199,
+   "xg_home": 1.7265439434269456,
+   "xg_away": 1.3281411805419052,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.45413741603974084,
+   "p_draw": 0.23044641452837497,
+   "p_away": 0.3154161694318843,
+   "xg_home": 1.7711190534839896,
+   "xg_away": 1.444440732237717,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.4488256129274212,
+   "p_draw": 0.24312562196348492,
+   "p_away": 0.30804876510909407,
+   "xg_home": 1.711480536721464,
+   "xg_away": 1.385498966087428,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Home advantage (Germany, fitted from results): \u00d71.32 on Mainz's scoring rate.",
+   "effect": 0.2743
+  },
+  {
+   "text": "Context \u2014 Understat xG component (validated, in ensemble): home win +4.7 pp, draw +0.1 pp, away win -4.8 pp (xG +0.13 / -0.09).",
+   "effect": 0.1431
+  },
+  {
+   "text": "Freiburg attack vs Mainz defence: rate multiplier \u00d71.15 for the away side.",
+   "effect": 0.1386
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.4189118888536416,
+  "p_draw": 0.2514898319849591,
+  "p_away": 0.32959827916139933,
+  "xg_home": 1.6662358084946602,
+  "xg_away": 1.46198109845864
+ },
+ "context": {
+  "fetched_at": "2026-12-11T23:48:17+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Robin Zentner",
+      "pos": "G"
+     },
+     {
+      "name": "Kaishu Sano",
+      "pos": "M"
+     },
+     {
+      "name": "Nadiem Amiri",
+      "pos": "M"
+     },
+     {
+      "name": "Anthony Caci",
+      "pos": "M"
+     },
+     {
+      "name": "Stefan Posch",
+      "pos": "D"
+     },
+     {
+      "name": "Kacper Potulski",
+      "pos": "D"
+     },
+     {
+      "name": "Sheraldo Becker",
+      "pos": "F"
+     },
+     {
+      "name": "Phillip Tietz",
+      "pos": "F"
+     },
+     {
+      "name": "Danny da Costa",
+      "pos": "D"
+     },
+     {
+      "name": "Phillipp Mwene",
+      "pos": "M"
+     },
+     {
+      "name": "Fabio Gruber",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.117,
+    "mean_continuity": -0.82,
+    "p_backup_gk": 0.31
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Mio Backhaus",
+      "pos": "G"
+     },
+     {
+      "name": "Maximilian Eggestein",
+      "pos": "M"
+     },
+     {
+      "name": "Matthias Ginter",
+      "pos": "D"
+     },
+     {
+      "name": "Philipp Lienhart",
+      "pos": "D"
+     },
+     {
+      "name": "Derry Scherhant",
+      "pos": "F"
+     },
+     {
+      "name": "Jan-Niklas Beste",
+      "pos": "F"
+     },
+     {
+      "name": "Philipp Treu",
+      "pos": "D"
+     },
+     {
+      "name": "Jordy Makengo",
+      "pos": "D"
+     },
+     {
+      "name": "Yannik Engelhardt",
+      "pos": "M"
+     },
+     {
+      "name": "Igor Matanovi\u0107",
+      "pos": "F"
+     },
+     {
+      "name": "Yuito Suzuki",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.033,
+    "mean_continuity": -1.339,
+    "p_backup_gk": 0.26
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 8,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "away": {
+    "rest_days": 8,
+    "n21": 2,
+    "last_match": "2026-12-05"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 220.2
+  },
+  "venue": {
+   "name": "MEWA ARENA",
+   "city": "Mainz",
+   "lat": 49.984627,
+   "lon": 8.224125
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 3.085,
+   "temp_c": 8.6,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=49.985&longitude=8.224",
+   "fetched_at": "2026-12-11T23:48:18+00:00",
+   "lat": 49.984627,
+   "lon": 8.224125
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 4.69,
+    "d_p_draw_pp": 0.08,
+    "d_p_away_pp": -4.77,
+    "d_xg_home": 0.128,
+    "d_xg_away": -0.089
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0167,
+    "away_rate_mult": 1.0054,
+    "d_p_home_pp": 0.49,
+    "d_p_draw_pp": -0.19,
+    "d_p_away_pp": -0.3,
+    "d_xg_home": 0.027,
+    "d_xg_away": 0.008,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9776,
+    "away_rate_mult": 1.0019,
+    "d_p_home_pp": -0.91,
+    "d_p_draw_pp": 0.17,
+    "d_p_away_pp": 0.74,
+    "d_xg_home": -0.035,
+    "d_xg_away": 0.003,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 8.0,
+   "rest_a": 8.0,
+   "n21_h": 3.0,
+   "n21_a": 2.0,
+   "travel_km": 220.16387597183206,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 3.085,
+   "temp_c": 8.6
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9888,
+  "away_rate_mult": 1.001,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.41432538421520115,
+  "p_draw": 0.2524338816669613,
+  "p_away": 0.33324073411783756,
+  "xg_home": 1.648502304935457,
+  "xg_away": 1.4634697421359524,
+  "xg_total": 3.1119720470714096,
+  "btts": 0.6378338901523244,
+  "totals_over": {
+   "over_0.5": 0.954502340739598,
+   "over_1.5": 0.8266221866602422,
+   "over_2.5": 0.6050347415250098,
+   "over_3.5": 0.3789077274564711,
+   "over_4.5": 0.20009761077339222,
+   "over_5.5": 0.09191319958077891,
+   "over_6.5": 0.03643225987676089
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11633341968113753
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11633341968113753
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09115603432955512
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.08056130295681842
+   },
+   {
+    "home": 2,
+    "away": 2,
+    "p": 0.06985258282396672
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.06798459915341325
+   }
+  ],
+  "score_grid": [
+   [
+    0.045498,
+    0.059896,
+    0.046205,
+    0.022229,
+    0.007878,
+    0.002204,
+    0.000509
+   ],
+   [
+    0.067985,
+    0.116333,
+    0.080561,
+    0.038623,
+    0.01364,
+    0.003803,
+    0.000875
+   ],
+   [
+    0.059049,
+    0.091156,
+    0.069853,
+    0.032056,
+    0.011282,
+    0.003135,
+    0.000718
+   ],
+   [
+    0.032181,
+    0.049522,
+    0.036332,
+    0.018013,
+    0.006069,
+    0.00168,
+    0.000384
+   ],
+   [
+    0.012934,
+    0.019844,
+    0.014513,
+    0.006889,
+    0.002507,
+    0.000665,
+    0.000151
+   ],
+   [
+    0.004107,
+    0.006284,
+    0.004582,
+    0.002168,
+    0.000756,
+    0.000216,
+    4.7e-05
+   ],
+   [
+    0.001077,
+    0.001643,
+    0.001195,
+    0.000564,
+    0.000196,
+    5.4e-05,
+    1.3e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.4189118888536416,
+  "entropy_nats": 1.0774524448250986,
+  "text": "Most likely result has P = 41.9%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.3% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.077 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Mainz: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Freiburg: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Mainz 1\u20131 Freiburg is the single most probable scoreline at 11.6%: expected goals 1.67\u20131.46 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 41.9%/25.1%/33.0%.",
+ "resolved": {
+  "home_key": "Germany:Mainz",
+  "away_key": "Germany:Freiburg",
+  "div": "D1",
+  "home_div": "D1",
+  "away_div": "D1",
+  "country": "Germany"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: SC Freiburg at 1. FSV Mainz 05\nCompetition: Bundesliga\nDate: 2026-12-13 09:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-11\n\nPRIMARY FINAL SCORE PREDICTION\n\n1. FSV Mainz 05 1 \u2013 1 SC Freiburg\n(modal exact score, probability 11.6%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.67\nAway: 1.46\nExpected Total: 3.13\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 41.9%\nDraw: 25.1%\nAway Win: 33.0%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 11.6%\n2. 2\u20131: 9.2%\n3. 1\u20132: 8.0%\n4. 2\u20132: 7.0%\n5. 1\u20130: 6.8%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 17.1%\nTotal 2 goals: 22.0%\nTotal 3 goals: 22.6%\nTotal 4 goals: 18.0%\nTotal 5+ goals: 20.3%\n\nBoth Teams Score: 64.0%\nClean sheet 1. FSV Mainz 05: 22.3% \u00b7 Clean sheet SC Freiburg: 18.1%\n\nMATCH INTELLIGENCE\n\n1. Home advantage (Germany, fitted from results): \u00d71.32 on Mainz's scoring rate.\n2. Context \u2014 Understat xG component (validated, in ensemble): home win +4.7 pp, draw +0.1 pp, away win -4.8 pp (xG +0.13 / -0.09).\n3. Freiburg attack vs Mainz defence: rate multiplier \u00d71.15 for the away side.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 41.9%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.3% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.077 nats of max 1.099).\nParameter-uncertainty 80% bands: xG 1. FSV Mainz 05 1.28\u20132.09, xG SC Freiburg 1.11\u20131.84; P(home win) 31.4%\u201354.0%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0012 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nMainz: INFERRED\n  Robin Zentner (G), Kaishu Sano (M), Nadiem Amiri (M), Anthony Caci (M), Stefan Posch (D), Kacper Potulski (D), Sheraldo Becker (F), Phillip Tietz (F), Danny da Costa (D), Phillipp Mwene (M), Fabio Gruber (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.117 (log) \u00b7 continuity -0.82 \u00b7 P(backup GK) 31%\nFreiburg: INFERRED\n  Mio Backhaus (G), Maximilian Eggestein (M), Matthias Ginter (D), Philipp Lienhart (D), Derry Scherhant (F), Jan-Niklas Beste (F), Philipp Treu (D), Jordy Makengo (D), Yannik Engelhardt (M), Igor Matanovi\u0107 (F), Yuito Suzuki (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.033 (log) \u00b7 continuity -1.34 \u00b7 P(backup GK) 26%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nMEWA ARENA, Mainz: 8.6 \u00b0C, wind 3.1 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-11 18:48 EST]\n\nREST & TRAVEL\n\nMainz: 8 days' rest, 3 matches in previous 21 days \u00b7 Freiburg: 8 days' rest, 2 in 21 days \u00b7 away travel 220.2 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 41.9% / 25.1% / 33.0%, xG 1.67\u20131.46\n- Understat xG component (validated, in ensemble): home +4.69 pp, draw +0.08 pp, away -4.77 pp; xG +0.128 / -0.089\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.49 pp, draw -0.19 pp, away -0.30 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -0.91 pp, draw +0.17 pp, away +0.74 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Mainz: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Freiburg: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nMainz 1\u20131 Freiburg is the single most probable scoreline at 11.6%: expected goals 1.67\u20131.46 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 41.9%/25.1%/33.0%.\n",
+ "refresh_id": "79da5db27463421099cde98bb95e94c2",
+ "frozen_at": "2026-12-11T23:48:18+00:00",
+ "sha256": "5a529523ed73c5c029ace0c75087dd4af4cca6f4e7f87adbc882f5192eea1399"
+}
