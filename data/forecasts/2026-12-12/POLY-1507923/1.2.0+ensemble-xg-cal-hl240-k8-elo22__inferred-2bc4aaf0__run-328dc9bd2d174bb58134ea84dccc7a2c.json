@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-11",
+ "input_fingerprint": "9f340f23fad3e66d0043275b0c22f7a334d8c2cc692a826d551ba45e10ba82d9",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-11T21:47:32+00:00",
+ "fixture": {
+  "event_id": "POLY-1507923",
+  "home_name": "OGC Nice",
+  "away_name": "Racing Club de Lens",
+  "competition": "Ligue 1",
+  "subcategory": "fl1",
+  "kickoff_utc": "2026-12-12T19:45:00+00:00",
+  "kickoff_local": "2026-12-12 14:45 EST",
+  "home_matched": "Nice",
+  "away_matched": "Lens",
+  "match_methods": {
+   "home": {
+    "source": "OGC Nice",
+    "matched": "Nice",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "Racing Club de Lens",
+    "matched": "Lens",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.3218524323657105,
+  "p_draw": 0.25581180484371435,
+  "p_away": 0.42233576279057516,
+  "xg_home": 1.4113962156269848,
+  "xg_away": 1.6383771759752186,
+  "xg_total": 3.049773391602203,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.11884065274143249
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.11884065274143249
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.092320683929546
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.07902122818806245
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.07258418670553084
+   },
+   {
+    "home": 2,
+    "away": 2,
+    "p": 0.06832038206295106
+   }
+  ],
+  "btts": 0.6268577573038859,
+  "totals_over": {
+   "over_0.5": 0.9509622552906762,
+   "over_1.5": 0.8163829374872015,
+   "over_2.5": 0.5901648281941941,
+   "over_3.5": 0.364746556212122,
+   "over_4.5": 0.19016636645288046,
+   "over_5.5": 0.08638460443264423,
+   "over_6.5": 0.03392407802144344
+  },
+  "total_buckets": {
+   "0-1": 0.1836170625127984,
+   "2": 0.2262181092930073,
+   "3": 0.2254182719820722,
+   "4": 0.17458018975924153,
+   "5+": 0.19016636645288046
+  },
+  "clean_sheet_home": 0.1867578190318852,
+  "clean_sheet_away": 0.23542216837355245,
+  "home_goal_dist": [
+   0.23542216837355245,
+   0.35092886029563264,
+   0.24835022177226646,
+   0.1138174789978286,
+   0.03845112977440503,
+   0.01026611036659702,
+   0.0022610693519831146,
+   0.000502961067734663
+  ],
+  "away_goal_dist": [
+   0.1867578190318852,
+   0.32322868603248517,
+   0.2665591892328708,
+   0.1429741562987649,
+   0.056737860935389225,
+   0.017841085057388607,
+   0.004638114778505896,
+   0.0012630886327101283
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -2,
+    2
+   ]
+  },
+  "score_grid": [
+   [
+    0.049038,
+    0.072584,
+    0.061896,
+    0.033236,
+    0.013176,
+    0.004132,
+    0.001071
+   ],
+   [
+    0.061995,
+    0.118841,
+    0.092321,
+    0.049727,
+    0.019772,
+    0.006218,
+    0.001615
+   ],
+   [
+    0.045482,
+    0.079021,
+    0.06832,
+    0.035454,
+    0.014137,
+    0.004458,
+    0.001161
+   ],
+   [
+    0.020841,
+    0.036326,
+    0.03026,
+    0.017072,
+    0.006557,
+    0.002073,
+    0.000541
+   ],
+   [
+    0.00703,
+    0.012293,
+    0.010271,
+    0.005582,
+    0.00233,
+    0.000709,
+    0.000186
+   ],
+   [
+    0.001871,
+    0.003281,
+    0.00275,
+    0.001498,
+    0.000602,
+    0.000199,
+    5e-05
+   ],
+   [
+    0.00041,
+    0.000722,
+    0.000607,
+    0.000331,
+    0.000134,
+    4.3e-05,
+    1.2e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.323265,
+  "p_draw": 0.25642,
+  "p_away": 0.420315,
+  "se": [
+   0.0010458602673756184,
+   0.0009763933213618373,
+   0.0011037443109139906
+  ],
+  "max_abs_dev_vs_exact": 0.00202076279057517,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.067172739827416,
+   1.789113997050258
+  ],
+  "xg_away_80": [
+   1.2369343040353444,
+   2.068075659423843
+  ],
+  "p_home_80": [
+   0.23205033854874768,
+   0.44239606256278874
+  ],
+  "p_draw_80": [
+   0.21574149326880865,
+   0.2736739923750167
+  ],
+  "p_away_80": [
+   0.3074554616708376,
+   0.539274076703285
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.20485778357025253,
+   0.19074877508156693
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.32776339840875734,
+   "p_draw": 0.25148569198625614,
+   "p_away": 0.4207509096049865,
+   "xg_home": 1.380009907194735,
+   "xg_away": 1.5908703281975551,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.33724686568075357,
+   "p_draw": 0.2529694341558939,
+   "p_away": 0.40978370016335247,
+   "xg_home": 1.309867258619036,
+   "xg_away": 1.4694410257639712,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.2256737411390643,
+   "p_draw": 0.22876319034553433,
+   "p_away": 0.5455630685154016,
+   "xg_home": 1.2075295023967403,
+   "xg_away": 1.9702805518753455,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4395849210076559,
+   "p_draw": 0.24468657459139945,
+   "p_away": 0.31572850440094463,
+   "xg_home": 1.5936887445237014,
+   "xg_away": 1.3150897053422173,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.3235145741480685,
+   "p_draw": 0.2428814921068163,
+   "p_away": 0.4336039337451152,
+   "xg_home": 1.437782596250774,
+   "xg_away": 1.6935698593204511,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Lens attack vs Nice defence: rate multiplier \u00d71.32 for the away side.",
+   "effect": 0.2742
+  },
+  {
+   "text": "Home advantage (France, fitted from results): \u00d71.16 on Nice's scoring rate.",
+   "effect": 0.1456
+  },
+  {
+   "text": "Independent results-only Elo: Nice 1604 vs Lens 1692 (gap -88 before home advantage).",
+   "effect": 0.1325
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.3218524323657105,
+  "p_draw": 0.25581180484371435,
+  "p_away": 0.42233576279057516,
+  "xg_home": 1.4113962156269848,
+  "xg_away": 1.6383771759752186
+ },
+ "context": {
+  "fetched_at": "2026-12-11T21:47:32+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Y\u00e9hvann Diouf",
+      "pos": "G"
+     },
+     {
+      "name": "Jonathan Clauss",
+      "pos": "M"
+     },
+     {
+      "name": "Youssouf Ndayishimiye",
+      "pos": "D"
+     },
+     {
+      "name": "Elye Wahi",
+      "pos": "F"
+     },
+     {
+      "name": "Niels Nkounkou",
+      "pos": "M"
+     },
+     {
+      "name": "Mohamed Amoura",
+      "pos": "M"
+     },
+     {
+      "name": "Hicham Boudaoui",
+      "pos": "M"
+     },
+     {
+      "name": "Mohamed Abdelmonem",
+      "pos": "D"
+     },
+     {
+      "name": "Axel Witsel",
+      "pos": "M"
+     },
+     {
+      "name": "Xavier Mandza",
+      "pos": "D"
+     },
+     {
+      "name": "Sofiane Diop",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.095,
+    "mean_continuity": -0.513,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Robin Risser",
+      "pos": "G"
+     },
+     {
+      "name": "Florian Thauvin",
+      "pos": "M"
+     },
+     {
+      "name": "Matthieu Udol",
+      "pos": "M"
+     },
+     {
+      "name": "Samson Baidoo",
+      "pos": "D"
+     },
+     {
+      "name": "Florian Sotoca",
+      "pos": "M"
+     },
+     {
+      "name": "Jean-Clair Todibo",
+      "pos": "D"
+     },
+     {
+      "name": "Micha\u00ebl Cuisance",
+      "pos": "M"
+     },
+     {
+      "name": "Amadou Haidara",
+      "pos": "M"
+     },
+     {
+      "name": "Ruben Aguilar",
+      "pos": "M"
+     },
+     {
+      "name": "Saud Abdulhamid",
+      "pos": "M"
+     },
+     {
+      "name": "Yacine Titraoui",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.095,
+    "mean_continuity": 0.277,
+    "p_backup_gk": 0.0
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 6,
+    "n21": 3,
+    "last_match": "2026-12-06"
+   },
+   "away": {
+    "rest_days": 7,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 817.9
+  },
+  "venue": {
+   "name": "Allianz Riviera",
+   "city": "Nice",
+   "lat": 43.705119412,
+   "lon": 7.192622423
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 2.87,
+   "temp_c": 7.5,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=43.705&longitude=7.193",
+   "fetched_at": "2026-12-11T21:47:33+00:00",
+   "lat": 43.705119412,
+   "lon": 7.192622423
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -0.84,
+    "d_p_draw_pp": -0.63,
+    "d_p_away_pp": 1.48,
+    "d_xg_home": 0.082,
+    "d_xg_away": 0.141
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0321,
+    "away_rate_mult": 1.0103,
+    "d_p_home_pp": 0.75,
+    "d_p_draw_pp": -0.24,
+    "d_p_away_pp": -0.51,
+    "d_xg_home": 0.044,
+    "d_xg_away": 0.017,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9561,
+    "away_rate_mult": 0.9875,
+    "d_p_home_pp": -1.06,
+    "d_p_draw_pp": 0.28,
+    "d_p_away_pp": 0.78,
+    "d_xg_home": -0.059,
+    "d_xg_away": -0.019,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 6.0,
+   "rest_a": 7.0,
+   "n21_h": 3.0,
+   "n21_a": 3.0,
+   "travel_km": 817.9081771187894,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 2.87,
+   "temp_c": 7.5
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9778,
+  "away_rate_mult": 0.9937,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.31642173250642813,
+  "p_draw": 0.25731665199903764,
+  "p_away": 0.4262616154945341,
+  "xg_home": 1.381492109459198,
+  "xg_away": 1.6283386791779209,
+  "xg_total": 3.009830788637119,
+  "btts": 0.6192127044386906,
+  "totals_over": {
+   "over_0.5": 0.9488818839321222,
+   "over_1.5": 0.8105265203185358,
+   "over_2.5": 0.581162063381998,
+   "over_3.5": 0.3556955188955726,
+   "over_4.5": 0.18342877086825077,
+   "over_5.5": 0.0823762660756664,
+   "over_6.5": 0.03196888748999478
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.12030689916607856
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.12030689916607856
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.09287610119944248
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.07823584423604357
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.07517417419771695
+   },
+   {
+    "home": 2,
+    "away": 2,
+    "p": 0.06720571778978165
+   }
+  ],
+  "score_grid": [
+   [
+    0.051118,
+    0.075174,
+    0.063717,
+    0.034021,
+    0.013417,
+    0.004187,
+    0.00108
+   ],
+   [
+    0.063181,
+    0.120307,
+    0.092876,
+    0.049735,
+    0.019668,
+    0.006154,
+    0.001591
+   ],
+   [
+    0.045341,
+    0.078236,
+    0.067206,
+    0.034665,
+    0.013745,
+    0.004312,
+    0.001118
+   ],
+   [
+    0.020334,
+    0.035193,
+    0.029121,
+    0.016327,
+    0.006234,
+    0.00196,
+    0.000509
+   ],
+   [
+    0.006717,
+    0.011659,
+    0.009675,
+    0.005224,
+    0.002168,
+    0.000656,
+    0.000171
+   ],
+   [
+    0.001751,
+    0.003049,
+    0.002537,
+    0.001373,
+    0.000549,
+    0.00018,
+    4.5e-05
+   ],
+   [
+    0.000377,
+    0.000657,
+    0.000548,
+    0.000298,
+    0.000119,
+    3.8e-05,
+    1e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.42233576279057516,
+  "entropy_nats": 1.077657801050473,
+  "text": "Most likely result has P = 42.2%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for F1: 0.2074; exact-score top-5 hit rate 45.3% (n=1026). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.078 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Nice: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Lens: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Nice 1\u20131 Lens is the single most probable scoreline at 11.9%: expected goals 1.41\u20131.64 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 32.2%/25.6%/42.2%.",
+ "resolved": {
+  "home_key": "France:Nice",
+  "away_key": "France:Lens",
+  "div": "F1",
+  "home_div": "F1",
+  "away_div": "F1",
+  "country": "France"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Racing Club de Lens at OGC Nice\nCompetition: Ligue 1\nDate: 2026-12-12 14:45 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-11\n\nPRIMARY FINAL SCORE PREDICTION\n\nOGC Nice 1 \u2013 1 Racing Club de Lens\n(modal exact score, probability 11.9%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.41\nAway: 1.64\nExpected Total: 3.05\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 32.2%\nDraw: 25.6%\nAway Win: 42.2%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 11.9%\n2. 1\u20132: 9.2%\n3. 2\u20131: 7.9%\n4. 0\u20131: 7.3%\n5. 2\u20132: 6.8%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 18.4%\nTotal 2 goals: 22.6%\nTotal 3 goals: 22.5%\nTotal 4 goals: 17.5%\nTotal 5+ goals: 19.0%\n\nBoth Teams Score: 62.7%\nClean sheet OGC Nice: 18.7% \u00b7 Clean sheet Racing Club de Lens: 23.5%\n\nMATCH INTELLIGENCE\n\n1. Lens attack vs Nice defence: rate multiplier \u00d71.32 for the away side.\n2. Home advantage (France, fitted from results): \u00d71.16 on Nice's scoring rate.\n3. Independent results-only Elo: Nice 1604 vs Lens 1692 (gap -88 before home advantage).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 42.2%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for F1: 0.2074; exact-score top-5 hit rate 45.3% (n=1026). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.078 nats of max 1.099).\nParameter-uncertainty 80% bands: xG OGC Nice 1.07\u20131.79, xG Racing Club de Lens 1.24\u20132.07; P(home win) 23.2%\u201344.2%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0020 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nNice: INFERRED\n  Y\u00e9hvann Diouf (G), Jonathan Clauss (M), Youssouf Ndayishimiye (D), Elye Wahi (F), Niels Nkounkou (M), Mohamed Amoura (M), Hicham Boudaoui (M), Mohamed Abdelmonem (D), Axel Witsel (M), Xavier Mandza (D), Sofiane Diop (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.095 (log) \u00b7 continuity -0.51 \u00b7 P(backup GK) 0%\nLens: INFERRED\n  Robin Risser (G), Florian Thauvin (M), Matthieu Udol (M), Samson Baidoo (D), Florian Sotoca (M), Jean-Clair Todibo (D), Micha\u00ebl Cuisance (M), Amadou Haidara (M), Ruben Aguilar (M), Saud Abdulhamid (M), Yacine Titraoui (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.095 (log) \u00b7 continuity +0.28 \u00b7 P(backup GK) 0%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nAllianz Riviera, Nice: 7.5 \u00b0C, wind 2.9 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-11 16:47 EST]\n\nREST & TRAVEL\n\nNice: 6 days' rest, 3 matches in previous 21 days \u00b7 Lens: 7 days' rest, 3 in 21 days \u00b7 away travel 817.9 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 32.2% / 25.6% / 42.2%, xG 1.41\u20131.64\n- Understat xG component (validated, in ensemble): home -0.84 pp, draw -0.63 pp, away +1.48 pp; xG +0.082 / +0.141\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.75 pp, draw -0.24 pp, away -0.51 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -1.06 pp, draw +0.28 pp, away +0.78 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Nice: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Lens: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nNice 1\u20131 Lens is the single most probable scoreline at 11.9%: expected goals 1.41\u20131.64 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 32.2%/25.6%/42.2%.\n",
+ "refresh_id": "328dc9bd2d174bb58134ea84dccc7a2c",
+ "frozen_at": "2026-12-11T21:47:33+00:00",
+ "sha256": "0d7c854c59c0e21221dd688dd38347200e6a114258143cca1ed499854acb4303"
+}

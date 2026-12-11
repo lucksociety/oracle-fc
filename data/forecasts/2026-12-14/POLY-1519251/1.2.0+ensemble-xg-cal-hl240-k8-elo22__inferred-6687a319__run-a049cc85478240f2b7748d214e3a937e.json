@@ -1,0 +1,766 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-11",
+ "input_fingerprint": "9f340f23fad3e66d0043275b0c22f7a334d8c2cc692a826d551ba45e10ba82d9",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-11T21:48:28+00:00",
+ "fixture": {
+  "event_id": "POLY-1519251",
+  "home_name": "Hull City AFC",
+  "away_name": "Tottenham Hotspur FC",
+  "competition": "Premier League",
+  "subcategory": "epl",
+  "kickoff_utc": "2026-12-14T20:00:00+00:00",
+  "kickoff_local": "2026-12-14 15:00 EST",
+  "home_matched": "Hull",
+  "away_matched": "Tottenham",
+  "match_methods": {
+   "home": {
+    "source": "Hull City AFC",
+    "matched": "Hull",
+    "method": "alias",
+    "score": 1.0
+   },
+   "away": {
+    "source": "Tottenham Hotspur FC",
+    "matched": "Tottenham",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.2922306926817591,
+  "p_draw": 0.26917593575475507,
+  "p_away": 0.438593371563486,
+  "xg_home": 1.2150341429347509,
+  "xg_away": 1.5307564180804305,
+  "xg_total": 2.7457905610151814,
+  "median_total": 3,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.13019311521406524
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.13019311521406524
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.09446974254658116
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.09262512640674371
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.07415307968809172
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.07389615508616332
+   }
+  ],
+  "btts": 0.5690763126944692,
+  "totals_over": {
+   "over_0.5": 0.9340614342208672,
+   "over_1.5": 0.7691730760176462,
+   "over_2.5": 0.5194682970430541,
+   "over_3.5": 0.29579633827249624,
+   "over_4.5": 0.14041516338771218,
+   "over_5.5": 0.057710529514997416,
+   "over_6.5": 0.020379665953724455
+  },
+  "total_buckets": {
+   "0-1": 0.23082692398235385,
+   "2": 0.24970477897459198,
+   "3": 0.22367195877055793,
+   "4": 0.1553811748847841,
+   "5+": 0.14041516338771218
+  },
+  "clean_sheet_home": 0.20841008430775917,
+  "clean_sheet_away": 0.28845216877690444,
+  "home_goal_dist": [
+   0.28845216877690444,
+   0.3685885232056352,
+   0.22322776115460755,
+   0.08746749496610494,
+   0.02523883725476043,
+   0.005748097652762723,
+   0.0010784826935019125,
+   0.00019863429572288915
+  ],
+  "away_goal_dist": [
+   0.20841008430775917,
+   0.3369735725916285,
+   0.2592108594150228,
+   0.12952545058806922,
+   0.04778073837608399,
+   0.013926667553901007,
+   0.0033468191639885393,
+   0.0008258080035468395
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    3
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -2,
+    2
+   ]
+  },
+  "score_grid": [
+   [
+    0.065939,
+    0.092625,
+    0.073896,
+    0.037097,
+    0.013706,
+    0.003994,
+    0.000959
+   ],
+   [
+    0.072263,
+    0.130193,
+    0.09447,
+    0.047461,
+    0.01755,
+    0.005118,
+    0.00123
+   ],
+   [
+    0.045616,
+    0.074153,
+    0.059823,
+    0.028888,
+    0.010691,
+    0.003121,
+    0.000751
+   ],
+   [
+    0.017953,
+    0.029197,
+    0.022638,
+    0.011858,
+    0.004218,
+    0.001232,
+    0.000297
+   ],
+   [
+    0.005194,
+    0.00845,
+    0.006556,
+    0.003301,
+    0.001274,
+    0.000358,
+    8.6e-05
+   ],
+   [
+    0.001184,
+    0.001927,
+    0.001495,
+    0.000753,
+    0.000279,
+    8.5e-05,
+    2e-05
+   ],
+   [
+    0.000222,
+    0.000361,
+    0.000281,
+    0.000142,
+    5.3e-05,
+    1.5e-05,
+    4e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.292115,
+  "p_draw": 0.27083,
+  "p_away": 0.437055,
+  "se": [
+   0.0010168181419875435,
+   0.0009936828243961953,
+   0.0011091391413501734
+  ],
+  "max_abs_dev_vs_exact": 0.001654064245244946,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   0.9458710383010062,
+   1.5077338807226024
+  ],
+  "xg_away_80": [
+   1.1561099627882288,
+   1.9317173499170264
+  ],
+  "p_home_80": [
+   0.21664398251414166,
+   0.3982001688600333
+  ],
+  "p_draw_80": [
+   0.22756043018924982,
+   0.2884877435478771
+  ],
+  "p_away_80": [
+   0.3252992322962945,
+   0.5453238937573087
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.18485566267120862,
+   0.1905134772856151
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.3420336647124234,
+   "p_draw": 0.278480566130862,
+   "p_away": 0.3794857691567146,
+   "xg_home": 1.2190960155071113,
+   "xg_away": 1.2979251009631858,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.2968316011673058,
+   "p_draw": 0.24723505715175845,
+   "p_away": 0.4559333416809357,
+   "xg_home": 1.2342579583336328,
+   "xg_away": 1.5880740366393002,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.45840042404658216,
+   "p_draw": 0.2826518637371094,
+   "p_away": 0.2589477122163083,
+   "xg_home": 1.410262514276209,
+   "xg_away": 0.995523505882147,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4237128324560624,
+   "p_draw": 0.251566000490499,
+   "p_away": 0.32472116705343856,
+   "xg_home": 1.504654975069926,
+   "xg_away": 1.286283739113222,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.3004497671828033,
+   "p_draw": 0.267075379402282,
+   "p_away": 0.43247485341491493,
+   "xg_home": 1.1804367372055693,
+   "xg_away": 1.4653290092654505,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Home advantage (England, fitted from results): \u00d71.23 on Hull's scoring rate.",
+   "effect": 0.2031
+  },
+  {
+   "text": "Independent results-only Elo: Hull 1553 vs Tottenham 1686 (gap -133 before home advantage).",
+   "effect": 0.1994
+  },
+  {
+   "text": "Hull attack vs Tottenham defence: time-weighted strength gap multiplies Hull's scoring rate by \u00d70.82 relative to an average pairing (from 37/36 decay-weighted matches).",
+   "effect": 0.195
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.2922306926817591,
+  "p_draw": 0.26917593575475507,
+  "p_away": 0.438593371563486,
+  "xg_home": 1.2150341429347509,
+  "xg_away": 1.5307564180804305
+ },
+ "context": {
+  "fetched_at": "2026-12-11T21:48:28+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [
+   {
+    "name": "Fantasy Premier League availability",
+    "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+    "fetched_at": "2026-12-11T21:48:28+00:00"
+   }
+  ],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Konstantinos Tzolakis",
+      "pos": "G"
+     },
+     {
+      "name": "Oli McBurnie",
+      "pos": "F"
+     },
+     {
+      "name": "Regan Slater",
+      "pos": "M"
+     },
+     {
+      "name": "Semi Ajayi",
+      "pos": "D"
+     },
+     {
+      "name": "John Egan",
+      "pos": "D"
+     },
+     {
+      "name": "Nobel Mendy",
+      "pos": "D"
+     },
+     {
+      "name": "Lewie Coyle",
+      "pos": "D"
+     },
+     {
+      "name": "Ryan Giles",
+      "pos": "D"
+     },
+     {
+      "name": "Mohamed Belloumi",
+      "pos": "M"
+     },
+     {
+      "name": "Lucas Gourna-Douath",
+      "pos": "M"
+     },
+     {
+      "name": "Brooke Norton-Cuffy",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.157,
+    "mean_continuity": -1.006,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Anton\u00edn Kinsk\u00fd",
+      "pos": "G"
+     },
+     {
+      "name": "Jan Paul van Hecke",
+      "pos": "D"
+     },
+     {
+      "name": "Sandro Tonali",
+      "pos": "M"
+     },
+     {
+      "name": "Micky van de Ven",
+      "pos": "D"
+     },
+     {
+      "name": "Mohammed Kudus",
+      "pos": "F"
+     },
+     {
+      "name": "Archie Gray",
+      "pos": "M"
+     },
+     {
+      "name": "Dominic Solanke",
+      "pos": "F"
+     },
+     {
+      "name": "Andrew Robertson",
+      "pos": "D"
+     },
+     {
+      "name": "Omar Marmoush",
+      "pos": "F"
+     },
+     {
+      "name": "Mateus Fernandes",
+      "pos": "M"
+     },
+     {
+      "name": "Conor Gallagher",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.017,
+    "mean_continuity": -0.316,
+    "p_backup_gk": 0.29
+   }
+  },
+  "absences": {
+   "home": [
+    {
+     "player": "Tim Iroegbunam",
+     "type": "injured",
+     "expected_return": "Hamstring injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-22T15:00:05.901794Z"
+    },
+    {
+     "player": "Eliot Matazo",
+     "type": "injured",
+     "expected_return": "Knee injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-07-23T12:01:23.532635Z"
+    },
+    {
+     "player": "Darko Gyabi",
+     "type": "doubtful",
+     "expected_return": "Thigh injury - 75% chance of playing",
+     "chance_of_playing": 75,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-08-04T18:30:11.027155Z"
+    },
+    {
+     "player": "Joe Gelhardt",
+     "type": "doubtful",
+     "expected_return": "Thigh injury - 50% chance of playing",
+     "chance_of_playing": 50,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-23T12:00:05.467109Z"
+    },
+    {
+     "player": "Matt Targett",
+     "type": "injured",
+     "expected_return": "Ankle injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-09-17T14:00:26.419938Z"
+    },
+    {
+     "player": "Hidemasa Morita",
+     "type": "injured",
+     "expected_return": "Groin injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-11-05T18:30:08.257672Z"
+    },
+    {
+     "player": "Elliot Stroud",
+     "type": "injured",
+     "expected_return": "Calf injury - Unknown return date",
+     "chance_of_playing": 0,
+     "source": "FPL",
+     "source_url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+     "fetched_at": "2026-12-03T16:30:05.584185Z"
+    }
+   ],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 9,
+    "n21": 3,
+    "last_match": "2026-12-05"
+   },
+   "away": {
+    "rest_days": 8,
+    "n21": 3,
+    "last_match": "2026-12-06"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 239.0
+  },
+  "venue": {
+   "name": "MKM Stadium",
+   "city": "Hull",
+   "lat": 53.746239635,
+   "lon": -0.367639661
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 4.85,
+   "temp_c": 11.7,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=53.746&longitude=-0.368",
+   "fetched_at": "2026-12-11T21:48:28+00:00",
+   "lat": 53.746239635,
+   "lon": -0.367639661
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 0.08,
+    "d_p_draw_pp": 1.23,
+    "d_p_away_pp": -1.31,
+    "d_xg_home": -0.036,
+    "d_xg_away": -0.072
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0175,
+    "away_rate_mult": 1.0056,
+    "d_p_home_pp": 0.37,
+    "d_p_draw_pp": -0.13,
+    "d_p_away_pp": -0.24,
+    "d_xg_home": 0.021,
+    "d_xg_away": 0.009,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 0.9466,
+    "away_rate_mult": 1.014,
+    "d_p_home_pp": -1.91,
+    "d_p_draw_pp": -0.04,
+    "d_p_away_pp": 1.94,
+    "d_xg_home": -0.061,
+    "d_xg_away": 0.021,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 9.0,
+   "rest_a": 8.0,
+   "n21_h": 3.0,
+   "n21_a": 3.0,
+   "travel_km": 239.0467943576218,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 4.85,
+   "temp_c": 11.7
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 0.9729,
+  "away_rate_mult": 1.007,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.2825050222249994,
+  "p_draw": 0.26915439842442973,
+  "p_away": 0.4483405793505706,
+  "xg_home": 1.1836888248355053,
+  "xg_away": 1.5408133241537367,
+  "xg_total": 2.724502148989242,
+  "btts": 0.5629206840865347,
+  "totals_over": {
+   "over_0.5": 0.9325931316599179,
+   "over_1.5": 0.7653721222275148,
+   "over_2.5": 0.5142270747314325,
+   "over_3.5": 0.2910340877744392,
+   "over_4.5": 0.13723884765196764,
+   "over_5.5": 0.05601208366986677,
+   "over_6.5": 0.01964034910694278
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.13036837313423763
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.13036837313423763
+   },
+   {
+    "home": 0,
+    "away": 1,
+    "p": 0.09534771867648835
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.09526123785479906
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.07661688319196619
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.07225940624514351
+   }
+  ],
+  "score_grid": [
+   [
+    0.067407,
+    0.095348,
+    0.076617,
+    0.038749,
+    0.014427,
+    0.004237,
+    0.001026
+   ],
+   [
+    0.071873,
+    0.130368,
+    0.095261,
+    0.048206,
+    0.017959,
+    0.005278,
+    0.001279
+   ],
+   [
+    0.04416,
+    0.072259,
+    0.058694,
+    0.028544,
+    0.010641,
+    0.003129,
+    0.000759
+   ],
+   [
+    0.016923,
+    0.027699,
+    0.021619,
+    0.011403,
+    0.004085,
+    0.001202,
+    0.000292
+   ],
+   [
+    0.004769,
+    0.007808,
+    0.006096,
+    0.00309,
+    0.001201,
+    0.00034,
+    8.2e-05
+   ],
+   [
+    0.001059,
+    0.001734,
+    0.001355,
+    0.000687,
+    0.000257,
+    7.9e-05,
+    1.8e-05
+   ],
+   [
+    0.000194,
+    0.000317,
+    0.000248,
+    0.000126,
+    4.7e-05,
+    1.4e-05,
+    4e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.438593371563486,
+  "entropy_nats": 1.0742504634162657,
+  "text": "Most likely result has P = 43.9%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for E0: 0.2017; exact-score top-5 hit rate 46.3% (n=1270). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.074 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Hull: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Tottenham: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Hull 1\u20131 Tottenham is the single most probable scoreline at 13.0%: expected goals 1.22\u20131.53 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 29.2%/26.9%/43.9%.",
+ "resolved": {
+  "home_key": "England:Hull",
+  "away_key": "England:Tottenham",
+  "div": "E0",
+  "home_div": "E0",
+  "away_div": "E0",
+  "country": "England"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: Tottenham Hotspur FC at Hull City AFC\nCompetition: Premier League\nDate: 2026-12-14 15:00 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-11\n\nPRIMARY FINAL SCORE PREDICTION\n\nHull City AFC 1 \u2013 1 Tottenham Hotspur FC\n(modal exact score, probability 13.0%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.22\nAway: 1.53\nExpected Total: 2.75\nMedian Total: 3\n\nRESULT PROBABILITIES\n\nHome Win: 29.2%\nDraw: 26.9%\nAway Win: 43.9%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 13.0%\n2. 1\u20132: 9.4%\n3. 0\u20131: 9.3%\n4. 2\u20131: 7.4%\n5. 0\u20132: 7.4%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 23.1%\nTotal 2 goals: 25.0%\nTotal 3 goals: 22.4%\nTotal 4 goals: 15.5%\nTotal 5+ goals: 14.0%\n\nBoth Teams Score: 56.9%\nClean sheet Hull City AFC: 20.8% \u00b7 Clean sheet Tottenham Hotspur FC: 28.8%\n\nMATCH INTELLIGENCE\n\n1. Home advantage (England, fitted from results): \u00d71.23 on Hull's scoring rate.\n2. Independent results-only Elo: Hull 1553 vs Tottenham 1686 (gap -133 before home advantage).\n3. Hull attack vs Tottenham defence: time-weighted strength gap multiplies Hull's scoring rate by \u00d70.82 relative to an average pairing (from 37/36 decay-weighted matches).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 43.9%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for E0: 0.2017; exact-score top-5 hit rate 46.3% (n=1270). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.074 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Hull City AFC 0.95\u20131.51, xG Tottenham Hotspur FC 1.16\u20131.93; P(home win) 21.7%\u201339.8%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0017 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nHull: INFERRED\n  Konstantinos Tzolakis (G), Oli McBurnie (F), Regan Slater (M), Semi Ajayi (D), John Egan (D), Nobel Mendy (D), Lewie Coyle (D), Ryan Giles (D), Mohamed Belloumi (M), Lucas Gourna-Douath (M), Brooke Norton-Cuffy (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.157 (log) \u00b7 continuity -1.01 \u00b7 P(backup GK) 0%\nTottenham: INFERRED\n  Anton\u00edn Kinsk\u00fd (G), Jan Paul van Hecke (D), Sandro Tonali (M), Micky van de Ven (D), Mohammed Kudus (F), Archie Gray (M), Dominic Solanke (F), Andrew Robertson (D), Omar Marmoush (F), Mateus Fernandes (M), Conor Gallagher (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.017 (log) \u00b7 continuity -0.32 \u00b7 P(backup GK) 29%\n\nKEY ABSENCES\n\n- Hull: Tim Iroegbunam \u2014 injured, Hamstring injury - Unknown return date, 0% chance of playing [FPL, 2026-11-22 10:00 EST]\n- Hull: Eliot Matazo \u2014 injured, Knee injury - Unknown return date, 0% chance of playing [FPL, 2026-07-23 08:01 EDT]\n- Hull: Darko Gyabi \u2014 doubtful, Thigh injury - 75% chance of playing, 75% chance of playing [FPL, 2026-08-04 14:30 EDT]\n- Hull: Joe Gelhardt \u2014 doubtful, Thigh injury - 50% chance of playing, 50% chance of playing [FPL, 2026-11-23 07:00 EST]\n- Hull: Matt Targett \u2014 injured, Ankle injury - Unknown return date, 0% chance of playing [FPL, 2026-09-17 10:00 EDT]\n- Hull: Hidemasa Morita \u2014 injured, Groin injury - Unknown return date, 0% chance of playing [FPL, 2026-11-05 13:30 EST]\n- Hull: Elliot Stroud \u2014 injured, Calf injury - Unknown return date, 0% chance of playing [FPL, 2026-12-03 11:30 EST]\n\nWEATHER AT VENUE\n\nMKM Stadium, Hull: 11.7 \u00b0C, wind 4.8 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-11 16:48 EST]\n\nREST & TRAVEL\n\nHull: 9 days' rest, 3 matches in previous 21 days \u00b7 Tottenham: 8 days' rest, 3 in 21 days \u00b7 away travel 239.0 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 29.2% / 26.9% / 43.9%, xG 1.22\u20131.53\n- Understat xG component (validated, in ensemble): home +0.08 pp, draw +1.23 pp, away -1.31 pp; xG -0.036 / -0.072\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.37 pp, draw -0.13 pp, away -0.24 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home -1.91 pp, draw -0.04 pp, away +1.94 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Hull: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Tottenham: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nHull 1\u20131 Tottenham is the single most probable scoreline at 13.0%: expected goals 1.22\u20131.53 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 29.2%/26.9%/43.9%.\n",
+ "refresh_id": "a049cc85478240f2b7748d214e3a937e",
+ "frozen_at": "2026-12-11T21:48:28+00:00",
+ "sha256": "a3240f7f8b2d592bb3d737505379a242f572fe78b87f1863537e9e3284860589"
+}
