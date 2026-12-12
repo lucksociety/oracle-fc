@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-11",
+ "input_fingerprint": "9f340f23fad3e66d0043275b0c22f7a334d8c2cc692a826d551ba45e10ba82d9",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-12T12:20:25+00:00",
+ "fixture": {
+  "event_id": "POLY-1545287",
+  "home_name": "Valencia CF",
+  "away_name": "RCD Espanyol de Barcelona",
+  "competition": "LaLiga",
+  "subcategory": "lal",
+  "kickoff_utc": "2026-12-19T15:15:00+00:00",
+  "kickoff_local": "2026-12-19 10:15 EST",
+  "home_matched": "Valencia",
+  "away_matched": "Espanol",
+  "match_methods": {
+   "home": {
+    "source": "Valencia CF",
+    "matched": "Valencia",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "RCD Espanyol de Barcelona",
+    "matched": "Espanol",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.46558633565872865,
+  "p_draw": 0.28177051617464915,
+  "p_away": 0.25264314816662226,
+  "xg_home": 1.451602764277671,
+  "xg_away": 1.0098898852449543,
+  "xg_total": 2.4614926495226253,
+  "median_total": 2,
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.13626169272144925
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.13626169272144925
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.11809569864113084
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09351177158584309
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08851129112895027
+   },
+   {
+    "home": 0,
+    "away": 0,
+    "p": 0.08818277542771286
+   }
+  ],
+  "btts": 0.5033792192070966,
+  "totals_over": {
+   "over_0.5": 0.9118172245722871,
+   "over_1.5": 0.7133255678587435,
+   "over_2.5": 0.4468413584836905,
+   "over_3.5": 0.23364970552110323,
+   "over_4.5": 0.10118428901911519,
+   "over_5.5": 0.037869921769078524,
+   "over_6.5": 0.012170810981111432
+  },
+  "total_buckets": {
+   "0-1": 0.2866744321412565,
+   "2": 0.266484209375053,
+   "3": 0.21319165296258727,
+   "4": 0.13246541650198804,
+   "5+": 0.10118428901911519
+  },
+  "clean_sheet_home": 0.3570517298875086,
+  "clean_sheet_away": 0.22775182633310764,
+  "home_goal_dist": [
+   0.22775182633310764,
+   0.34528738397323444,
+   0.25082330546843007,
+   0.11909920944043796,
+   0.04195152910372684,
+   0.011726829309751882,
+   0.0027150327744444847,
+   0.0006448835968666315
+  ],
+  "away_goal_dist": [
+   0.3570517298875086,
+   0.3762176101550957,
+   0.18806985443095323,
+   0.06089860049634795,
+   0.014534167209287118,
+   0.002739274440768556,
+   0.00042551574192997645,
+   6.324763810882006e-05
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    0,
+    2
+   ],
+   "total_goals_80": [
+    1,
+    5
+   ],
+   "goal_diff_80": [
+    -1,
+    2
+   ]
+  },
+  "score_grid": [
+   [
+    0.088183,
+    0.080396,
+    0.041711,
+    0.013524,
+    0.003225,
+    0.000606,
+    9.4e-05
+   ],
+   [
+    0.118096,
+    0.136262,
+    0.064031,
+    0.020817,
+    0.004977,
+    0.000938,
+    0.000146
+   ],
+   [
+    0.088511,
+    0.093512,
+    0.04897,
+    0.015335,
+    0.003677,
+    0.000695,
+    0.000108
+   ],
+   [
+    0.042125,
+    0.044631,
+    0.022513,
+    0.007664,
+    0.00177,
+    0.000336,
+    5.2e-05
+   ],
+   [
+    0.014823,
+    0.01575,
+    0.007968,
+    0.002613,
+    0.000656,
+    0.00012,
+    1.9e-05
+   ],
+   [
+    0.004133,
+    0.004405,
+    0.002235,
+    0.000735,
+    0.000178,
+    3.5e-05,
+    5e-06
+   ],
+   [
+    0.000954,
+    0.00102,
+    0.000519,
+    0.000171,
+    4.2e-05,
+    8e-06,
+    1e-06
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.46483,
+  "p_draw": 0.282015,
+  "p_away": 0.253155,
+  "se": [
+   0.0011152647019878285,
+   0.0010061872086619865,
+   0.0009722847987472601
+  ],
+  "max_abs_dev_vs_exact": 0.0007563356587286241,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   1.1023845461435091,
+   1.8342872691466259
+  ],
+  "xg_away_80": [
+   0.7513943171959288,
+   1.2880792243843242
+  ],
+  "p_home_80": [
+   0.3583111288453247,
+   0.5809931735890843
+  ],
+  "p_draw_80": [
+   0.23509510366790706,
+   0.3098684320988891
+  ],
+  "p_away_80": [
+   0.17575091680901864,
+   0.3478787762846852
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.20187346275512094,
+   0.20002463288498623
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.416351533900385,
+   "p_draw": 0.30159640380858377,
+   "p_away": 0.2820520622910312,
+   "xg_home": 1.210296578991599,
+   "xg_away": 0.9449290889635895,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.496006282972823,
+   "p_draw": 0.25160725918529236,
+   "p_away": 0.2523864578418847,
+   "xg_home": 1.5779272025452065,
+   "xg_away": 1.0494253162083338,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.4646827872912466,
+   "p_draw": 0.2935359456555828,
+   "p_away": 0.2417812670531706,
+   "xg_home": 1.339302885466733,
+   "xg_away": 0.889859684649779,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4506007564714658,
+   "p_draw": 0.2520068410081679,
+   "p_away": 0.2973924025203662,
+   "xg_home": 1.5365139030894144,
+   "xg_away": 1.2005305891140101,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.4474043588129651,
+   "p_draw": 0.28485988468941625,
+   "p_away": 0.26773575649761866,
+   "xg_home": 1.3489196922253497,
+   "xg_away": 0.9809745597432792,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Home advantage (Spain, fitted from results): \u00d71.29 on Valencia's scoring rate.",
+   "effect": 0.2572
+  },
+  {
+   "text": "Valencia attack vs Espanol defence: time-weighted strength gap multiplies Valencia's scoring rate by \u00d70.77 relative to an average pairing (from 34/34 decay-weighted matches).",
+   "effect": 0.2563
+  },
+  {
+   "text": "Espanol attack vs Valencia defence: rate multiplier \u00d70.78 for the away side.",
+   "effect": 0.2466
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.46558633565872865,
+  "p_draw": 0.28177051617464915,
+  "p_away": 0.25264314816662226,
+  "xg_home": 1.451602764277671,
+  "xg_away": 1.0098898852449543
+ },
+ "context": {
+  "fetched_at": "2026-12-12T12:20:25+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Stole Dimitrievski",
+      "pos": "G"
+     },
+     {
+      "name": "Pepelu",
+      "pos": "M"
+     },
+     {
+      "name": "Javier Guerra",
+      "pos": "M"
+     },
+     {
+      "name": "Guido Rodr\u00edguez",
+      "pos": "M"
+     },
+     {
+      "name": "C\u00e9sar T\u00e1rrega",
+      "pos": "D"
+     },
+     {
+      "name": "Jos\u00e9 Gay\u00e0",
+      "pos": "D"
+     },
+     {
+      "name": "Arnaut Danjuma",
+      "pos": "F"
+     },
+     {
+      "name": "Pablo Maffeo",
+      "pos": "D"
+     },
+     {
+      "name": "Luis Rioja",
+      "pos": "M"
+     },
+     {
+      "name": "Arnau Mart\u00ednez",
+      "pos": "D"
+     },
+     {
+      "name": "Umar Sadiq",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.053,
+    "mean_continuity": -0.247,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "\u00c1ngel Fortu\u00f1o",
+      "pos": "G"
+     },
+     {
+      "name": "Roberto Fern\u00e1ndez",
+      "pos": "F"
+     },
+     {
+      "name": "Omar El Hilali",
+      "pos": "D"
+     },
+     {
+      "name": "Leandro Cabrera",
+      "pos": "D"
+     },
+     {
+      "name": "Edu Exp\u00f3sito",
+      "pos": "M"
+     },
+     {
+      "name": "Pol Lozano",
+      "pos": "M"
+     },
+     {
+      "name": "Javi Hern\u00e1ndez",
+      "pos": "F"
+     },
+     {
+      "name": "Roger Hinojo",
+      "pos": "D"
+     },
+     {
+      "name": "Quilindschy Hartman",
+      "pos": "D"
+     },
+     {
+      "name": "Tyrhys Dolan",
+      "pos": "F"
+     },
+     {
+      "name": "Bryan Zaragoza",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.037,
+    "mean_continuity": 0.149,
+    "p_backup_gk": 0.29
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 13,
+    "n21": 2,
+    "last_match": "2026-12-06"
+   },
+   "away": {
+    "rest_days": 15,
+    "n21": 2,
+    "last_match": "2026-12-04"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 293.0
+  },
+  "venue": {
+   "name": "Estadio de Mestalla",
+   "city": "Valencia",
+   "lat": 39.474601503,
+   "lon": -0.358257294
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 3.955,
+   "temp_c": 13.6,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=39.475&longitude=-0.358",
+   "fetched_at": "2026-12-12T12:20:26+00:00",
+   "lat": 39.474601503,
+   "lon": -0.358257294
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": -3.04,
+    "d_p_draw_pp": 2.1,
+    "d_p_away_pp": 0.94,
+    "d_xg_home": -0.142,
+    "d_xg_away": -0.043
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0197,
+    "away_rate_mult": 1.0063,
+    "d_p_home_pp": 0.59,
+    "d_p_draw_pp": -0.31,
+    "d_p_away_pp": -0.29,
+    "d_xg_home": 0.028,
+    "d_xg_away": 0.007,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0179,
+    "away_rate_mult": 1.0187,
+    "d_p_home_pp": 0.24,
+    "d_p_draw_pp": -0.33,
+    "d_p_away_pp": 0.09,
+    "d_xg_home": 0.026,
+    "d_xg_away": 0.019,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 13.0,
+   "rest_a": 15.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 292.97692951788343,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 3.955,
+   "temp_c": 13.6
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.0089,
+  "away_rate_mult": 1.0093,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.4667879314289347,
+  "p_draw": 0.2801757559246347,
+  "p_away": 0.25303631264643045,
+  "xg_home": 1.4644691933882399,
+  "xg_away": 1.0192585523860922,
+  "xg_total": 2.483727745774332,
+  "btts": 0.5078392439079876,
+  "totals_over": {
+   "over_0.5": 0.913772795720239,
+   "over_1.5": 0.7179296933771525,
+   "over_2.5": 0.4526097063818326,
+   "over_3.5": 0.23840472997123754,
+   "over_4.5": 0.10408249130549976,
+   "over_5.5": 0.039284229219992486,
+   "over_6.5": 0.012736952040839343
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 1,
+   "p": 0.1356567562619492
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.1356567562619492
+   },
+   {
+    "home": 1,
+    "away": 0,
+    "p": 0.11649187721045569
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "p": 0.09392614532057811
+   },
+   {
+    "home": 2,
+    "away": 0,
+    "p": 0.08809789951875675
+   },
+   {
+    "home": 0,
+    "away": 0,
+    "p": 0.08622720427976083
+   }
+  ],
+  "score_grid": [
+   [
+    0.086227,
+    0.079351,
+    0.041565,
+    0.013609,
+    0.003278,
+    0.000622,
+    9.7e-05
+   ],
+   [
+    0.116492,
+    0.135657,
+    0.064352,
+    0.021125,
+    0.005101,
+    0.000971,
+    0.000152
+   ],
+   [
+    0.088098,
+    0.093926,
+    0.049648,
+    0.015696,
+    0.003801,
+    0.000726,
+    0.000114
+   ],
+   [
+    0.042318,
+    0.045239,
+    0.023031,
+    0.007914,
+    0.001846,
+    0.000353,
+    5.6e-05
+   ],
+   [
+    0.015033,
+    0.016115,
+    0.008227,
+    0.002723,
+    0.00069,
+    0.000127,
+    2e-05
+   ],
+   [
+    0.004233,
+    0.00455,
+    0.002329,
+    0.000773,
+    0.000189,
+    3.8e-05,
+    6e-06
+   ],
+   [
+    0.000987,
+    0.001064,
+    0.000546,
+    0.000182,
+    4.5e-05,
+    9e-06,
+    1e-06
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "LOW",
+  "p_max": 0.46558633565872865,
+  "entropy_nats": 1.0604098670891513,
+  "text": "Most likely result has P = 46.6%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for SP1: 0.1936; exact-score top-5 hit rate 54.8% (n=1281). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.060 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Valencia: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Espanol: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Valencia 1\u20131 Espanol is the single most probable scoreline at 13.6%: expected goals 1.45\u20131.01 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 46.6%/28.2%/25.3%.",
+ "resolved": {
+  "home_key": "Spain:Valencia",
+  "away_key": "Spain:Espanol",
+  "div": "SP1",
+  "home_div": "SP1",
+  "away_div": "SP1",
+  "country": "Spain"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: RCD Espanyol de Barcelona at Valencia CF\nCompetition: LaLiga\nDate: 2026-12-19 10:15 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-11\n\nPRIMARY FINAL SCORE PREDICTION\n\nValencia CF 1 \u2013 1 RCD Espanyol de Barcelona\n(modal exact score, probability 13.6%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.45\nAway: 1.01\nExpected Total: 2.46\nMedian Total: 2\n\nRESULT PROBABILITIES\n\nHome Win: 46.6%\nDraw: 28.2%\nAway Win: 25.3%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20131: 13.6%\n2. 1\u20130: 11.8%\n3. 2\u20131: 9.4%\n4. 2\u20130: 8.9%\n5. 0\u20130: 8.8%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 28.7%\nTotal 2 goals: 26.6%\nTotal 3 goals: 21.3%\nTotal 4 goals: 13.2%\nTotal 5+ goals: 10.1%\n\nBoth Teams Score: 50.3%\nClean sheet Valencia CF: 35.7% \u00b7 Clean sheet RCD Espanyol de Barcelona: 22.8%\n\nMATCH INTELLIGENCE\n\n1. Home advantage (Spain, fitted from results): \u00d71.29 on Valencia's scoring rate.\n2. Valencia attack vs Espanol defence: time-weighted strength gap multiplies Valencia's scoring rate by \u00d70.77 relative to an average pairing (from 34/34 decay-weighted matches).\n3. Espanol attack vs Valencia defence: rate multiplier \u00d70.78 for the away side.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 46.6%. In the out-of-sample backtest, favourites priced 0.40\u20130.50 won 44.6% \u00b1 0.4% (n=17511, mean forecast 44.7%). Backtest RPS for SP1: 0.1936; exact-score top-5 hit rate 54.8% (n=1281). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: LOW (entropy 1.060 nats of max 1.099).\nParameter-uncertainty 80% bands: xG Valencia CF 1.10\u20131.83, xG RCD Espanyol de Barcelona 0.75\u20131.29; P(home win) 35.8%\u201358.1%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0008 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nValencia: INFERRED\n  Stole Dimitrievski (G), Pepelu (M), Javier Guerra (M), Guido Rodr\u00edguez (M), C\u00e9sar T\u00e1rrega (D), Jos\u00e9 Gay\u00e0 (D), Arnaut Danjuma (F), Pablo Maffeo (D), Luis Rioja (M), Arnau Mart\u00ednez (D), Umar Sadiq (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.053 (log) \u00b7 continuity -0.25 \u00b7 P(backup GK) 0%\nEspanol: INFERRED\n  \u00c1ngel Fortu\u00f1o (G), Roberto Fern\u00e1ndez (F), Omar El Hilali (D), Leandro Cabrera (D), Edu Exp\u00f3sito (M), Pol Lozano (M), Javi Hern\u00e1ndez (F), Roger Hinojo (D), Quilindschy Hartman (D), Tyrhys Dolan (F), Bryan Zaragoza (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.037 (log) \u00b7 continuity +0.15 \u00b7 P(backup GK) 29%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nEstadio de Mestalla, Valencia: 13.6 \u00b0C, wind 4.0 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-12 07:20 EST]\n\nREST & TRAVEL\n\nValencia: 13 days' rest, 2 matches in previous 21 days \u00b7 Espanol: 15 days' rest, 2 in 21 days \u00b7 away travel 293.0 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 46.6% / 28.2% / 25.3%, xG 1.45\u20131.01\n- Understat xG component (validated, in ensemble): home -3.04 pp, draw +2.10 pp, away +0.94 pp; xG -0.142 / -0.043\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.59 pp, draw -0.31 pp, away -0.29 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +0.24 pp, draw -0.33 pp, away +0.09 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Valencia: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Espanol: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nValencia 1\u20131 Espanol is the single most probable scoreline at 13.6%: expected goals 1.45\u20131.01 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 46.6%/28.2%/25.3%.\n",
+ "refresh_id": "cdab78b952c44bdd85d07508a56d7b77",
+ "frozen_at": "2026-12-12T12:20:26+00:00",
+ "sha256": "bd932e9e08092186101ec1370bade3b024f19732606233467cdee8c2277c096c"
+}
