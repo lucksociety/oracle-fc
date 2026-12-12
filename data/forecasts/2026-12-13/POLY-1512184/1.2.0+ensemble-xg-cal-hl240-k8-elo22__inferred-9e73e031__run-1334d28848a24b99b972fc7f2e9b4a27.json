@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-11",
+ "input_fingerprint": "9f340f23fad3e66d0043275b0c22f7a334d8c2cc692a826d551ba45e10ba82d9",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-12T02:50:04+00:00",
+ "fixture": {
+  "event_id": "POLY-1512184",
+  "home_name": "TSG 1899 Hoffenheim",
+  "away_name": "FC Bayern M\u00fcnchen",
+  "competition": "Bundesliga",
+  "subcategory": "bun",
+  "kickoff_utc": "2026-12-13T16:30:00+00:00",
+  "kickoff_local": "2026-12-13 11:30 EST",
+  "home_matched": "Hoffenheim",
+  "away_matched": "Bayern Munich",
+  "match_methods": {
+   "home": {
+    "source": "TSG 1899 Hoffenheim",
+    "matched": "Hoffenheim",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "FC Bayern M\u00fcnchen",
+    "matched": "Bayern Munich",
+    "method": "alias",
+    "score": 1.0
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.13762892672086838,
+  "p_draw": 0.16952584406760404,
+  "p_away": 0.6928452292115274,
+  "xg_home": 1.2067620320936632,
+  "xg_away": 2.7091293864458232,
+  "xg_total": 3.9158914185394864,
+  "median_total": 4,
+  "modal_score": {
+   "home": 1,
+   "away": 2,
+   "p": 0.08936280716936726
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.08936280716936726
+   },
+   {
+    "home": 1,
+    "away": 3,
+    "p": 0.08145604983003195
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.07470643486486606
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.06771366795297815
+   },
+   {
+    "home": 0,
+    "away": 3,
+    "p": 0.06755124297554642
+   }
+  ],
+  "btts": 0.6606640153464308,
+  "totals_over": {
+   "over_0.5": 0.9790463635266627,
+   "over_1.5": 0.9065943398355015,
+   "over_2.5": 0.7515219491883623,
+   "over_3.5": 0.5520024415023196,
+   "over_4.5": 0.3536956419212578,
+   "over_5.5": 0.2003711566567626,
+   "over_6.5": 0.10007944212797446
+  },
+  "total_buckets": {
+   "0-1": 0.09340566016449815,
+   "2": 0.15507239064713932,
+   "3": 0.19951950768604276,
+   "4": 0.19830679958106176,
+   "5+": 0.3536956419212578
+  },
+  "clean_sheet_home": 0.0608626151001151,
+  "clean_sheet_away": 0.2994270060267909,
+  "home_goal_dist": [
+   0.2994270060267909,
+   0.3615223051624889,
+   0.21687774888843248,
+   0.08735626514170784,
+   0.026632522057259366,
+   0.006551070589070996,
+   0.0013508181415595438,
+   0.00028226399268981483
+  ],
+  "away_goal_dist": [
+   0.0608626151001151,
+   0.17843585623752486,
+   0.24933629563099902,
+   0.22630223549272016,
+   0.15152614173305884,
+   0.0801126461954715,
+   0.03490298716108885,
+   0.01852122244902153
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    3
+   ],
+   "away_goals_80": [
+    1,
+    5
+   ],
+   "total_goals_80": [
+    2,
+    7
+   ],
+   "goal_diff_80": [
+    -4,
+    1
+   ]
+  },
+  "score_grid": [
+   [
+    0.020954,
+    0.052196,
+    0.074706,
+    0.067551,
+    0.044937,
+    0.023567,
+    0.010179
+   ],
+   [
+    0.020256,
+    0.067714,
+    0.089363,
+    0.081456,
+    0.054624,
+    0.028876,
+    0.012571
+   ],
+   [
+    0.012652,
+    0.037586,
+    0.055401,
+    0.048856,
+    0.032998,
+    0.017567,
+    0.0077
+   ],
+   [
+    0.00502,
+    0.014997,
+    0.021357,
+    0.020538,
+    0.013402,
+    0.007176,
+    0.003163
+   ],
+   [
+    0.001517,
+    0.00455,
+    0.006508,
+    0.006038,
+    0.00429,
+    0.002216,
+    0.000981
+   ],
+   [
+    0.000371,
+    0.001116,
+    0.001602,
+    0.001491,
+    0.001021,
+    0.000573,
+    0.000244
+   ],
+   [
+    7.6e-05,
+    0.00023,
+    0.00033,
+    0.000308,
+    0.000211,
+    0.000114,
+    5.3e-05
+   ]
+  ],
+  "mass_check": 0.9999999999999999
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.13742,
+  "p_draw": 0.169165,
+  "p_away": 0.6934150000000001,
+  "se": [
+   0.0007698562969801571,
+   0.000838296495206201,
+   0.0010309962118625847
+  ],
+  "max_abs_dev_vs_exact": 0.0005697707884727565,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   0.9278506598787367,
+   1.5112370415283525
+  ],
+  "xg_away_80": [
+   2.1433410989306068,
+   3.304136582734036
+  ],
+  "p_home_80": [
+   0.09003752230369867,
+   0.2229839541493298
+  ],
+  "p_draw_80": [
+   0.12573211735285184,
+   0.21141597581540222
+  ],
+  "p_away_80": [
+   0.565713145337968,
+   0.7811219782427445
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.19340199907044053,
+   0.16062383211810555
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.1566152444445088,
+   "p_draw": 0.16882766031589444,
+   "p_away": 0.6745570952395967,
+   "xg_home": 1.2984736132733836,
+   "xg_away": 2.7361896333409548,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.11234037090851767,
+   "p_draw": 0.16115913927398692,
+   "p_away": 0.7265004898174952,
+   "xg_home": 0.8928435341252772,
+   "xg_away": 2.515323816634527,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.1554973288863412,
+   "p_draw": 0.161142728840784,
+   "p_away": 0.6833599422728747,
+   "xg_home": 1.4173914954218763,
+   "xg_away": 2.941811683617123,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.45413741603974084,
+   "p_draw": 0.23044641452837497,
+   "p_away": 0.3154161694318843,
+   "xg_home": 1.7711190534839896,
+   "xg_away": 1.444440732237717,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.17072818300561837,
+   "p_draw": 0.17310940493034233,
+   "p_away": 0.6561624120640392,
+   "xg_home": 1.3643978618027106,
+   "xg_away": 2.705682029585585,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Bayern Munich attack vs Hoffenheim defence: rate multiplier \u00d72.26 for the away side.",
+   "effect": 0.8169
+  },
+  {
+   "text": "Independent results-only Elo: Hoffenheim 1586 vs Bayern Munich 1985 (gap -398 before home advantage).",
+   "effect": 0.5975
+  },
+  {
+   "text": "Home advantage (Germany, fitted from results): \u00d71.32 on Hoffenheim's scoring rate.",
+   "effect": 0.2743
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.1376289267208684,
+  "p_draw": 0.16952584406760407,
+  "p_away": 0.6928452292115275,
+  "xg_home": 1.2067620320936632,
+  "xg_away": 2.709129386445824
+ },
+ "context": {
+  "fetched_at": "2026-12-12T02:50:04+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Oliver Baumann",
+      "pos": "G"
+     },
+     {
+      "name": "Leon Avdullahu",
+      "pos": "M"
+     },
+     {
+      "name": "Vladim\u00edr Coufal",
+      "pos": "D"
+     },
+     {
+      "name": "Koki Machida",
+      "pos": "D"
+     },
+     {
+      "name": "Ozan Kabak",
+      "pos": "D"
+     },
+     {
+      "name": "Wouter Burger",
+      "pos": "M"
+     },
+     {
+      "name": "Adam Daghim",
+      "pos": "M"
+     },
+     {
+      "name": "Fisnik Asllani",
+      "pos": "M"
+     },
+     {
+      "name": "Tim Lemperle",
+      "pos": "F"
+     },
+     {
+      "name": "Alexander Prass",
+      "pos": "M"
+     },
+     {
+      "name": "Mats Rots",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.048,
+    "mean_continuity": -0.013,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Jonas Urbig",
+      "pos": "G"
+     },
+     {
+      "name": "Aleksandar Pavlovi\u0107",
+      "pos": "M"
+     },
+     {
+      "name": "Joshua Kimmich",
+      "pos": "M"
+     },
+     {
+      "name": "Dayot Upamecano",
+      "pos": "D"
+     },
+     {
+      "name": "Josip Stani\u0161i\u0107",
+      "pos": "D"
+     },
+     {
+      "name": "Michael Olise",
+      "pos": "F"
+     },
+     {
+      "name": "Jonathan Tah",
+      "pos": "D"
+     },
+     {
+      "name": "Harry Kane",
+      "pos": "F"
+     },
+     {
+      "name": "Konrad Laimer",
+      "pos": "D"
+     },
+     {
+      "name": "Nathaniel Brown",
+      "pos": "F"
+     },
+     {
+      "name": "Lennart Karl",
+      "pos": "F"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.04,
+    "mean_continuity": -0.26,
+    "p_backup_gk": 0.29
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 8,
+    "n21": 2,
+    "last_match": "2026-12-05"
+   },
+   "away": {
+    "rest_days": 9,
+    "n21": 2,
+    "last_match": "2026-12-04"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 230.5
+  },
+  "venue": {
+   "name": "SNP Arena",
+   "city": "Sinsheim",
+   "lat": 49.23800529,
+   "lon": 8.88774097
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 4.745,
+   "temp_c": 7.0,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=49.238&longitude=8.888",
+   "fetched_at": "2026-12-12T02:50:04+00:00",
+   "lat": 49.23800529,
+   "lon": 8.88774097
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 3.43,
+    "d_p_draw_pp": 0.93,
+    "d_p_away_pp": -4.36,
+    "d_xg_home": 0.295,
+    "d_xg_away": 0.121
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": -0.0,
+    "d_p_draw_pp": -0.0,
+    "d_p_away_pp": -0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": -0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0172,
+    "away_rate_mult": 1.0055,
+    "d_p_home_pp": 0.2,
+    "d_p_draw_pp": -0.01,
+    "d_p_away_pp": -0.19,
+    "d_xg_home": 0.021,
+    "d_xg_away": 0.015,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": -0.0,
+    "d_p_draw_pp": -0.0,
+    "d_p_away_pp": -0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": -0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0007,
+    "away_rate_mult": 0.9823,
+    "d_p_home_pp": 0.45,
+    "d_p_draw_pp": 0.35,
+    "d_p_away_pp": -0.8,
+    "d_xg_home": 0.001,
+    "d_xg_away": -0.044,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": -0.0,
+   "d_p_draw_pp": -0.0,
+   "d_p_away_pp": -0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": -0.0
+  },
+  "features": {
+   "rest_h": 8.0,
+   "rest_a": 9.0,
+   "n21_h": 2.0,
+   "n21_a": 2.0,
+   "travel_km": 230.51290178743616,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 4.745,
+   "temp_c": 7.0
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.0003,
+  "away_rate_mult": 0.9911,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.13978672389106633,
+  "p_draw": 0.17129246972409118,
+  "p_away": 0.6889208063848424,
+  "xg_home": 1.2070945221839167,
+  "xg_away": 2.6865775098723734,
+  "xg_total": 3.89367203205629,
+  "btts": 0.6596814892527965,
+  "totals_over": {
+   "over_0.5": 0.9785377319282358,
+   "over_1.5": 0.9048184004700996,
+   "over_2.5": 0.7479979011648821,
+   "over_3.5": 0.5474763862735093,
+   "over_4.5": 0.34933449080614065,
+   "over_5.5": 0.19702870670357303,
+   "over_6.5": 0.09795194595181128
+  },
+  "modal_score": {
+   "home": 1,
+   "away": 2,
+   "p": 0.08987078804142025
+  },
+  "top_scores": [
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.08987078804142025
+   },
+   {
+    "home": 1,
+    "away": 3,
+    "p": 0.08118967771592944
+   },
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.0751152577974859
+   },
+   {
+    "home": 1,
+    "away": 1,
+    "p": 0.06873043005538061
+   },
+   {
+    "home": 0,
+    "away": 3,
+    "p": 0.06732411893739504
+   }
+  ],
+  "score_grid": [
+   [
+    0.021462,
+    0.052962,
+    0.075115,
+    0.067324,
+    0.044405,
+    0.023096,
+    0.009897
+   ],
+   [
+    0.020757,
+    0.06873,
+    0.089871,
+    0.08119,
+    0.053976,
+    0.028296,
+    0.01222
+   ],
+   [
+    0.012975,
+    0.038174,
+    0.055743,
+    0.048714,
+    0.032615,
+    0.017216,
+    0.007485
+   ],
+   [
+    0.005153,
+    0.015245,
+    0.021506,
+    0.020492,
+    0.013254,
+    0.007035,
+    0.003075
+   ],
+   [
+    0.001559,
+    0.004631,
+    0.006561,
+    0.006031,
+    0.004247,
+    0.002174,
+    0.000954
+   ],
+   [
+    0.000382,
+    0.001138,
+    0.001617,
+    0.001491,
+    0.001011,
+    0.000563,
+    0.000238
+   ],
+   [
+    7.9e-05,
+    0.000235,
+    0.000334,
+    0.000308,
+    0.00021,
+    0.000112,
+    5.2e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "HIGH",
+  "p_max": 0.6928452292115274,
+  "entropy_nats": 0.8280494700518493,
+  "text": "Most likely result has P = 69.3%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.2% \u00b1 0.7% (n=4081, mean forecast 64.2%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.3% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: HIGH (entropy 0.828 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Hoffenheim: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Bayern Munich: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Hoffenheim 1\u20132 Bayern Munich is the single most probable scoreline at 8.9%: expected goals 1.21\u20132.71 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 13.8%/17.0%/69.3%.",
+ "resolved": {
+  "home_key": "Germany:Hoffenheim",
+  "away_key": "Germany:Bayern Munich",
+  "div": "D1",
+  "home_div": "D1",
+  "away_div": "D1",
+  "country": "Germany"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: FC Bayern M\u00fcnchen at TSG 1899 Hoffenheim\nCompetition: Bundesliga\nDate: 2026-12-13 11:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-11\n\nPRIMARY FINAL SCORE PREDICTION\n\nTSG 1899 Hoffenheim 1 \u2013 2 FC Bayern M\u00fcnchen\n(modal exact score, probability 8.9%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 1.21\nAway: 2.71\nExpected Total: 3.92\nMedian Total: 4\n\nRESULT PROBABILITIES\n\nHome Win: 13.8%\nDraw: 17.0%\nAway Win: 69.3%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 1\u20132: 8.9%\n2. 1\u20133: 8.1%\n3. 0\u20132: 7.5%\n4. 1\u20131: 6.8%\n5. 0\u20133: 6.8%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 9.3%\nTotal 2 goals: 15.5%\nTotal 3 goals: 20.0%\nTotal 4 goals: 19.8%\nTotal 5+ goals: 35.4%\n\nBoth Teams Score: 66.1%\nClean sheet TSG 1899 Hoffenheim: 6.1% \u00b7 Clean sheet FC Bayern M\u00fcnchen: 29.9%\n\nMATCH INTELLIGENCE\n\n1. Bayern Munich attack vs Hoffenheim defence: rate multiplier \u00d72.26 for the away side.\n2. Independent results-only Elo: Hoffenheim 1586 vs Bayern Munich 1985 (gap -398 before home advantage).\n3. Home advantage (Germany, fitted from results): \u00d71.32 on Hoffenheim's scoring rate.\n\nMODEL CONFIDENCE\n\nMost likely result has P = 69.3%. In the out-of-sample backtest, favourites priced 0.60\u20130.70 won 67.2% \u00b1 0.7% (n=4081, mean forecast 64.2%). Backtest RPS for D1: 0.1994; exact-score top-5 hit rate 42.3% (n=1017). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: HIGH (entropy 0.828 nats of max 1.099).\nParameter-uncertainty 80% bands: xG TSG 1899 Hoffenheim 0.93\u20131.51, xG FC Bayern M\u00fcnchen 2.14\u20133.30; P(home win) 9.0%\u201322.3%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0006 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nHoffenheim: INFERRED\n  Oliver Baumann (G), Leon Avdullahu (M), Vladim\u00edr Coufal (D), Koki Machida (D), Ozan Kabak (D), Wouter Burger (M), Adam Daghim (M), Fisnik Asllani (M), Tim Lemperle (F), Alexander Prass (M), Mats Rots (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.048 (log) \u00b7 continuity -0.01 \u00b7 P(backup GK) 0%\nBayern Munich: INFERRED\n  Jonas Urbig (G), Aleksandar Pavlovi\u0107 (M), Joshua Kimmich (M), Dayot Upamecano (D), Josip Stani\u0161i\u0107 (D), Michael Olise (F), Jonathan Tah (D), Harry Kane (F), Konrad Laimer (D), Nathaniel Brown (F), Lennart Karl (F)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.040 (log) \u00b7 continuity -0.26 \u00b7 P(backup GK) 29%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nSNP Arena, Sinsheim: 7.0 \u00b0C, wind 4.7 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-11 21:50 EST]\n\nREST & TRAVEL\n\nHoffenheim: 8 days' rest, 2 matches in previous 21 days \u00b7 Bayern Munich: 9 days' rest, 2 in 21 days \u00b7 away travel 230.5 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 13.8% / 17.0% / 69.3%, xG 1.21\u20132.71\n- Understat xG component (validated, in ensemble): home +3.43 pp, draw +0.93 pp, away -4.36 pp; xG +0.295 / +0.121\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home -0.00 pp, draw -0.00 pp, away -0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.20 pp, draw -0.01 pp, away -0.19 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home -0.00 pp, draw -0.00 pp, away -0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +0.45 pp, draw +0.35 pp, away -0.80 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Hoffenheim: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Bayern Munich: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nHoffenheim 1\u20132 Bayern Munich is the single most probable scoreline at 8.9%: expected goals 1.21\u20132.71 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 13.8%/17.0%/69.3%.\n",
+ "refresh_id": "1334d28848a24b99b972fc7f2e9b4a27",
+ "frozen_at": "2026-12-12T02:50:04+00:00",
+ "sha256": "fd9ec39da26a7f9fc5b33c3efce68fdea56a5bc612ae719d6864ac9c350543b3"
+}

@@ -1,0 +1,696 @@
+{
+ "oracle": "ORACLE FC",
+ "model_version": "1.2.0+ensemble-xg-cal-hl240-k8-elo22",
+ "champion": "ensemble",
+ "data_cutoff": "2026-12-11",
+ "input_fingerprint": "9f340f23fad3e66d0043275b0c22f7a334d8c2cc692a826d551ba45e10ba82d9",
+ "identity_policy": "explicit-alias-v2",
+ "generated_at": "2026-12-12T02:49:23+00:00",
+ "fixture": {
+  "event_id": "POLY-1507258",
+  "home_name": "M\u00e1laga CF",
+  "away_name": "FC Barcelona",
+  "competition": "LaLiga",
+  "subcategory": "lal",
+  "kickoff_utc": "2026-12-12T17:30:00+00:00",
+  "kickoff_local": "2026-12-12 12:30 EST",
+  "home_matched": "Malaga",
+  "away_matched": "Barcelona",
+  "match_methods": {
+   "home": {
+    "source": "M\u00e1laga CF",
+    "matched": "Malaga",
+    "method": "core-tokens",
+    "score": 0.97
+   },
+   "away": {
+    "source": "FC Barcelona",
+    "matched": "Barcelona",
+    "method": "core-tokens",
+    "score": 0.97
+   }
+  },
+  "neutral": false
+ },
+ "status": "ok",
+ "simulation": {
+  "p_home": 0.07902851099080682,
+  "p_draw": 0.13208058072942425,
+  "p_away": 0.788890908279769,
+  "xg_home": 0.9586008392097153,
+  "xg_away": 3.01558267490707,
+  "xg_total": 3.974183514116785,
+  "median_total": 4,
+  "modal_score": {
+   "home": 0,
+   "away": 2,
+   "p": 0.08970808437097967
+  },
+  "top_scores": [
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.08970808437097967
+   },
+   {
+    "home": 0,
+    "away": 3,
+    "p": 0.08824991970829332
+   },
+   {
+    "home": 1,
+    "away": 3,
+    "p": 0.08143432118952414
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.08003649984342051
+   },
+   {
+    "home": 0,
+    "away": 4,
+    "p": 0.06454914688765989
+   }
+  ],
+  "btts": 0.5849780443945923,
+  "totals_over": {
+   "over_0.5": 0.9784083639809663,
+   "over_1.5": 0.9046971236183885,
+   "over_2.5": 0.7531194003629009,
+   "over_3.5": 0.5592971336146149,
+   "over_4.5": 0.36643582767198085,
+   "over_5.5": 0.21400615477933174,
+   "over_6.5": 0.11137615330537863
+  },
+  "total_buckets": {
+   "0-1": 0.0953028763816116,
+   "2": 0.1515777232554875,
+   "3": 0.19382226674828618,
+   "4": 0.19286130594263381,
+   "5+": 0.36643582767198085
+  },
+  "clean_sheet_home": 0.04651510668935337,
+  "clean_sheet_away": 0.39009848493508803,
+  "home_goal_dist": [
+   0.39009848493508803,
+   0.36037307337577523,
+   0.1732818107794396,
+   0.057750820985881676,
+   0.014797491703459053,
+   0.0030726445271395926,
+   0.0005343410673930005,
+   9.133262582384049e-05
+  ],
+  "away_goal_dist": [
+   0.04651510668935337,
+   0.14663699163905697,
+   0.22468376135249715,
+   0.22654944962884724,
+   0.17020554683144792,
+   0.10185534572882264,
+   0.05063278797619494,
+   0.03292101015377981
+  ],
+  "intervals": {
+   "home_goals_80": [
+    0,
+    2
+   ],
+   "away_goals_80": [
+    1,
+    5
+   ],
+   "total_goals_80": [
+    2,
+    7
+   ],
+   "goal_diff_80": [
+    -5,
+    0
+   ]
+  },
+  "score_grid": [
+   [
+    0.021592,
+    0.058687,
+    0.089708,
+    0.08825,
+    0.064549,
+    0.03761,
+    0.01823
+   ],
+   [
+    0.015024,
+    0.054837,
+    0.080036,
+    0.081434,
+    0.061546,
+    0.036991,
+    0.018454
+   ],
+   [
+    0.007032,
+    0.023342,
+    0.038887,
+    0.039108,
+    0.030346,
+    0.018677,
+    0.009516
+   ],
+   [
+    0.002194,
+    0.007451,
+    0.012195,
+    0.013572,
+    0.010303,
+    0.006443,
+    0.003328
+   ],
+   [
+    0.00054,
+    0.001861,
+    0.00309,
+    0.003347,
+    0.002786,
+    0.00169,
+    0.00088
+   ],
+   [
+    0.00011,
+    0.000382,
+    0.000638,
+    0.000697,
+    0.000561,
+    0.000371,
+    0.000186
+   ],
+   [
+    1.9e-05,
+    6.6e-05,
+    0.000111,
+    0.000121,
+    9.8e-05,
+    6.2e-05,
+    3.4e-05
+   ]
+  ],
+  "mass_check": 1.0
+ },
+ "monte_carlo": {
+  "n_sims": 200000,
+  "seed": 7,
+  "p_home": 0.07986499999999999,
+  "p_draw": 0.131965,
+  "p_away": 0.78817,
+  "se": [
+   0.0006061624442960813,
+   0.0007568032729018817,
+   0.000913668569832628
+  ],
+  "max_abs_dev_vs_exact": 0.0008364890091931698,
+  "converged": true
+ },
+ "uncertainty": {
+  "xg_home_80": [
+   0.7438765968358533,
+   1.1923335306856466
+  ],
+  "xg_away_80": [
+   2.4039686024798286,
+   3.656911976986387
+  ],
+  "p_home_80": [
+   0.05022878902714049,
+   0.13902026938640338
+  ],
+  "p_draw_80": [
+   0.09173012894016769,
+   0.18091423077277446
+  ],
+  "p_away_80": [
+   0.6822921413940783,
+   0.85771880034646
+  ],
+  "n_draws": 400,
+  "sd_log_rate": [
+   0.1870503619245358,
+   0.15568378806663696
+  ]
+ },
+ "components": {
+  "dynamic_dc": {
+   "p_home": 0.08501109381260563,
+   "p_draw": 0.12010624939830082,
+   "p_away": 0.7948826567890936,
+   "xg_home": 1.0967711743339987,
+   "xg_away": 3.312373615936694,
+   "weight": 0.0076
+  },
+  "elo": {
+   "p_home": 0.06880369678722434,
+   "p_draw": 0.1395244570309087,
+   "p_away": 0.7916718461818671,
+   "xg_home": 0.6201600538584452,
+   "xg_away": 2.5522774673621775,
+   "weight": 0.3727
+  },
+  "standard_dc": {
+   "p_home": 0.07083643352117078,
+   "p_draw": 0.1119194652394099,
+   "p_away": 0.8172441012394194,
+   "xg_home": 1.0119260536314951,
+   "xg_away": 3.3873343054100253,
+   "weight": 0.0028
+  },
+  "home_away_rate": {
+   "p_home": 0.4506007564714658,
+   "p_draw": 0.2520068410081679,
+   "p_away": 0.2973924025203662,
+   "xg_home": 1.5365139030894144,
+   "xg_away": 1.2005305891140101,
+   "weight": 0.0011
+  },
+  "xg_dc": {
+   "p_home": 0.10136419504412376,
+   "p_draw": 0.13325636322115994,
+   "p_away": 0.7653794417347164,
+   "xg_home": 1.1464170638850069,
+   "xg_away": 3.147198640726552,
+   "weight": 0.6158
+  }
+ },
+ "key_factors": [
+  {
+   "text": "Barcelona attack vs Malaga defence: rate multiplier \u00d72.74 for the away side.",
+   "effect": 1.0092
+  },
+  {
+   "text": "Independent results-only Elo: Malaga 1416 vs Barcelona 1957 (gap -540 before home advantage).",
+   "effect": 0.8103
+  },
+  {
+   "text": "Malaga attack vs Barcelona defence: time-weighted strength gap multiplies Malaga's scoring rate by \u00d70.70 relative to an average pairing (from 35/41 decay-weighted matches).",
+   "effect": 0.3545
+  }
+ ],
+ "base_simulation": {
+  "p_home": 0.07902851099080682,
+  "p_draw": 0.13208058072942425,
+  "p_away": 0.788890908279769,
+  "xg_home": 0.9586008392097153,
+  "xg_away": 3.01558267490707
+ },
+ "context": {
+  "fetched_at": "2026-12-12T02:49:23+00:00",
+  "families_applied": [],
+  "flags": [
+   "No FotMob match found for this fixture: lineups/injuries not available."
+  ],
+  "sources": [],
+  "lineups": {
+   "home": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Alfonso Herrero",
+      "pos": "G"
+     },
+     {
+      "name": "David Larrubia",
+      "pos": "M"
+     },
+     {
+      "name": "Carlos Dotor",
+      "pos": "M"
+     },
+     {
+      "name": "Adri\u00e1n Ni\u00f1o",
+      "pos": "F"
+     },
+     {
+      "name": "Dani Lorenzo",
+      "pos": "M"
+     },
+     {
+      "name": "Chupe",
+      "pos": "F"
+     },
+     {
+      "name": "Rafita",
+      "pos": "D"
+     },
+     {
+      "name": "\u00c1ngel Recio",
+      "pos": "D"
+     },
+     {
+      "name": "Pablo Mart\u00ednez",
+      "pos": "M"
+     },
+     {
+      "name": "Einar Galilea",
+      "pos": "D"
+     },
+     {
+      "name": "Jos\u00e9 Salinas",
+      "pos": "D"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": 0.151,
+    "mean_continuity": 0.093,
+    "p_backup_gk": 0.0
+   },
+   "away": {
+    "status": "inferred",
+    "source": null,
+    "formation": null,
+    "starters": [
+     {
+      "name": "Joan Garc\u00eda",
+      "pos": "G"
+     },
+     {
+      "name": "Lamine Yamal",
+      "pos": "F"
+     },
+     {
+      "name": "Pedri",
+      "pos": "M"
+     },
+     {
+      "name": "Gerard Mart\u00edn",
+      "pos": "D"
+     },
+     {
+      "name": "Raphinha",
+      "pos": "F"
+     },
+     {
+      "name": "Pau Cubars\u00ed",
+      "pos": "D"
+     },
+     {
+      "name": "Ferm\u00edn L\u00f3pez",
+      "pos": "M"
+     },
+     {
+      "name": "Anthony Gordon",
+      "pos": "F"
+     },
+     {
+      "name": "Eric Garc\u00eda",
+      "pos": "D"
+     },
+     {
+      "name": "Jo\u00e3o Cancelo",
+      "pos": "D"
+     },
+     {
+      "name": "Rodri",
+      "pos": "M"
+     }
+    ],
+    "fetched_at": null,
+    "n_configurations": 200,
+    "unmatched_players": [],
+    "mean_xi_attack_index": -0.042,
+    "mean_continuity": -0.297,
+    "p_backup_gk": 0.29
+   }
+  },
+  "absences": {
+   "home": [],
+   "away": []
+  },
+  "rest": {
+   "home": {
+    "rest_days": 5,
+    "n21": 3,
+    "last_match": "2026-12-07"
+   },
+   "away": {
+    "rest_days": 7,
+    "n21": 4,
+    "last_match": "2026-12-05"
+   },
+   "definition": "days since previous league/UCL match in ORACLE data"
+  },
+  "travel": {
+   "away_travel_km": 765.6
+  },
+  "venue": {
+   "name": "Estadio La Rosaleda",
+   "city": "M\u00e1laga",
+   "lat": 36.734208947,
+   "lon": -4.426602423
+  },
+  "weather": {
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.605,
+   "temp_c": 18.1,
+   "source": "Open-Meteo forecast (hourly, UTC)",
+   "source_url": "https://api.open-meteo.com/v1/forecast?latitude=36.734&longitude=-4.427",
+   "fetched_at": "2026-12-12T02:49:24+00:00",
+   "lat": 36.734208947,
+   "lon": -4.426602423
+  },
+  "factor_shifts": [
+   {
+    "factor": "Understat xG component (validated, in ensemble)",
+    "applied": true,
+    "d_p_home_pp": 1.82,
+    "d_p_draw_pp": -0.23,
+    "d_p_away_pp": -1.59,
+    "d_xg_home": 0.33,
+    "d_xg_away": 0.376
+   },
+   {
+    "factor": "rest",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "travel",
+    "applied": false,
+    "home_rate_mult": 1.0312,
+    "away_rate_mult": 1.01,
+    "d_p_home_pp": 0.21,
+    "d_p_draw_pp": -0.02,
+    "d_p_away_pp": -0.18,
+    "d_xg_home": 0.032,
+    "d_xg_away": 0.032,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "weather",
+    "applied": false,
+    "home_rate_mult": 1.0,
+    "away_rate_mult": 1.0,
+    "d_p_home_pp": 0.0,
+    "d_p_draw_pp": 0.0,
+    "d_p_away_pp": 0.0,
+    "d_xg_home": 0.0,
+    "d_xg_away": 0.0,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   },
+   {
+    "factor": "lineup",
+    "applied": false,
+    "home_rate_mult": 1.0641,
+    "away_rate_mult": 0.9792,
+    "d_p_home_pp": 1.15,
+    "d_p_draw_pp": 0.82,
+    "d_p_away_pp": -1.97,
+    "d_xg_home": 0.063,
+    "d_xg_away": -0.055,
+    "reason": "failed out-of-sample validation: NOT applied (would-be shift shown for transparency)"
+   }
+  ],
+  "total_shift": {
+   "factor": "all context",
+   "applied": true,
+   "home_rate_mult": 1.0,
+   "away_rate_mult": 1.0,
+   "d_p_home_pp": 0.0,
+   "d_p_draw_pp": 0.0,
+   "d_p_away_pp": 0.0,
+   "d_xg_home": 0.0,
+   "d_xg_away": 0.0
+  },
+  "features": {
+   "rest_h": 5.0,
+   "rest_a": 7.0,
+   "n21_h": 3.0,
+   "n21_a": 4.0,
+   "travel_km": 765.5728054524617,
+   "neutral": 0.0,
+   "precip_mm_2h": 0.0,
+   "wind_ms": 1.605,
+   "temp_c": 18.1
+  }
+ },
+ "lineup_simulation": {
+  "applied": true,
+  "validated": false,
+  "scale": 0.5,
+  "basis": {
+   "home": "inferred",
+   "away": "inferred"
+  },
+  "home_rate_mult": 1.0315,
+  "away_rate_mult": 0.9896,
+  "note": "Starting-XI strength, continuity and backup-keeper adjustment at half the fitted size. It did not pass the out-of-sample test, so bets are not priced from it.",
+  "p_home": 0.08453931537934918,
+  "p_draw": 0.1361780780134058,
+  "p_away": 0.7792826066072449,
+  "xg_home": 0.9892845984656927,
+  "xg_away": 2.9876966933650495,
+  "xg_total": 3.976981291830742,
+  "btts": 0.5949703732432199,
+  "totals_over": {
+   "over_0.5": 0.978372770301676,
+   "over_1.5": 0.9047067688119067,
+   "over_2.5": 0.7532416141372952,
+   "over_3.5": 0.5597049985317293,
+   "over_4.5": 0.3669891863539244,
+   "over_5.5": 0.21459902789035806,
+   "over_6.5": 0.11183594936916232
+  },
+  "modal_score": {
+   "home": 0,
+   "away": 2,
+   "p": 0.08791720023941052
+  },
+  "top_scores": [
+   {
+    "home": 0,
+    "away": 2,
+    "p": 0.08791720023941052
+   },
+   {
+    "home": 0,
+    "away": 3,
+    "p": 0.08558773893651951
+   },
+   {
+    "home": 1,
+    "away": 3,
+    "p": 0.08145231640473766
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "p": 0.08091012782641509
+   },
+   {
+    "home": 0,
+    "away": 4,
+    "p": 0.06196815588181833
+   }
+  ],
+  "score_grid": [
+   [
+    0.021627,
+    0.058137,
+    0.087917,
+    0.085588,
+    0.061968,
+    0.035751,
+    0.017163
+   ],
+   [
+    0.015529,
+    0.056045,
+    0.08091,
+    0.081452,
+    0.060926,
+    0.036252,
+    0.017909
+   ],
+   [
+    0.007503,
+    0.024622,
+    0.040566,
+    0.040358,
+    0.030989,
+    0.018879,
+    0.009523
+   ],
+   [
+    0.002417,
+    0.008115,
+    0.013132,
+    0.014456,
+    0.010858,
+    0.00672,
+    0.003436
+   ],
+   [
+    0.000615,
+    0.002093,
+    0.003436,
+    0.003681,
+    0.003031,
+    0.001819,
+    0.000937
+   ],
+   [
+    0.00013,
+    0.000444,
+    0.000733,
+    0.000791,
+    0.00063,
+    0.000412,
+    0.000205
+   ],
+   [
+    2.3e-05,
+    7.9e-05,
+    0.000132,
+    0.000142,
+    0.000114,
+    7.2e-05,
+    3.9e-05
+   ]
+  ]
+ },
+ "confidence": {
+  "tier": "HIGH",
+  "p_max": 0.788890908279769,
+  "entropy_nats": 0.6550140687765382,
+  "text": "Most likely result has P = 78.9%. In the out-of-sample backtest, favourites priced 0.70\u20130.80 won 76.2% \u00b1 1.1% (n=1427, mean forecast 74.2%). Backtest RPS for SP1: 0.1936; exact-score top-5 hit rate 54.8% (n=1281). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: HIGH (entropy 0.655 nats of max 1.099)."
+ },
+ "data_quality": [
+  "Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.",
+  "Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).",
+  "Malaga: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "Barcelona: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).",
+  "No FotMob match found for this fixture: lineups/injuries not available."
+ ],
+ "verdict": "Malaga 0\u20132 Barcelona is the single most probable scoreline at 9.0%: expected goals 0.96\u20133.02 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 7.9%/13.2%/78.9%.",
+ "resolved": {
+  "home_key": "Spain:Malaga",
+  "away_key": "Spain:Barcelona",
+  "div": "SP1",
+  "home_div": "SP1",
+  "away_div": "SP1",
+  "country": "Spain"
+ },
+ "report_text": "ORACLE FC \u2014 MATCH FORECAST\n\nFixture: FC Barcelona at M\u00e1laga CF\nCompetition: LaLiga\nDate: 2026-12-12 12:30 EST\nModel Version: 1.2.0+ensemble-xg-cal-hl240-k8-elo22\nData Cutoff: 2026-12-11\n\nPRIMARY FINAL SCORE PREDICTION\n\nM\u00e1laga CF 0 \u2013 2 FC Barcelona\n(modal exact score, probability 9.0%; not rounded expected goals)\n\nEXPECTED GOALS\n\nHome: 0.96\nAway: 3.02\nExpected Total: 3.97\nMedian Total: 4\n\nRESULT PROBABILITIES\n\nHome Win: 7.9%\nDraw: 13.2%\nAway Win: 78.9%\n\nFIVE MOST LIKELY EXACT SCORES\n\n1. 0\u20132: 9.0%\n2. 0\u20133: 8.8%\n3. 1\u20133: 8.1%\n4. 1\u20132: 8.0%\n5. 0\u20134: 6.5%\n\nGOALS PROBABILITIES\n\nTotal 0\u20131 goals: 9.5%\nTotal 2 goals: 15.2%\nTotal 3 goals: 19.4%\nTotal 4 goals: 19.3%\nTotal 5+ goals: 36.6%\n\nBoth Teams Score: 58.5%\nClean sheet M\u00e1laga CF: 4.7% \u00b7 Clean sheet FC Barcelona: 39.0%\n\nMATCH INTELLIGENCE\n\n1. Barcelona attack vs Malaga defence: rate multiplier \u00d72.74 for the away side.\n2. Independent results-only Elo: Malaga 1416 vs Barcelona 1957 (gap -540 before home advantage).\n3. Malaga attack vs Barcelona defence: time-weighted strength gap multiplies Malaga's scoring rate by \u00d70.70 relative to an average pairing (from 35/41 decay-weighted matches).\n\nMODEL CONFIDENCE\n\nMost likely result has P = 78.9%. In the out-of-sample backtest, favourites priced 0.70\u20130.80 won 76.2% \u00b1 1.1% (n=1427, mean forecast 74.2%). Backtest RPS for SP1: 0.1936; exact-score top-5 hit rate 54.8% (n=1281). Overall champion RPS 0.2094 vs home/away baseline 0.2284 (1.2.0+ensemble-xg-cal-hl240-k8-elo22, OOS 2023-07-01\u21922026-12-04, n=41,964). Outcome-certainty tier: HIGH (entropy 0.655 nats of max 1.099).\nParameter-uncertainty 80% bands: xG M\u00e1laga CF 0.74\u20131.19, xG FC Barcelona 2.40\u20133.66; P(home win) 5.0%\u201313.9%.\nMonte Carlo check: 200,000 sims, max |MC \u2212 exact| = 0.0008 (sampling error only; it does not measure model error).\n\nLINEUPS\n\nMalaga: INFERRED\n  Alfonso Herrero (G), David Larrubia (M), Carlos Dotor (M), Adri\u00e1n Ni\u00f1o (F), Dani Lorenzo (M), Chupe (F), Rafita (D), \u00c1ngel Recio (D), Pablo Mart\u00ednez (M), Einar Galilea (D), Jos\u00e9 Salinas (D)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs +0.151 (log) \u00b7 continuity +0.09 \u00b7 P(backup GK) 0%\nBarcelona: INFERRED\n  Joan Garc\u00eda (G), Lamine Yamal (F), Pedri (M), Gerard Mart\u00edn (D), Raphinha (F), Pau Cubars\u00ed (D), Ferm\u00edn L\u00f3pez (M), Anthony Gordon (F), Eric Garc\u00eda (D), Jo\u00e3o Cancelo (D), Rodri (M)\n  200 XI configuration(s) simulated \u00b7 XI attack index vs recent XIs -0.042 (log) \u00b7 continuity -0.30 \u00b7 P(backup GK) 29%\n\nKEY ABSENCES\n\n- None listed by the sources.\n\nWEATHER AT VENUE\n\nEstadio La Rosaleda, M\u00e1laga: 18.1 \u00b0C, wind 1.6 m/s, precipitation 0.0 mm over the two kickoff hours [Open-Meteo forecast (hourly, UTC), fetched 2026-12-11 21:49 EST]\n\nREST & TRAVEL\n\nMalaga: 5 days' rest, 3 matches in previous 21 days \u00b7 Barcelona: 7 days' rest, 4 in 21 days \u00b7 away travel 765.6 km\n\nHOW EACH FACTOR MOVED THE FORECAST (percentage points vs the team-strength base)\n\nBase (validated ensemble incl. xG, before context): 7.9% / 13.2% / 78.9%, xG 0.96\u20133.02\n- Understat xG component (validated, in ensemble): home +1.82 pp, draw -0.23 pp, away -1.59 pp; xG +0.330 / +0.376\n- rest: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- travel: NOT APPLIED (failed out-of-sample validation); would have moved home +0.21 pp, draw -0.02 pp, away -0.18 pp\n- weather: NOT APPLIED (failed out-of-sample validation); would have moved home +0.00 pp, draw +0.00 pp, away +0.00 pp\n- lineup: NOT APPLIED (failed out-of-sample validation); would have moved home +1.15 pp, draw +0.82 pp, away -1.97 pp\n- No lineup/injury/rest/travel/weather family passed validation, so none moves the probabilities (shown above for transparency only). Final probabilities = validated ensemble incl. xG.\n\nDATA QUALITY\n\n- Context families tested and NOT applied (failed validation): rest, travel, weather, lineup.\n- Understat xG component (Dixon\u2013Coles on 0.5\u00b7goals + 0.5\u00b7xG) is part of the ensemble (validated).\n- Malaga: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- Barcelona: no lineup published yet \u2014 XI inferred from recent minutes share minus known absences; 200 configurations simulated (start P=0.7, UNVALIDATED prior).\n- No FotMob match found for this fixture: lineups/injuries not available.\n\nFINAL VERDICT\n\nMalaga 0\u20132 Barcelona is the single most probable scoreline at 9.0%: expected goals 0.96\u20133.02 under the ensemble model put the joint mode there (DC low-score dependence rho=-0.038). Exact scores are inherently uncertain; the 1X2 split is 7.9%/13.2%/78.9%.\n",
+ "refresh_id": "8c3034484c9d4469b1c52e487e0f8506",
+ "frozen_at": "2026-12-12T02:49:24+00:00",
+ "sha256": "c206c0e4b4fec5111292f532bdb565d8ff2693377ba4b1bdfba72e56a8de2148"
+}
